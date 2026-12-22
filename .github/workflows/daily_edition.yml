@@ -1,0 +1,39 @@
+name: Günlük İlk Baskı Gazetesi
+
+on:
+  schedule:
+    # Her sabah UTC 04:30 = Türkiye saati 07:30
+    - cron: '30 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Haberleri RSS kaynaklarından topla
+        run: python fetch_news.py
+
+      - name: Sabah gazetesini yorumlu olarak üret
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-2.5-flash
+        run: python build_edition.py
+
+      - name: Yeni baskıyı GitHub Pages için kaydet
+        run: |
+          git config user.name "IlkBaskiBot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/ docs/index.html
+          git diff --cached --quiet || git commit -m "Sabah baskısı güncellendi"
+          git push
