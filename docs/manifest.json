@@ -1,0 +1,10 @@
+{
+  "name": "İlk Baskı — Sabah Gazetesi",
+  "short_name": "İlk Baskı",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#9F1239",
+  "lang": "tr",
+  "description": "Her sabah otomatik güncellenen kişisel ekonomi, finans, siyaset ve köşe yazıları gazetesi."
+}

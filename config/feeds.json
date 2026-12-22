@@ -1,0 +1,23 @@
+{
+  "edition_name": "İlk Baskı",
+  "timezone_offset_hours": 3,
+  "max_items_per_feed": 12,
+  "lookback_hours": 36,
+  "priority_keywords": [
+    "faiz", "tcmb", "merkez bankası", "fed", "ecb", "imf", "dünya bankası", "world bank",
+    "enflasyon", "büyüme", "altın", "rezerv", "çin", "gold", "dolar", "euro", "tahvil",
+    "otomotiv", "elektrikli araç", "togg", "ev", "suv",
+    "siyaset", "tbmm", "seçim", "jeopolitik", "tarife", "ticaret", "petrol", "enerji",
+    "interest rate", "inflation", "central bank", "automotive", "geopolitics", "sanctions"
+  ],
+  "feeds": [
+    {"name": "BBC Türkçe", "url": "https://feeds.bbci.co.uk/turkce/rss.xml", "category_hint": "Türkiye & Dünya", "lang": "tr"},
+    {"name": "DW Türkçe", "url": "https://rss.dw.com/xml/rss-tur-all", "category_hint": "Türkiye & Dünya", "lang": "tr"},
+    {"name": "Anadolu Ajansı (Ekonomi)", "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi", "category_hint": "Ekonomi & Merkez Bankaları", "lang": "tr"},
+    {"name": "Anadolu Ajansı (Dünya)", "url": "https://www.aa.com.tr/tr/rss/default?cat=dunya", "category_hint": "Dünya & Jeopolitik", "lang": "tr"},
+    {"name": "Bloomberg HT", "url": "https://www.bloomberght.com/rss", "category_hint": "Ekonomi & Merkez Bankaları", "lang": "tr"},
+    {"name": "BBC World News", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "category_hint": "Dünya & Jeopolitik", "lang": "en"},
+    {"name": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "category_hint": "Ekonomi & Merkez Bankaları", "lang": "en"},
+    {"name": "ECB Press Releases", "url": "https://www.ecb.europa.eu/rss/press.html", "category_hint": "Ekonomi & Merkez Bankaları", "lang": "en"}
+  ]
+}

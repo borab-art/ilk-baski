@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İlk Baskı — Günlük Sabah Gazetesi</title>
+  <meta name="theme-color" content="#9F1239" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="İlk Baskı" />
+  <link rel="manifest" href="manifest.json" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            paper: '#FAF7F2',
+            paperDark: '#F2EDE3',
+            ink: '#1C1917',
+            inkSoft: '#44403C',
+            accent: '#9F1239',
+            navy: '#1E3A5F',
+            night: '#141311',
+            nightCard: '#1F1D1A',
+            nightBorder: '#33302B',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background-color: #FAF7F2; color: #1C1917; transition: background-color 0.25s ease, color 0.25s ease; }
+    html.dark body { background-color: #141311; color: #F5F2EB; }
+    .font-editorial { font-family: 'Playfair Display', Georgia, serif; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen antialiased">
+
+  <header class="sticky top-0 z-30 border-b border-stone-300/80 dark:border-nightBorder bg-paper/95 dark:bg-night/95 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between py-2.5 text-xs text-stone-600 dark:text-stone-400 border-b border-stone-200 dark:border-nightBorder/80">
+        <div class="flex items-center gap-2 truncate">
+          <span id="editionDate" class="font-semibold text-ink dark:text-stone-200"></span>
+          <span class="hidden sm:inline text-stone-400">•</span>
+          <span id="editionNote" class="hidden sm:inline">Sabah Baskısı</span>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="openSavedBtn" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full border border-stone-300 dark:border-nightBorder hover:border-accent transition text-xs font-medium">
+            <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            <span class="hidden sm:inline">Okuma Listem</span>
+            <span id="savedCount" class="inline-flex items-center justify-center min-w-[18px] h-[18px] px-1 rounded-full bg-accent text-white text-[10px] font-bold">0</span>
+          </button>
+          <button id="themeToggleBtn" aria-label="Tema değiştir" class="p-1.5 rounded-full border border-stone-300 dark:border-nightBorder hover:border-stone-500 transition">
+            <i data-lucide="moon" id="themeIcon" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="py-4 text-center border-b border-double border-b-[3px] border-stone-800 dark:border-stone-500">
+        <button id="brandResetBtn" class="focus:outline-none">
+          <h1 class="font-editorial text-3xl sm:text-5xl font-extrabold tracking-tight text-ink dark:text-stone-100">
+            İlk <span class="text-accent dark:text-rose-400 italic font-semibold">Baskı</span>
+          </h1>
+          <p class="mt-1 text-[11px] sm:text-xs uppercase tracking-[0.22em] text-stone-500 dark:text-stone-400">
+            Günün En Önemli Başlıkları, Sakin Yorumlar ve Sabah Köşesi
+          </p>
+        </button>
+      </div>
+
+      <nav aria-label="Kategoriler" id="categoryNav" class="flex items-center justify-start sm:justify-center gap-1.5 py-2.5 overflow-x-auto no-scrollbar"></nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-10">
+    <section class="rounded-2xl bg-paperDark dark:bg-nightCard border border-stone-200 dark:border-nightBorder p-4 sm:p-5">
+      <div class="flex items-center gap-2 mb-3">
+        <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-accent dark:text-rose-400">
+          <i data-lucide="coffee" class="w-4 h-4"></i> Kahve Eşliğinde 3 Cümle
+        </span>
+      </div>
+      <div id="threeSentenceBox" class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm leading-relaxed text-inkSoft dark:text-stone-300"></div>
+    </section>
+
+    <section id="heroSection"></section>
+
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+      <div class="lg:col-span-8 space-y-6">
+        <div class="flex items-end justify-between border-b border-stone-300 dark:border-nightBorder pb-2">
+          <h2 id="feedHeading" class="font-editorial text-2xl font-bold text-ink dark:text-stone-100">Günün Seçkin Başlıkları</h2>
+          <span id="articleCounter" class="text-xs text-stone-500 dark:text-stone-400"></span>
+        </div>
+        <div id="newsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-6"></div>
+      </div>
+
+      <aside class="lg:col-span-4 space-y-6">
+        <div id="calendarCard" class="rounded-2xl bg-white dark:bg-nightCard border border-stone-200 dark:border-nightBorder p-5 shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-editorial text-lg font-bold text-ink dark:text-stone-100 flex items-center gap-2">
+              <i data-lucide="calendar-clock" class="w-4 h-4 text-accent dark:text-rose-400"></i> Bugün İzlenecekler
+            </h3>
+            <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-stone-100 dark:bg-stone-800 text-stone-600 dark:text-stone-300">TSİ</span>
+          </div>
+          <ul id="calendarList" class="space-y-3 text-sm"></ul>
+        </div>
+
+        <div class="rounded-2xl bg-navy text-white p-5 space-y-3 shadow-sm">
+          <span class="inline-block text-[10px] font-bold uppercase tracking-[0.18em] text-amber-300">Otomatik Sabah Baskısı</span>
+          <h3 class="font-editorial text-xl font-bold leading-snug">Her Sabah Tek Dokunuşla Güncel</h3>
+          <p class="text-sm text-stone-200 leading-relaxed">
+            Bu sayfayı telefonunuzun tarayıcısından <strong>Ana Ekrana Ekle</strong> seçeneğiyle kaydederek kendi haber uygulamanız gibi açabilirsiniz.
+          </p>
+        </div>
+      </aside>
+    </section>
+
+    <section id="columnsSection" class="pt-4 border-t-2 border-stone-800 dark:border-stone-500 space-y-6">
+      <div>
+        <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-accent dark:text-rose-400">Fikir & Analiz</span>
+        <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-ink dark:text-stone-100 mt-0.5">Köşe Yazıları ve Sabah Yorumları</h2>
+      </div>
+      <div id="columnsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+    </section>
+  </main>
+
+  <footer class="mt-12 border-t border-stone-300 dark:border-nightBorder bg-paperDark/70 dark:bg-nightCard/60">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500 dark:text-stone-400">
+      <div><span class="font-editorial text-base font-bold text-ink dark:text-stone-200">İlk Baskı</span> · Kişisel sabah gazetesi</div>
+      <p class="text-center sm:text-right max-w-md leading-relaxed">Yerli ve yabancı güvenilir RSS kaynaklarından otomatik derlenir; köşe yazıları editoryal yorum amaçlıdır.</p>
+    </div>
+  </footer>
+
+  <!-- Okuyucu Modal -->
+  <div id="readerModal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-black/60 backdrop-blur-sm">
+    <div class="relative w-full max-w-2xl max-h-[90vh] flex flex-col rounded-2xl bg-paper dark:bg-nightCard border border-stone-300 dark:border-nightBorder shadow-2xl overflow-hidden">
+      <div class="flex items-center justify-between gap-2 px-4 sm:px-6 py-3 border-b border-stone-200 dark:border-nightBorder bg-paperDark/60 dark:bg-night/60">
+        <div class="flex items-center gap-2 min-w-0">
+          <span id="modalCategory" class="text-[11px] font-bold uppercase tracking-wider text-accent dark:text-rose-400 truncate"></span>
+          <span class="text-stone-400">•</span>
+          <span id="modalReadTime" class="text-xs text-stone-500 dark:text-stone-400 whitespace-nowrap"></span>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button id="fontMinusBtn" class="px-2 py-1 rounded text-xs font-semibold border border-stone-300 dark:border-nightBorder">A-</button>
+          <button id="fontPlusBtn" class="px-2 py-1 rounded text-xs font-semibold border border-stone-300 dark:border-nightBorder">A+</button>
+          <button id="listenBtn" class="inline-flex items-center gap-1 px-2.5 py-1 rounded text-xs font-medium border border-stone-300 dark:border-nightBorder">
+            <i data-lucide="volume-2" class="w-3.5 h-3.5"></i><span id="listenLabel" class="hidden sm:inline">Dinle</span>
+          </button>
+          <button id="modalSaveBtn" class="p-1.5 rounded border border-stone-300 dark:border-nightBorder"><i data-lucide="bookmark" class="w-4 h-4"></i></button>
+          <button id="closeModalBtn" class="p-1.5 rounded hover:bg-stone-200 dark:hover:bg-stone-800"><i data-lucide="x" class="w-5 h-5"></i></button>
+        </div>
+      </div>
+      <div id="modalScrollBody" class="overflow-y-auto px-5 sm:px-8 py-6 space-y-5">
+        <h2 id="modalTitle" class="font-editorial text-2xl sm:text-3xl font-bold leading-tight text-ink dark:text-stone-100"></h2>
+        <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-stone-500 dark:text-stone-400 border-b border-stone-200 dark:border-nightBorder pb-3">
+          <span id="modalAuthor" class="font-medium text-ink dark:text-stone-200"></span>
+          <span>•</span>
+          <span id="modalSource"></span>
+          <a id="modalLink" href="#" target="_blank" rel="noopener noreferrer" class="hidden ml-auto text-accent dark:text-rose-400 font-semibold hover:underline">Kaynağa Git ↗</a>
+        </div>
+        <div id="modalContent" class="space-y-4 leading-relaxed text-inkSoft dark:text-stone-200"></div>
+        <div class="rounded-xl bg-amber-50/90 dark:bg-amber-950/30 border-l-4 border-accent dark:border-rose-400 p-4 sm:p-5 space-y-1.5">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-accent dark:text-rose-400 flex items-center gap-1.5">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Bu Gelişme Ne Anlama Geliyor?
+          </p>
+          <p id="modalCommentary" class="text-sm leading-relaxed text-ink dark:text-stone-200"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Okuma Listem -->
+  <div id="savedDrawer" class="fixed inset-0 z-50 hidden justify-end bg-black/50 backdrop-blur-sm">
+    <div class="w-full max-w-md h-full bg-paper dark:bg-nightCard border-l border-stone-300 dark:border-nightBorder shadow-2xl flex flex-col">
+      <div class="flex items-center justify-between px-5 py-4 border-b border-stone-200 dark:border-nightBorder">
+        <h3 class="font-editorial text-xl font-bold flex items-center gap-2"><i data-lucide="bookmark" class="w-5 h-5 text-accent"></i> Okuma Listem</h3>
+        <button id="closeSavedBtn" class="p-1.5 rounded hover:bg-stone-200 dark:hover:bg-stone-800"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <div id="savedList" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+    </div>
+  </div>
+
+  <script>
+    const EDITION = __EDITION_DATA__;
+    const ARTICLES = EDITION.articles || [];
+    const CALENDAR = EDITION.calendar || [];
+    const CATEGORIES = ['Tümü', 'Ekonomi & Merkez Bankaları', 'Türkiye', 'Otomotiv', 'Dünya & Jeopolitik', 'Köşe Yazıları'];
+
+    let activeCategory = 'Tümü';
+    let currentModalArticleId = null;
+    let fontScale = 16;
+    let isSpeaking = false;
+    let savedIds = new Set();
+
+    try {
+      const s = localStorage.getItem('ilk_baski_saved_ids');
+      if (s) savedIds = new Set(JSON.parse(s));
+      if (localStorage.getItem('ilk_baski_theme') === 'dark') document.documentElement.classList.add('dark');
+    } catch (e) {}
+
+    function persistSaved() {
+      try { localStorage.setItem('ilk_baski_saved_ids', JSON.stringify(Array.from(savedIds))); } catch (e) {}
+    }
+    function stopSpeech() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      isSpeaking = false;
+      document.getElementById('listenLabel').textContent = 'Dinle';
+    }
+    function esc(str) {
+      return String(str || '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+    }
+
+    function renderHeaderMeta() {
+      document.getElementById('editionDate').textContent = EDITION.date_label || '';
+      document.getElementById('editionNote').textContent = EDITION.issue_note || 'Sabah Baskısı';
+      const box = document.getElementById('threeSentenceBox');
+      box.innerHTML = (EDITION.three_sentence_summary || []).slice(0, 3).map((s, i) => `
+        <div class="flex gap-2.5">
+          <span class="font-editorial text-lg font-bold text-accent dark:text-rose-400 leading-none">${i + 1}</span>
+          <p>${esc(s)}</p>
+        </div>
+      `).join('');
+    }
+
+    function renderCategories() {
+      const nav = document.getElementById('categoryNav');
+      nav.innerHTML = CATEGORIES.map(cat => {
+        const cls = cat === activeCategory
+          ? 'bg-ink text-white dark:bg-stone-100 dark:text-ink shadow-sm'
+          : 'text-stone-600 dark:text-stone-300 hover:bg-stone-200/70 dark:hover:bg-stone-800';
+        return `<button data-cat="${esc(cat)}" class="whitespace-nowrap px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition ${cls}">${esc(cat)}</button>`;
+      }).join('');
+      nav.querySelectorAll('button[data-cat]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.getAttribute('data-cat');
+          renderCategories(); renderHero(); renderNewsGrid(); renderColumns();
+          if (activeCategory === 'Köşe Yazıları') document.getElementById('columnsSection').scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+    }
+
+    function renderHero() {
+      const wrap = document.getElementById('heroSection');
+      const hero = ARTICLES.find(a => a.isHero) || ARTICLES.find(a => !a.isColumn);
+      if (!hero || (activeCategory !== 'Tümü' && activeCategory !== hero.category)) {
+        wrap.innerHTML = ''; wrap.classList.add('hidden'); return;
+      }
+      wrap.classList.remove('hidden');
+      const isSaved = savedIds.has(hero.id);
+      wrap.innerHTML = `
+        <article data-open-id="${esc(hero.id)}" class="cursor-pointer group rounded-2xl overflow-hidden bg-gradient-to-br from-navy via-[#1b314d] to-stone-900 text-white p-6 sm:p-10 shadow-md hover:shadow-lg transition space-y-5">
+          <div class="flex items-center justify-between text-xs">
+            <span class="px-3 py-1 rounded-full bg-accent text-white font-bold uppercase tracking-wider">Günün Manşeti · ${esc(hero.category)}</span>
+            <span class="text-stone-300">${esc(hero.readTime)}</span>
+          </div>
+          <h2 class="font-editorial text-2xl sm:text-4xl font-bold leading-tight max-w-4xl group-hover:text-amber-200 transition">${esc(hero.title)}</h2>
+          <p class="text-sm sm:text-base text-stone-200 max-w-3xl leading-relaxed">${esc(hero.excerpt)}</p>
+          <div class="rounded-xl bg-white/10 border-l-4 border-amber-300 px-4 py-3 text-xs sm:text-sm text-stone-100 max-w-3xl">
+            <strong class="text-amber-300">Neden önemli?</strong> ${esc(hero.commentary)}
+          </div>
+          <div class="flex items-center justify-between pt-2 border-t border-white/15 text-xs">
+            <span class="text-stone-300">Kaynak: ${esc(hero.source)}</span>
+            <div class="flex items-center gap-2">
+              <button data-save-id="${esc(hero.id)}" class="p-1.5 rounded-full hover:bg-white/15 ${isSaved ? 'text-amber-300' : 'text-stone-300'}"><i data-lucide="${isSaved ? 'bookmark-check' : 'bookmark'}" class="w-4 h-4"></i></button>
+              <span class="font-semibold text-amber-300 inline-flex items-center gap-1">Devamını oku <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
+            </div>
+          </div>
+        </article>
+      `;
+      bindCards(wrap); lucide.createIcons();
+    }
+
+    function renderNewsGrid() {
+      const grid = document.getElementById('newsGrid');
+      const hero = ARTICLES.find(a => a.isHero) || ARTICLES.find(a => !a.isColumn);
+      let items = ARTICLES.filter(a => !a.isColumn && (!hero || a.id !== hero.id));
+      if (activeCategory !== 'Tümü' && activeCategory !== 'Köşe Yazıları') {
+        items = items.filter(a => a.category === activeCategory);
+        document.getElementById('feedHeading').textContent = activeCategory;
+      } else {
+        document.getElementById('feedHeading').textContent = 'Günün Seçkin Başlıkları';
+      }
+      document.getElementById('articleCounter').textContent = `${items.length} haber`;
+
+      grid.innerHTML = items.map(item => {
+        const isSaved = savedIds.has(item.id);
+        return `
+          <article data-open-id="${esc(item.id)}" class="cursor-pointer group rounded-2xl overflow-hidden bg-white dark:bg-nightCard border border-stone-200 dark:border-nightBorder shadow-sm hover:shadow-md transition flex flex-col">
+            <div class="h-1.5 bg-gradient-to-r from-accent via-rose-700 to-navy"></div>
+            <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+              <div class="space-y-2.5">
+                <div class="flex items-center justify-between text-[11px]">
+                  <span class="font-bold uppercase tracking-wider text-accent dark:text-rose-400">${esc(item.category)}</span>
+                  <span class="text-stone-500 dark:text-stone-400">${esc(item.readTime)}</span>
+                </div>
+                <h3 class="font-editorial text-xl font-bold leading-snug text-ink dark:text-stone-100 group-hover:text-accent transition">${esc(item.title)}</h3>
+                <p class="text-sm text-inkSoft dark:text-stone-300 leading-relaxed">${esc(item.excerpt)}</p>
+              </div>
+              <div class="flex items-center justify-between pt-3 border-t border-stone-100 dark:border-nightBorder text-xs">
+                <span class="text-stone-500 dark:text-stone-400 truncate max-w-[75%]">${esc(item.source)}</span>
+                <button data-save-id="${esc(item.id)}" class="p-1.5 rounded-full hover:bg-stone-100 dark:hover:bg-stone-800 ${isSaved ? 'text-accent' : 'text-stone-400'}"><i data-lucide="${isSaved ? 'bookmark-check' : 'bookmark'}" class="w-4 h-4"></i></button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('') || `<p class="text-sm text-stone-500 col-span-2">Bu kategoride bugün ek haber bulunmuyor.</p>`;
+      bindCards(grid); lucide.createIcons();
+    }
+
+    function renderColumns() {
+      const grid = document.getElementById('columnsGrid');
+      const cols = ARTICLES.filter(a => a.isColumn);
+      grid.innerHTML = cols.map(col => {
+        const isSaved = savedIds.has(col.id);
+        return `
+          <article data-open-id="${esc(col.id)}" class="cursor-pointer group rounded-2xl bg-paperDark/80 dark:bg-nightCard border border-stone-300/80 dark:border-nightBorder p-6 hover:border-accent transition flex flex-col justify-between gap-5">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-navy dark:text-sky-300"><i data-lucide="feather" class="w-3.5 h-3.5"></i> Köşe Yazısı</span>
+                <span class="text-xs text-stone-500 dark:text-stone-400">${esc(col.readTime)}</span>
+              </div>
+              <h3 class="font-editorial text-xl font-bold leading-snug text-ink dark:text-stone-100 group-hover:text-accent transition">${esc(col.title)}</h3>
+              <p class="text-sm text-inkSoft dark:text-stone-300 leading-relaxed italic">“${esc(col.excerpt)}”</p>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-stone-300/70 dark:border-nightBorder">
+              <span class="text-xs font-semibold text-ink dark:text-stone-200">${esc(col.author)}</span>
+              <button data-save-id="${esc(col.id)}" class="p-1.5 rounded-full hover:bg-stone-200 dark:hover:bg-stone-800 ${isSaved ? 'text-accent' : 'text-stone-400'}"><i data-lucide="${isSaved ? 'bookmark-check' : 'bookmark'}" class="w-4 h-4"></i></button>
+            </div>
+          </article>
+        `;
+      }).join('');
+      bindCards(grid); lucide.createIcons();
+    }
+
+    function renderCalendar() {
+      const card = document.getElementById('calendarCard');
+      const list = document.getElementById('calendarList');
+      if (!CALENDAR.length) {
+        list.innerHTML = `<li class="text-xs text-stone-500">Bugün için öne çıkarılan özel bir takvim maddesi yok.</li>`;
+        return;
+      }
+      list.innerHTML = CALENDAR.map(ev => `
+        <li class="flex items-start gap-3">
+          <span class="font-mono text-xs font-bold text-ink dark:text-stone-200 mt-0.5 w-14 shrink-0">${esc(ev.time)}</span>
+          <div class="flex-1 min-w-0">
+            <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-300">${esc(ev.region)}</span>
+            <p class="text-xs text-inkSoft dark:text-stone-300 leading-snug mt-0.5">${esc(ev.title)}</p>
+          </div>
+        </li>
+      `).join('');
+    }
+
+    function updateSavedUI() {
+      document.getElementById('savedCount').textContent = savedIds.size;
+      const listEl = document.getElementById('savedList');
+      const saved = ARTICLES.filter(a => savedIds.has(a.id));
+      listEl.innerHTML = saved.length ? saved.map(a => `
+        <div class="rounded-xl border border-stone-200 dark:border-nightBorder bg-white dark:bg-night p-3.5 flex items-start justify-between gap-3">
+          <button data-drawer-open="${esc(a.id)}" class="text-left flex-1 min-w-0">
+            <span class="text-[10px] font-bold uppercase text-accent">${esc(a.category)}</span>
+            <p class="font-editorial font-bold text-sm leading-snug mt-0.5">${esc(a.title)}</p>
+          </button>
+          <button data-drawer-remove="${esc(a.id)}" class="p-1.5 text-stone-400 hover:text-accent"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+        </div>
+      `).join('') : `<p class="text-sm text-center text-stone-500 py-10">Henüz kayıtlı haberiniz yok.</p>`;
+      listEl.querySelectorAll('[data-drawer-open]').forEach(b => b.addEventListener('click', () => { closeDrawer(); openModal(b.dataset.drawerOpen); }));
+      listEl.querySelectorAll('[data-drawer-remove]').forEach(b => b.addEventListener('click', () => toggleSave(b.dataset.drawerRemove)));
+      lucide.createIcons();
+    }
+
+    function bindCards(container) {
+      container.querySelectorAll('[data-open-id]').forEach(el => {
+        el.addEventListener('click', e => {
+          if (e.target.closest('[data-save-id]')) return;
+          openModal(el.dataset.openId);
+        });
+      });
+      container.querySelectorAll('[data-save-id]').forEach(btn => {
+        btn.addEventListener('click', e => { e.stopPropagation(); toggleSave(btn.dataset.saveId); });
+      });
+    }
+
+    function toggleSave(id) {
+      savedIds.has(id) ? savedIds.delete(id) : savedIds.add(id);
+      persistSaved(); updateSavedUI(); renderHero(); renderNewsGrid(); renderColumns();
+      if (currentModalArticleId === id) {
+        const b = document.getElementById('modalSaveBtn');
+        b.innerHTML = `<i data-lucide="${savedIds.has(id) ? 'bookmark-check' : 'bookmark'}" class="w-4 h-4"></i>`;
+        lucide.createIcons();
+      }
+    }
+
+    function openModal(id) {
+      const a = ARTICLES.find(x => x.id === id);
+      if (!a) return;
+      stopSpeech(); currentModalArticleId = id;
+      document.getElementById('modalCategory').textContent = a.category;
+      document.getElementById('modalReadTime').textContent = a.readTime;
+      document.getElementById('modalTitle').textContent = a.title;
+      document.getElementById('modalAuthor').textContent = a.author;
+      document.getElementById('modalSource').textContent = `Kaynak: ${a.source}`;
+      document.getElementById('modalCommentary').textContent = a.commentary;
+      const link = document.getElementById('modalLink');
+      if (a.url) { link.href = a.url; link.classList.remove('hidden'); } else { link.classList.add('hidden'); }
+      const content = document.getElementById('modalContent');
+      content.style.fontSize = `${fontScale}px`;
+      content.innerHTML = (a.body || []).map(p => `<p>${esc(p)}</p>`).join('');
+      document.getElementById('modalSaveBtn').innerHTML = `<i data-lucide="${savedIds.has(id) ? 'bookmark-check' : 'bookmark'}" class="w-4 h-4"></i>`;
+      const m = document.getElementById('readerModal');
+      m.classList.remove('hidden'); m.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+      lucide.createIcons();
+    }
+    function closeModal() {
+      stopSpeech();
+      const m = document.getElementById('readerModal');
+      m.classList.add('hidden'); m.classList.remove('flex');
+      document.body.classList.remove('overflow-hidden');
+      currentModalArticleId = null;
+    }
+    function openDrawer() { const d = document.getElementById('savedDrawer'); d.classList.remove('hidden'); d.classList.add('flex'); }
+    function closeDrawer() { const d = document.getElementById('savedDrawer'); d.classList.add('hidden'); d.classList.remove('flex'); }
+
+    document.getElementById('themeToggleBtn').addEventListener('click', () => {
+      const dark = document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('ilk_baski_theme', dark ? 'dark' : 'light'); } catch (e) {}
+      document.getElementById('themeIcon').setAttribute('data-lucide', dark ? 'sun' : 'moon');
+      lucide.createIcons();
+    });
+    document.getElementById('brandResetBtn').addEventListener('click', () => { activeCategory = 'Tümü'; renderCategories(); renderHero(); renderNewsGrid(); renderColumns(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    document.getElementById('openSavedBtn').addEventListener('click', openDrawer);
+    document.getElementById('closeSavedBtn').addEventListener('click', closeDrawer);
+    document.getElementById('savedDrawer').addEventListener('click', e => { if (e.target.id === 'savedDrawer') closeDrawer(); });
+    document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+    document.getElementById('readerModal').addEventListener('click', e => { if (e.target.id === 'readerModal') closeModal(); });
+    document.getElementById('modalSaveBtn').addEventListener('click', () => { if (currentModalArticleId) toggleSave(currentModalArticleId); });
+    document.getElementById('fontPlusBtn').addEventListener('click', () => { fontScale = Math.min(22, fontScale + 2); document.getElementById('modalContent').style.fontSize = `${fontScale}px`; });
+    document.getElementById('fontMinusBtn').addEventListener('click', () => { fontScale = Math.max(13, fontScale - 2); document.getElementById('modalContent').style.fontSize = `${fontScale}px`; });
+    document.getElementById('listenBtn').addEventListener('click', () => {
+      if (!('speechSynthesis' in window)) return;
+      if (isSpeaking) { stopSpeech(); return; }
+      const a = ARTICLES.find(x => x.id === currentModalArticleId);
+      if (!a) return;
+      const u = new SpeechSynthesisUtterance(`${a.title}. ${(a.body || []).join(' ')} Editörün yorumu: ${a.commentary}`);
+      u.lang = 'tr-TR'; u.onend = stopSpeech; u.onerror = stopSpeech;
+      isSpeaking = true; document.getElementById('listenLabel').textContent = 'Durdur';
+      window.speechSynthesis.speak(u);
+    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeModal(); closeDrawer(); } });
+
+    renderHeaderMeta(); renderCategories(); renderHero(); renderNewsGrid(); renderColumns(); renderCalendar(); updateSavedUI(); lucide.createIcons();
+  </script>
+</body>
+</html>
