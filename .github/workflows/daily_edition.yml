@@ -27,7 +27,7 @@ jobs:
       - name: Sabah gazetesini yorumlu olarak üret
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-3.8-flash
+          GEMINI_MODEL: gemini-3.5-flash-lite
         run: python build_edition.py
 
       - name: Yeni baskıyı GitHub Pages için kaydet
