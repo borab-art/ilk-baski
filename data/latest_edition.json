@@ -2,170 +2,272 @@
   "date_label": "23 Aralık 2026, Çarşamba",
   "issue_note": "Sabah Baskısı",
   "three_sentence_summary": [
-    "2027 yılı için asgari ücret yüzde 30 artışla 36 bin 521 lira olarak belirlenirken, işçi sendikaları rakamın yetersiz olduğunu savunarak komisyon yapısının değişmesini talep etti.",
-    "Avrupa Merkez Bankası, siber saldırı risklerine karşı vatandaşların evde acil durumlar için nakit para bulundurmasını önerdi.",
-    "Hürmüz Boğazı'nda mayına çarpan iki petrol tankeri alev alırken, bölgedeki jeopolitik gerilim küresel enerji piyasalarını tedirgin ediyor."
+    "Türkiye'de yüzde 30 artışla 36 bin 521 TL olarak belirlenen 2027 asgari ücreti alım gücü tartışmalarını ve enflasyon risklerini beraberinde getirirken, S&P rakamlar üzerindeki yukarı yönlü baskıya dikkat çekti.",
+    "Sanayi ve Ticaret Bakanı Mehmet Fatih Kacır, Avrupa Birliği'nin 'Made in EU' düzenlemesine karşı Türkiye'nin ocak ayında kendi otomotiv dönüşüm ve yatırım planını duyuracağını açıkladı.",
+    "Küresel jeopolitik cephede sular durulmazken, Sırbistan’da öğrenci hareketinin aday gösterdiği eski Merkez Bankası Başkanı Dejan Soskic hükümeti kurma görevini devraldı."
   ],
   "articles": [
     {
-      "id": "2027-asgari-ucret-aciklandi",
+      "id": "2027-asgari-ucret-ve-enflasyon-riskleri",
       "isHero": true,
       "isColumn": false,
+      "isEssay": false,
       "category": "Ekonomi & Merkez Bankaları",
-      "title": "2027 Yılı Asgari Ücreti 36 Bin 521 Lira Olarak Belirlendi",
-      "excerpt": "Yeni yılda geçerli olacak asgari ücret yüzde 30'luk artışla 36 bin 521 lira olurken, TÜRK-İŞ ve HAK-İŞ rakamın geçim şartlarını karşılamadığını duyurdu.",
-      "author": "İlk Baskı Servisi",
-      "source": "BBC Türkçe",
-      "readTime": "3 dk okuma",
-      "url": "https://www.bbc.com/turkce/articles/cqlykj3lmlv2o",
+      "title": "2027 Asgari Ücreti Belirlendi: Yüzde 30 Artış Alım Gücünü Koruyabilecek mi?",
+      "excerpt": "Türkiye'de milyonlarca çalışanı ilgilendiren 2027 yılı asgari ücreti yüzde 30 artışla 36 bin 521 TL'ye yükseltildi. Karar hem geçim sıkıntısı tartışmalarını hem de enflasyonist riskleri alevlendirdi.",
+      "author": "Ekonomi Servisi",
+      "source": "DW Türkçe & Bloomberg HT",
+      "readTime": "4 dk okuma",
+      "url": "https://www.bloomberght.com/s-p-den-asgari-ucret-aciklamasi-3798634",
       "body": [
-        "Milyonlarca çalışanı ilgilendiren 2027 yılı asgari ücret rakamı net 36 bin 521 lira olarak kamuoyuna duyuruldu. Bu oran, bir önceki döneme kıyasla yaklaşık yüzde 30'luk bir nominal artışa işaret ediyor.",
-        "Ancak karar, işçi kesiminde memnuniyetsizlik yarattı. TÜRK-İŞ ve HAK-İŞ tarafından yapılan ortak açıklamada, belirlenen tutarın çalışanların artan yaşam maliyetlerini ve geçim ihtiyaçlarını karşılamaktan uzak olduğu vurgulandı. İki konfederasyon da Asgari Ücret Tespit Komisyonu'nun mevcut yapısının baştan aşağı yenilenmesi çağrısında bulundu.",
-        "Diğer yandan Ticaret Bakanı Ömer Bolat, ücret artışlarının ardından piyasada yaşanabilecek fahiş fiyat artışlarına karşı gerekli tedbirlerin alındığını ve fırsatçılığa izin verilmeyeceğini belirtti."
+        "Yeni yılda geçerli olacak asgari ücret rakamı net 36 bin 521 TL olarak duyuruldu. Gerçekleşen yüzde 30'luk artış, temel tüketim maddelerindeki fiyat artışları ve açlık sınırı kıyaslandığında çalışanlarca tartışma yaratırken, ekonomistler ve uluslararası kuruluşlar da bütçe dengeleri üzerine uyarılarda bulunuyor.",
+        "S&P Global Ratings CEE ve Türkiye Direktörü Karen Vartapetov, yapılan bu artışın kurumun yüzde 20,8 olan 2027 yıl sonu enflasyon tahminleri üzerinde yukarı yönlü bir risk oluşturduğunu açıkça ifade etti. İş dünyası ise artan maliyet yükü ile çalışanların alım gücü arasındaki hassas dengenin nasıl kurulacağını değerlendiriyor."
       ],
-      "commentary": "Bu gelişme ne anlama geliyor? Yüzde 30'luk artış bir yandan enflasyonla mücadele dengesini gözetirken, diğer yandan temel geçim sıkıntısı çeken çalışanların alım gücünü koruma konusunda beklentilerin gerisinde kalmış görünüyor. Önümüzdeki günlerde asgari ücret artışının etiketlere yansımasını engellemek için denetimlerin sıkılaşması bekleniyor."
+      "commentary": "Asgari ücret artışları, maliyet-enflasyon sarmalında hem çalışanların geçim mücadelesini hafifletmeye çalışıyor hem de makroekonomik istikrar adına merkez bankalarının enflasyonla mücadelesinde yeni bir eşik yaratıyor."
     },
     {
-      "id": "amb-nakit-para-uyarisi",
+      "id": "bakan-kacirdan-made-in-eu-hamlesi",
       "isHero": false,
       "isColumn": false,
-      "category": "Dünya & Jeopolitik",
-      "title": "Avrupa Merkez Bankası'ndan Siber Tehdit Uyarısı: Evde Nakit Bulundurun",
-      "excerpt": "Artan siber saldırılar nedeniyle internet bankacılığı ve kartlı ödemelerde aksama riskine dikkat çeken AMB, evde acil durum nakdi tutulmasını önerdi.",
-      "author": "İlk Baskı Servisi",
-      "source": "DW Türkçe",
-      "readTime": "2 dk okuma",
-      "url": "https://www.dw.com/tr/avrupa-merkez-bankası-evde-nakit-para-bulundurun/a-80280305",
-      "body": [
-        "Bankacılık altyapılarına yönelik siber saldırıların tırmanışa geçmesi, uluslararası kurumları yeni tedbirler almaya itiyor. Avrupa Merkez Bankası (AMB), olası büyük çaplı dijital kesintilere karşı uyarıda bulundu.",
-        "Açıklamada, internet bankacılığı sistemleri ve kartlı ödeme ağlarının geçici olarak aksayabileceği senaryolarına karşı vatandaşların hazırlıklı olması gerektiği vurgulandı. AMB, acil durumlarda mağduriyet yaşamamak adına evde bir miktar nakit para bulundurulmasını tavsiye etti."
-      ],
-      "commentary": "Bu gelişme ne anlama geliyor? Tamamen dijitalleşen finansal sistemin siber güvenlik açıklarına karşı ne kadar kırılgan olabileceğini gösteren bu uyarı, modern ödeme alışkanlıklarının alternatif risk barındırdığını gözler önüne seriyor."
-    },
-    {
-      "id": "hurmuz-bogazinda-mayin-olayi",
-      "isHero": false,
-      "isColumn": false,
-      "category": "Dünya & Jeopolitik",
-      "title": "Hürmüz Boğazı'nda İki Petrol Tankeri Mayına Çarparak Alev Aldı",
-      "excerpt": "İran ordusu, yasaklı bölgeye giren iki petrol tankerinin deniz mayınlarına çarparak seyrüsemez hale geldiğini duyurdu.",
-      "author": "İlk Baskı Servisi",
-      "source": "Anadolu Ajansı (Dünya)",
-      "readTime": "2 dk okuma",
-      "url": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi/4167854",
-      "body": [
-        "Küresel petrol sevkiyatının en kritik geçiş noktalarından biri olan Hürmüz Boğazı'ndan güvenlik endişelerini artıracak bir haber geldi. İran Deniz Kuvvetleri, bölgenin doğusundaki yasaklı sahaya izinsiz giren iki petrol tankerinin deniz mayınlarına çarptığını bildirdi.",
-        "Patlamalar sonucunda her iki tankerde de yangın çıktığı ve gemilerin seyrine devam edemediği aktarılırken, olay bölgedeki deniz güvenliği ve enerji sevkiyatı konusundaki riskleri yeniden tepeye taşıdı."
-      ],
-      "commentary": "Bu gelişme ne anlama geliyor? Orta Doğu'daki jeopolitik kırılganlıkların enerji koridorlarını doğrudan tehdit etmesi, küresel ham petrol fiyatları üzerinde yukarı yönlü baskı yaratma potansiyeli taşıyor."
-    },
-    {
-      "id": "imamoglu-casusluk-davasi",
-      "isHero": false,
-      "isColumn": false,
-      "category": "Türkiye & Dünya",
-      "title": "İmamoğlu'nun 'Siyasal Casusluk' Davasında Dördüncü Duruşma Görülüyor",
-      "excerpt": "Görevden uzaklaştırılan İBB Başkanı Ekrem İmamoğlu'nun yargılandığı davanın dördüncü duruşması bugün yapılırken, MİT'in mahkemeye sunduğu yanıtlar dikkat çekiyor.",
-      "author": "İlk Baskı Servisi",
-      "source": "BBC Türkçe",
-      "readTime": "3 dk okuma",
-      "url": "https://www.bbc.com/turkce/articles/c8r44xdk09eqo",
-      "body": [
-        "Görevden uzaklaştırılan İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu'nun 'siyasal casusluk' suçlamasıyla yargılandığı davanın dördüncü duruşması bugün gerçekleştiriliyor.",
-        "Dava sürecinde Milli İstihbarat Teşkilatı'nın (MİT) mahkemeye gönderdiği yanıtlarda Hüseyin Gün'ün suçlandığı, ancak İmamoğlu, Necati Özkan ve Merdan Yanardağ hakkında herhangi bir olumsuz tespitin yer almadığı, dosyaya yansıyan detaylar arasında bulunuyor."
-      ],
-      "commentary": "Bu gelişme ne anlama geliyor? Yargı sürecinin seyrini ve siyasi kulisleri yakından etkileyen bu duruşma, kurumlar arası bilgi akışı ve savunma stratejileri açısından davanın seyrini belirleyecek nitelikte."
-    },
-    {
-      "id": "paribu-islem-durdurma",
-      "isHero": false,
-      "isColumn": false,
-      "category": "Ekonomi & Merkez Bankaları",
-      "title": "Paribu'da Sıcak Cüzdan Güvenlik Sorunu Nedeniyle İşlemler Durduruldu",
-      "excerpt": "Kripto para borsası Paribu, güvenlik önlemleri kapsamında para yatırma ve çekme işlemlerinin geçici olarak askıya alındığını açıkladı.",
-      "author": "İlk Baskı Servisi",
+      "isEssay": false,
+      "category": "Otomotiv",
+      "title": "Bakan Kacır: AB'nin 'Made in EU' Kararına Karşı Ocak'ta Kendi Planımızı Açıklayacağız",
+      "excerpt": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Avrupa Birliği'nin korumacı 'Made in EU' düzenlemesinin en çok AB'ye kaybettireceğini belirterek, Türkiye'nin ocak ayında kapsamlı bir otomotiv yatırım ve dönüşüm programı ilan edeceğini duyurdu.",
+      "author": "Ekonomi Servisi",
       "source": "Bloomberg HT",
-      "readTime": "2 dk okuma",
-      "url": "https://www.bloomberght.com/paribu-da-para-cekme-ve-yatirma-islemleri-durduruldu-3798556",
+      "readTime": "3 dk okuma",
+      "url": "https://www.bloomberght.com/bakan-kacir-otomotivde-yatirim-ve-donusum-programi-ilan-edecegimiz-3798658",
       "body": [
-        "Kripto para platformu Paribu'nun CEO'su Yasin Oral, sıcak cüzdanları etkileyen bir güvenlik sorunu tespit edildiğini duyurdu.",
-        "Sorunun kontrol altına alındığını ve kullanıcı fonlarının güvende olduğunu belirten Oral, ihtiyati tedbir olarak durdurulan yatırma ve çekme işlemlerinin gerekli güvenlik kontrollerinin ardından en kısa sürede yeniden açılacağını kaydetti."
+        "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye'nin Avrupa sanayisinin aradığı potansiyele sahip en güçlü ortak olduğunu vurguladı. Yanı başındaki büyük bir ticaret ortağını dışlayan yaklaşımların AB'nin yeni sanayileşme hedefleriyle çeliştiğini belirtti.",
+        "Bu doğrultuda atılacak adımlar kapsamında, Türkiye kendi otomotiv sanayisi yatırım ve dönüşüm planını ocak ayı itibarıyla devreye sokarak rekabet gücünü korumayı hedefliyor."
       ],
-      "commentary": "Bu gelişme ne anlama geliyor? Dijital varlık platformlarındaki siber güvenlik hassasiyeti, yatırımcılar açısından platform güvenilirliğinin ne denli kritik olduğunu bir kez daha hatırlatıyor."
+      "commentary": "Küresel tedarik zincirlerinde bölgeselleşme eğilimi artarken, Türkiye dış ticaret politikasında kendi stratejik hamlelerini hızla sahaya sürmeye hazırlanıyor."
     },
     {
-      "id": "kose-yazisi-asgari-ucret-ikilemi",
+      "id": "sirbistanda-ogrenci-hareketi-ve-soskic",
+      "isHero": false,
+      "isColumn": false,
+      "isEssay": false,
+      "category": "Dünya & Jeopolitik",
+      "title": "Sırbistan'da Seçimlerin Ardından: Hükümet Kurma Görevi Eski MB Başkanı Soskic'e Verildi",
+      "excerpt": "Sırbistan'da iktidarı sarsan Öğrenci Hareketi'nin başbakan adayı olarak belirlediği 59 yaşındaki eski Merkez Bankası Başkanı Dejan Soskic'e hükümeti kurma görevi resmi olarak tevdi edildi.",
+      "author": "Dış Haberler",
+      "source": "DW Türkçe",
+      "readTime": "3 dk okuma",
+      "url": "https://www.dw.com/tr/sırbistan-da-öğrenciler-başbakan-adaylarını-seçti-eski-mb-başkanı/a-80287892",
+      "body": [
+        "Sırbistan'da siyasi dengeleri değiştiren protestolar ve seçim zaferinin ardından Öğrenci Hareketi teknokrat bir liderlik modelini benimsedi.",
+        "Geçmişte Merkez Bankası Başkanlığı görevini yürütmüş olan ekonomi profesörü Dejan Soskic, ülkenin yeni başbakan adayı olarak hükümeti kurmakla görevlendirildi."
+      ],
+      "commentary": "Sokaklardan gelen toplumsal muhalefetin iktidarı devirdikten sonra yönetimi deneyimli bir iktisatçıya devretmesi, siyasi krizlerin çözümünde liyakat arayışının önemini bir kez daha gösteriyor."
+    },
+    {
+      "id": "rusyada-celik-devinden-borc-krizi",
+      "isHero": false,
+      "isColumn": false,
+      "isEssay": false,
+      "category": "Ekonomi & Merkez Bankaları",
+      "title": "Rus Çelik Devi TMK Yüksek Faiz ve Borç Yükü Nedeniyle Devlet Desteğine Başvurdu",
+      "excerpt": "Rusya'nın en büyük çelik boru üreticisi TMK, yüksek faiz oranları ve derinleşen finansman sıkıntıları sebebiyle devlet yardımına başvurduğunu ve bankalarla borç yapılandırma masasına oturduğunu açıkladı.",
+      "author": "Ekonomi Servisi",
+      "source": "Ekonomim",
+      "readTime": "3 dk okuma",
+      "url": "https://www.ekonomim.com/ekonomi/celik-devinden-borc-krizi-hamlesi-devlet-destegine-basvurdu-haberi-939437",
+      "body": [
+        "Küresel ölçekte sıkılaşan finansal koşullar ve yüksek faiz ortamı, sermaye yoğun sanayi devlerini zorlamaya devam ediyor.",
+        "Rusya'nın önde gelen çelik boru üreticilerinden TMK, artan borç servisi maliyetleri karşısında operasyonel sürekliliğini koruyabilmek amacıyla devlet desteği arayışına girdi ve alacaklı bankalarla yeniden yapılandırma görüşmelerini başlattı."
+      ],
+      "commentary": "Yüksek faizlerin sanayi üzerindeki baskısı derinleştikçe, büyük ölçekli şirketlerin borç yapılandırma haberlerinin artması kaçınılmaz bir döneme işaret ediyor."
+    },
+    {
+      "id": "iranin-petrol-gelirlerinde-milyarlik-kayip",
+      "isHero": false,
+      "isColumn": false,
+      "isEssay": false,
+      "category": "Ekonomi & Merkez Bankaları",
+      "title": "İran'da Savaş ve Yaptırımlar Ekonomiyi Vurdu: 24 Milyar Dolarlık Petrol Geliri Kaybı",
+      "excerpt": "İranlı ekonomist Ali Macidi, ABD ve İsrail saldırılarının ardından uygulanan ağır yaptırımlar ve ablukalar nedeniyle ülkenin petrol ihracatında yaklaşık 24 milyar dolarlık gelir kaybı yaşadığını bildirdi.",
+      "author": "Ekonomi Servisi",
+      "source": "Anadolu Ajansı",
+      "readTime": "3 dk okuma",
+      "url": "https://www.aa.com.tr/tr/ekonomi/iranli-ekonomist-macidi-savas-sonrasi-iranin-petrol-gelirlerinde-24-milyar-dolarlik-kayip-yasandi/4169018",
+      "body": [
+        "Orta Doğu'daki askeri gerilimlerin ekonomik maliyeti netleşmeye başladı. İranlı eski diplomat ve ekonomist Ali Macidi'nin paylaştığı verilere göre, enerji altyapısına yönelik baskılar ve yaptırımlar ülkenin ana gelir kalemi olan petrol ihracatını felç etti.",
+        "Yaşanan bu devasa gelir kaybının, ülkenin iç ekonomik istikrarını ve kamu maliyesini orta vadede daha da zor duruma sokması bekleniyor."
+      ],
+      "commentary": "Jeopolitik çatışmaların fiat para ve yerel ekonomiler üzerindeki yıkıcı etkisi, enerji gelirlerine bağımlı rejimlerin kırılganlığını gözler önüne seriyor."
+    },
+    {
+      "id": "abdde-yeni-konut-satislari-dort-yilin-en-dusugunde",
+      "isHero": false,
+      "isColumn": false,
+      "isEssay": false,
+      "category": "Ekonomi & Merkez Bankaları",
+      "title": "ABD'de Yeni Konut Satışları Yüksek Faizlerin Etkisiyle Dört Yılın En Düşük Seviyesinde",
+      "excerpt": "ABD'de kasım ayında yeni konut satışları aylık yüzde 11,1 azalarak yıllıklandırılmış bazda 562 bine geriledi ve Eylül 2022'den bu yana en düşük seviyesini gördü.",
+      "author": "Ekonomi Servisi",
+      "source": "Bloomberg HT",
+      "readTime": "3 dk okuma",
+      "url": "https://www.bloomberght.com/abd-de-yeni-konut-satislari-dort-yilin-en-dusuk-seviyesinde-3798666",
+      "body": [
+        "Amerika Birleşik Devletleri gayrimenkul piyasası, merkez bankasının uzun süredir sürdürdüğü sıkı para politikasının yansımalarını derinden hissetmeye devam ediyor.",
+        "Kasım ayında beklentilerin altında kalan yeni konut satış verileri, borçlanma maliyetlerinin yüksek kalmasının konut talebini nasıl baskıladığını net bir şekilde ortaya koydu."
+      ],
+      "commentary": "Konut piyasasındaki yavaşlama, faiz indirim döngüsünün zamanlaması ve hanehalkı harcama eğilimleri açısından öncü bir gösterge olmayı sürdürüyor."
+    },
+    {
+      "id": "cyberspace-will-never-be-independent",
+      "isHero": false,
+      "isColumn": false,
+      "isEssay": true,
+      "category": "İktisat & Makaleler",
+      "title": "Siber Uzay Hiçbir Zaman Bağımsız Olamayacak",
+      "excerpt": "Yapay zeka teknolojisi, geleneksel teknik denetimlerden düzenleme ve dava süreçlerine kadar mevcut yönetişim mekanizmalarını zorlamaya devam ediyor.",
+      "author": "Katharina Pistor",
+      "source": "Project Syndicate",
+      "readTime": "4 dk okuma",
+      "url": "https://www.project-syndicate.org/commentary/regulation-is-needed-to-discipline-ai-firms-as-tort-law-is-insufficient-by-katharina-pistor-2026-12",
+      "body": [
+        "Yapay zeka sistemleri, geleneksel hukuk ve düzenleme araçlarını baypas ederek hızla büyüyor. Haksız fiil hukuku ve piyasa denetimleri bu devasa hıza ayak uydurmakta yetersiz kalıyor.",
+        "Teknoloji firmalarının kendi kendini denetlemesi beklentisinin karşılıksız kaldığı bu dönemde, hükümetlerin doğrudan müdahale ederek etkili güvenlik sınırları çizmesi artık kaçınılmaz bir zorunluluktur."
+      ],
+      "commentary": "Dijital ekosistemin başıboş büyümesi, ulus devletlerin yeniden regülasyon gücünü merkeze alacağı yeni bir dönemin habercisidir."
+    },
+    {
+      "id": "why-tv-prices-are-beating-inflation",
+      "isHero": false,
+      "isColumn": false,
+      "isEssay": true,
+      "category": "İktisat & Makaleler",
+      "title": "Televizyon Fiyatları Neden Enflasyona Meydan Okuyor?",
+      "excerpt": "Genel tüketici sepetindeki ürünlerin fiyatları sürekli artarken, televizyonlar neden her geçen gün daha iyi bir fiyat-fayda dengesi sunuyor?",
+      "author": "BBC Business",
+      "source": "BBC Business",
+      "readTime": "3 dk okuma",
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+      "body": [
+        "Enflasyonist baskıların domine ettiği küresel ekonomide elektronik eşyalar, özellikle de televizyonlar genel trendin aksine ucuzluyor veya değerini koruyor.",
+        "Bu durumun ardında üretim teknolojilerindeki hızlı ölçek ekonomisi, tedarik zinciri verimliliği ve üreticilerin veri/reklam gelir modellerine odaklanarak donanımı maliyetine yakın fiyatlandırması yatıyor."
+      ],
+      "commentary": "Tüketim mallarındaki fiyat ayrışmaları, teknolojik entegrasyonun ve iş modeli inovasyonlarının klasik iktisadi maliyet teorilerini nasıl büktüğünü gösteriyor."
+    },
+    {
+      "id": "roblox-sued-for-empty-promises",
+      "isHero": false,
+      "isColumn": false,
+      "isEssay": true,
+      "category": "İktisat & Makaleler",
+      "title": "Roblox 'Çocuk Güvenliği' Konusundaki Boş Vaatleri Nedeniyle Davalık Oldu",
+      "excerpt": "ABD federal ajansı, popüler oyun platformu Roblox'u çocuk güvenliğinden ziyade ticari gelirleri önceliklendirmekle suçlıyor.",
+      "author": "BBC Business",
+      "source": "BBC Business",
+      "readTime": "3 dk okuma",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
+      "body": [
+        "Dijital platformların çocuk kullanıcı güvenliği ile ticari büyüme hedefleri arasındaki çelişki yasal mercilerin masasına taşındı.",
+        "ABD'deki federal kurumlar, oyun platformlarının güvenlik taahhütlerinin yetersiz kaldığını ve gelir odaklı politikaların denetlenmesi gerektiğini savunuyor."
+      ],
+      "commentary": "Platform ekonomisinde regülasyon eksikliği, tüketici hakları ve çocuk güvenliği ekseninde yeni hukuki yaptırımların önünü açıyor."
+    },
+    {
+      "id": "ilk-baski-yorum-2027ye-girerken-maliyetler",
       "isHero": false,
       "isColumn": true,
+      "isEssay": false,
       "category": "Köşe Yazıları",
-      "title": "Rakamlar Büyürken Alınan Yol: Asgari Ücret ve Gerçekler",
-      "excerpt": "Yeni yılda geçerli olacak asgari ücret açıklandı ama ne işçinin ne de işverenin yüzü tam anlamıyla gülüyor.",
-      "author": "İlk Baskı Editoryal Yorumu",
+      "title": "2027'ye Girerken: Rakamların Arkasındaki Gerçek Hayat",
+      "excerpt": "Sabah kahvesi eşliğinde baktığımız asgari ücret rakamları, çelik devlerinin borç krizleri ve jeopolitik dalgalanmalar bize tek bir şeyi söylüyor: Küresel ekonomi yeni bir denge arayışında.",
+      "author": "İlk Baskı Editoryal",
+      "source": "İlk Baskı Editoryal Yorumu",
+      "readTime": "4 dk okuma",
+      "url": "",
+      "body": [
+        "Takvimler 2026'nın son günlerini gösterirken, masamızdaki bültenler bize sarsıcı bir dönemin kapısını aralıyor. Bir tarafta %30 artışla 36 bin 521 TL olarak belirlenen asgari ücretin yarattığı geçim tartışmaları, diğer tarafta SP'nin enflasyon uyarıları... Rakamlar kağıt üstünde büyüyor gibi görünse de sokaktaki alım gücü erozyonu durmuş değil.",
+        "Dünya genelinde ise tablo farklı okunmuyor. Rusya'daki çelik devlerinin devlet kapısını çalması, ABD'de konut piyasasının dört yılın dibine vurması ve enerji piyasalarındaki güven bunalımı, sıkı para politikasının rüzgarının sert estiğini kanıtlıyor. Yeni yılda bizi bekleyen en büyük meydan okuma, büyüme hırsı ile sosyal adalet arasındaki o ince çizgiyi tutturabilmek olacak."
+      ],
+      "commentary": "Ekonomi politikaları, yalnızca makro verilerin düzeltilmesi değil, toplumsal dokunun korunması sorumluluğunu da omuzlamak zorundadır."
+    },
+    {
+      "id": "ilk-baski-yorum-teknoloji-ve-regulasyon",
+      "isHero": false,
+      "isColumn": true,
+      "isEssay": false,
+      "category": "Köşe Yazıları",
+      "title": "Algoritmaların Gölgesinde Güven ve Regülasyon",
+      "excerpt": "Yapay zekanın sınır tanımaz ilerlemesi ve siber saldırıların kurumsal maliyetleri, dijital dünyada 'serbest piyasa' masalının sonuna geldiğimizi gösteriyor.",
+      "author": "İlk Baskı Editoryal",
       "source": "İlk Baskı Editoryal Yorumu",
       "readTime": "3 dk okuma",
       "url": "",
       "body": [
-        "Her Aralık ayının sonunda yaşanan o malum bekleyiş nihayet bitti. 2027 yılı için belirlenen 36 bin 521 liralık asgari ücret kağıt üzerinde büyük bir rakam gibi duruyor. Ancak enflasyonun tenceredeki yakan yüzü düşünüldüğünde, bu rakamın ne kadar hızlı eridiğini maalesef tecrübe ediyoruz.",
-        "TÜRK-İŞ ve HAK-İŞ'in masadan kalkarken yaptığı itirazlar sadece birer sendikal refleks değil; sokaktakinin, market reyonuna bakanın gerçeği. Öte yandan Ticaret Bakanlığı'nın fahiş fiyat uyarıları önemli ama denetim mekanizmaları sıkı çalışmadığı sürece bu zamlar kaşıkla verilip kepçeyle geri alınmaya devam edecek.",
-        "Çözüm sadece rakamları artırmakta değil; enflasyon canavarını dizginleyip paranın alım gücünü kalıcı olarak koruyabilmekte yatıyor."
+        "Siber güvenlik açıklarından yapay zeka denetimlerine kadar teknoloji dünyası artık başıboş bırakılamayacak kadar büyük bir ekonomik güç. Avusturyalı enerji şirketine düzenlenen siber saldırıda binlerce müşterinin verisinin sızması, dijital altyapımızın ne kadar kırılgan olduğunu bir kez daha hatırlattı.",
+        "Devletlerin ve uluslararası otoritelerin teknoloji devlerine karşı daha sert regülasyonlar getirmesi, önümüzdeki dönemin en belirgin trendi olacak. Güvenin en kıymetli para birimi haline geldiği bir çağda yaşıyoruz."
       ],
-      "commentary": "Bu yazı ne anlama geliyor? Ekonomik göstergelerdeki iyileşme iddialarının, dar gelirlinin mutfağındaki gerçeklikle örtüşmesi için yapısal reformlara ihtiyaç duyulduğunun altını çiziyor."
+      "commentary": "Teknolojide denetimsizlik dönemi kapanırken, güvenlik ve mahremiyet yeni dünya düzeninin temel taşı oluyor."
     },
     {
-      "id": "kose-yazisi-dijital-kirilganlik",
+      "id": "ilk-baski-yorum-jeopolitik-ve-enerji",
       "isHero": false,
       "isColumn": true,
+      "isEssay": false,
       "category": "Köşe Yazıları",
-      "title": "Nakit Paraya Dönüş Sinyali: Dijital Dünyanın Güvenlik Açığı",
-      "excerpt": "Avrupa Merkez Bankası'nın 'evde nakit bulundurun' uyarısı, kusursuz sandığımız dijital finansal sistemin Achilles tabanını gösteriyor.",
-      "author": "İlk Baskı Editoryal Yorumu",
+      "title": "Enerjide Güven Esaslı Yeni Bir Dengeye Doğru",
+      "excerpt": "Uluslararası Enerji Ajansı'nın vurguladığı gibi, 2027'de enerji işbirliklerinin temel Kriteri 'güven' olacak. Savaşların gölgesindeki tedarik zincirleri yeniden örülüyor.",
+      "author": "İlk Baskı Editoryal",
       "source": "İlk Baskı Editoryal Yorumu",
       "readTime": "3 dk okuma",
       "url": "",
       "body": [
-        "Cüzdanlarımızda kartlardan başka bir şey taşımadığımız, her alışverişi bir bip sesiyle hallettiğimiz o konforlu dönemin bir arka yüzü var: Siber tehditler.",
-        "Avrupa Merkez Bankası'nın bankalara yönelik artan siber saldırılar nedeniyle vatandaşlara 'evde acil durum nakdi bulundurun' demesi, aslında dijital çağın konforlu ama bir o kadar da kırılgan yapısını suratımıza çarpıyor. Dün Paribu'da yaşanan geçici durdurma da yerel ölçekte benzer bir endişenin tahliliydi.",
-        "Tamamen dijitalleşen bir dünyanın, olası bir büyük kesinti ya da siber saldırıda ne kadar savunmasız kalabileceğini unutmamak gerekiyor."
+        "İran'ın petrol gelirlerindeki milyarlarca dolarlık kayıplar ve bölgesel ablukalar, enerji güvenliğinin ulusal güvenlikten ayrı düşünülemeyeceğini bir kez daha kanıtladı. Fatih Birol'un belirttiği üzere, 2027 yılı enerji piyasalarında güven odaklı ittifakların yılı olacak.",
+        "Türkiye'nin Avrupa'nın hamlelerine karşı kendi sanayi ve otomotiv dönüşüm planını devreye sokması da bu küresel ayrışma ve kendi kendine yetme stratejisinin somut bir parçasıdır."
       ],
-      "commentary": "Bu yazı ne anlama geliyor? Teknolojiye olan körü körüne bağımlılığın getirdiği riskleri hatırlatıyor ve geleneksel tedbirlerin tamamen rafa kaldırılamayacağını savunuyor."
+      "commentary": "Küresel tedarik zincirlerinde maliyet optimizasyonunun yerini jeopolitik güvenlik ve tedarik garantisi alıyor."
+    }
+  ],
+  "quotes": [
+    {
+      "author": "Karen Vartapetov",
+      "handle": "",
+      "role": "S&P Global Ratings CEE ve Türkiye Direktörü",
+      "text": "2027 yıl sonu için öngördüğümüz yüzde 20,8'lik enflasyon tahminimiz üzerinde, gerçekleşen asgari ücret artışı yukarı yönlü belirgin bir risk oluşturuyor.",
+      "date": "23 Aralık 2026, Çarşamba",
+      "url": "https://www.bloomberght.com/s-p-den-asgari-ucret-aciklamasi-3798634"
     },
     {
-      "id": "kose-yazisi-jeopolitik-firtina",
-      "isHero": false,
-      "isColumn": true,
-      "category": "Köşe Yazıları",
-      "title": "Hürmüz'den Yükselen Dumanlar ve Küresel Enerji Dengesi",
-      "excerpt": "Hürmüz Boğazı'nda mayına çarpan tankerler, dünyanın en hassas damarlarından birinin yeniden tehlike altında olduğunu gösterdi.",
-      "author": "İlk Baskı Editoryal Yorumu",
-      "source": "İlk Baskı Editoryal Yorumu",
-      "readTime": "3 dk okuma",
-      "url": "",
-      "body": [
-        "Dünya haritasına baktığımızda bazı noktaların ne kadar hayati olduğunu her krizde yeniden hatırlıyoruz. Hürmüz Boğazı'nda mayına çarpan iki petrol tankeri, sadece iki geminin kaza yapmasından ibaret değil.",
-        "Küresel enerji damarlarının ne denli kırılgan bir jeopolitik fırtınanın ortasında kaldığının canlı kanıtı. Bir yandan Rusya'nın enerji bütçesini düşüş beklentisiyle hazırlaması, diğer yandan Orta Doğu'daki bu tür çatışmalar, önümüzdeki yıl enerji piyasalarının yine fırtınalı geçeceğini söylüyor.",
-        "Barış ve diplomasi kanalları tıkandıkça, faturayı her zamanki gibi küresel tüketici ödüyor."
-      ],
-      "commentary": "Bu yazı ne anlama geliyor? Yerel gibi görünen denizcilik kazalarının aslında küresel enflasyon ve enerji maliyetleri üzerinde ne kadar büyük domino etkisi yaratabileceğini vurguluyor."
+      "author": "Mehmet Fatih Kacır",
+      "handle": "",
+      "role": "Sanayi ve Teknoloji Bakanı",
+      "text": "Yanı başındaki en büyük ticaret ortaklarından birini tanımların dışında tutmak AB'nin yeni sanayileşme amaçlarıyla bağdaşmaz ve en çok AB'ye kaybettirir.",
+      "date": "23 Aralık 2026, Çarşamba",
+      "url": "https://www.bloomberght.com/bakan-kacir-otomotivde-yatirim-ve-donusum-programi-ilan-edecegiz-3798658"
+    },
+    {
+      "author": "Fatih Birol",
+      "handle": "",
+      "role": "Uluslararası Enerji Ajansı (IEA) Başkanı",
+      "text": "ABD/İsrail-İran Savaşı'nın etkileri 2027'de de enerji piyasalarında hissedilecek; enerji işbirliklerinde 'güven' unsuru kilit rol oynamaya devam edecek.",
+      "date": "23 Aralık 2026, Çarşamba",
+      "url": "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-2027de-enerji-isbirliklerinin-guven-odakli-olacagini-belirtti/4168657"
     }
   ],
   "calendar": [
     {
-      "time": "Gün içi",
+      "time": "Ocak 2027 Başı",
       "region": "TR",
-      "title": "Ekrem İmamoğlu'nun siyasal casusluk davası dördüncü duruşması takip ediliyor",
+      "title": "Sanayi ve Teknoloji Bakanlığı Otomotiv Yatırım ve Dönüşüm Planı Açıklaması",
       "importance": "Yüksek"
     },
     {
-      "time": "09:00",
-      "region": "TR",
-      "title": "Paribu'daki güvenlik incelemesi ve işlemlerin yeniden açılma durumu",
+      "time": "Ocak 2027",
+      "region": "RS",
+      "title": "Dejan Soskic liderliğindeki yeni Sırbistan hükümetinin güven oylaması süreci",
       "importance": "Orta"
     },
     {
-      "time": "Gün içi",
-      "region": "EU",
-      "title": "Avrupa genelinde siber güvenlik ve bankacılık altyapı önlemlerine ilişkin gelişmeler",
-      "importance": "Orta"
+      "time": "Ocak 2027",
+      "region": "TR",
+      "title": "Yeni yılın ilk iş günlerinde asgari ücretin piyasa fiyatlamalarına ve enflasyon beklentilerine yansımalarının takibi",
+      "importance": "Yüksek"
     }
   ]
 }
