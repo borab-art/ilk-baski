@@ -1,9 +1,8 @@
 """
-İlk Baskı — Aşama 3: Otomatik Editör & HTML Baskı Üretici
-data/raw_news.json içindeki haberleri Gemini API (GEMINI_API_KEY) ile
-yorumlamalı bir sabah gazetesi sayısına (3 cümlede özet, manşet, seçkin haberler,
-"Bu ne anlama geliyor?" kutuları ve 3 köşe yazısı) dönüştürür.
-Anahtar tanımlı değilse mevcut haberlerle yedek (fallback) baskı üretir.
+İlk Baskı v2.0 — Otomatik Editör & HTML Baskı Üretici
+- Çoklu model yedeği + üstel geri çekilmeli (retry/backoff) 503/404/429 koruması
+- Nobel ödüllü iktisatçılar ve düşünce kuruluşları (Project Syndicate vb.) için ayrı makale bölümü
+- X / Twitter tarzı şık alıntı kartları (config/quotes.json + haber içindeki gerçek açıklamalar)
 """
 
 from __future__ import annotations
@@ -11,12 +10,15 @@ from __future__ import annotations
 import json
 import os
 import re
+import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 RAW_NEWS_PATH = ROOT / "data" / "raw_news.json"
+QUOTES_PATH = ROOT / "config" / "quotes.json"
 TEMPLATE_PATH = ROOT / "templates" / "gazete_template.html"
 OUT_HTML_PATH = ROOT / "docs" / "index.html"
 OUT_JSON_PATH = ROOT / "data" / "latest_edition.json"
@@ -29,9 +31,83 @@ DAYS_TR = [
     "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"
 ]
 
+DEFAULT_MODEL_CHAIN = [
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
+    "gemini-4-hydrogen",
+]
+
 
 def format_tr_date(dt: datetime) -> str:
     return f"{dt.day} {MONTHS_TR[dt.month]} {dt.year}, {DAYS_TR[dt.weekday()]}"
+
+
+def load_manual_quotes() -> list[dict]:
+    if not QUOTES_PATH.exists():
+        return []
+    try:
+        items = json.loads(QUOTES_PATH.read_text(encoding="utf-8"))
+        return [q for q in items if q.get("active", True)]
+    except Exception:
+        return []
+
+
+def request_gemini_with_fallback(prompt: str, api_key: str) -> dict | None:
+    preferred = os.environ.get("GEMINI_MODEL", "").strip()
+    chain = []
+    if preferred:
+        chain.append(preferred)
+    for m in DEFAULT_MODEL_CHAIN:
+        if m not in chain:
+            chain.append(m)
+
+    payload = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "temperature": 0.45,
+            "responseMimeType": "application/json",
+        },
+    }
+    body_bytes = json.dumps(payload).encode("utf-8")
+
+    for model in chain:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+        for attempt in range(1, 3):
+            try:
+                print(f"[DENEME] Model: {model} (deneme {attempt}/2)")
+                req = urllib.request.Request(
+                    url,
+                    data=body_bytes,
+                    headers={"Content-Type": "application/json"},
+                    method="POST",
+                )
+                with urllib.request.urlopen(req, timeout=75) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                text = data["candidates"][0]["content"]["parts"][0]["text"]
+                text = re.sub(r"^```json\s*|\s*```$", "", text.strip())
+                parsed = json.loads(text)
+                print(f"[BAŞARILI] {model} ile baskı üretildi.")
+                return parsed
+            except urllib.error.HTTPError as exc:
+                print(f"[UYARI] {model} HTTP {exc.code}: {exc.reason}")
+                if exc.code == 404:
+                    # Model adı mevcut değil -> bir sonraki modele geç
+                    break
+                if exc.code in (429, 500, 502, 503, 504) and attempt < 2:
+                    wait_sec = 4 * attempt
+                    print(f"[BEKLEME] {wait_sec} sn sonra tekrar denenecek...")
+                    time.sleep(wait_sec)
+                    continue
+                break
+            except Exception as exc:
+                print(f"[UYARI] {model} hata: {exc}")
+                if attempt < 2:
+                    time.sleep(3)
+                    continue
+                break
+
+    print("[HATA] Tüm Gemini modelleri başarısız oldu; yedek (fallback) baskıya geçiliyor.")
+    return None
 
 
 def call_gemini_editor(raw_items: list[dict], tr_date: str) -> dict | None:
@@ -40,25 +116,25 @@ def call_gemini_editor(raw_items: list[dict], tr_date: str) -> dict | None:
         print("[BİLGİ] GEMINI_API_KEY tanımlı değil; yedek (fallback) modda baskı üretilecek.")
         return None
 
-    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip()
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-
-    digest_input = json.dumps(raw_items[:28], ensure_ascii=False, indent=2)
+    digest_input = json.dumps(raw_items[:36], ensure_ascii=False, indent=2)
     prompt = f"""
 Sen "İlk Baskı" adlı bağımsız, sakin, tarafsız ve yorumlamalı dijital sabah gazetesinin genel yayın yönetmenisin.
 Bugünün tarihi: {tr_date}.
 
-Aşağıda güvenilir yerli ve yabancı RSS kaynaklarından çekilmiş güncel haberler var:
+Aşağıda güvenilir yerli ve yabancı RSS kaynaklarından (BBC, DW, AA, Bloomberg HT, Ekonomim, Project Syndicate, ECB vb.) çekilmiş güncel haberler ve iktisat makaleleri var:
 {digest_input}
 
 Görevlerin:
-1. Kuru veri yığmak yerine en kritik gelişmeleri seç. Her haberde sadece gerçekten anlamlı 1-2 rakamı koru.
-2. Ekonomi, merkez bankaları (TCMB, Fed, ECB), IMF/Dünya Bankası, altın/döviz, otomotiv ve Türkiye/dünya siyaseti dengesini gözet.
-3. Yabancı dildeki (İngilizce) önemli haberleri doğal ve akıcı Türkçeye çevirerek harmanla.
-4. "three_sentence_summary": Sabah kahvesi eşliğinde okunacak tam 3 kısa ve vurucu cümle üret.
-5. "articles": 1 adet manşet (`isHero: true`) ve 4-5 adet seçkin haber (`isHero: false`, `isColumn: false`). Her birinde `commentary` ("Bu gelişme ne anlama geliyor?") alanı olsun.
-6. "articles" listesine 3 adet köşe yazısı ekle (`isColumn: true`, `category: "Köşe Yazıları"`). Bunlar doğrudan bugünün haberlerinden beslenen, sohbet tadında ama derinlikli analizler olsun; `source` alanına "İlk Baskı Editoryal Yorumu" yaz.
-7. "calendar": O güne dair haberlerde geçen en önemli 3-5 takip maddesi/beklentisi (yoksa boş liste döndür, asla veri uydurma).
+1. Kuru veri yığmak yerine en kritik gelişmeleri seç. Her haberde yalnızca anlamlı 1-2 rakamı koru.
+2. İngilizce başlık ve makaleleri akıcı, doğal Türkçeye çevirerek harmanla.
+3. "three_sentence_summary": Sabah kahvesi eşliğinde okunacak tam 3 kısa ve vurucu cümle üret.
+4. "articles" listesinde şunlar olsun:
+   - 1 adet manşet (`isHero: true`)
+   - 5 adet seçkin haber (`isHero: false`, `isColumn: false`, `isEssay: false`)
+   - 3 adet **İktisat & Makaleler** özeti (`isEssay: true`, `category: "İktisat & Makaleler"` — öncelikle Project Syndicate ve diğer derinlikli analizlerden; kaynakta varsa yazar/kurum adını koru, asla uydurma!)
+   - 3-4 adet özgün **Köşe Yazısı** (`isColumn: true`, `category: "Köşe Yazıları"` — bugünün ana temalarını uzun vadeli perspektifle yorumlayan, sohbet tadında yazılar; `source` alanına "İlk Baskı Editoryal Yorumu" yaz.)
+5. "quotes": Haber metinlerinde doğrudan geçen veya önde gelen iktisatçıların / merkez bankası yetkililerinin gerçekten ifade ettiği 2-3 kısa değerlendirmeyi X/Twitter alıntı kartı biçiminde çıkar. **ASLA uydurma alıntı veya sahte @handle yazma**; `handle` alanı yalnızca gerçekten biliniyorsa veya boş bırakılarak `role` alanında kurum/unvan yazılsın, `url` olarak orijinal haber linkini ver.
+6. "calendar": Haberlerde geçen en önemli 3-4 takip maddesi (yoksa boş liste döndür, uydurma).
 
 Yalnızca geçerli JSON döndür. Şema:
 {{
@@ -70,15 +146,26 @@ Yalnızca geçerli JSON döndür. Şema:
       "id": "benzersiz-slug",
       "isHero": true,
       "isColumn": false,
-      "category": "Ekonomi & Merkez Bankaları | Türkiye | Otomotiv | Dünya & Jeopolitik | Köşe Yazıları",
+      "isEssay": false,
+      "category": "Ekonomi & Merkez Bankaları | Türkiye | Otomotiv | Dünya & Jeopolitik | İktisat & Makaleler | Köşe Yazıları",
       "title": "...",
       "excerpt": "...",
       "author": "...",
       "source": "Kaynak adı",
-      "readTime": "2 dk okuma",
+      "readTime": "3 dk okuma",
       "url": "Varsa orijinal bağlantı, yoksa boş string",
       "body": ["Paragraf 1", "Paragraf 2"],
       "commentary": "Bu gelişme ne anlama geliyor?"
+    }}
+  ],
+  "quotes": [
+    {{
+      "author": "Kişi veya Kurum",
+      "handle": "",
+      "role": "Unvan / Kurum",
+      "text": "Kısa ve net alıntı/özet cümle",
+      "date": "{tr_date}",
+      "url": "Kaynak linki"
     }}
   ],
   "calendar": [
@@ -87,36 +174,19 @@ Yalnızca geçerli JSON döndür. Şema:
 }}
 """.strip()
 
-    payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "temperature": 0.4,
-            "responseMimeType": "application/json",
-        },
-    }
-
-    req = urllib.request.Request(
-        url,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-
-    text = data["candidates"][0]["content"]["parts"][0]["text"]
-    text = re.sub(r"^```json\s*|\s*```$", "", text.strip())
-    return json.loads(text)
+    return request_gemini_with_fallback(prompt, api_key)
 
 
 def build_fallback_edition(raw_items: list[dict], tr_date: str) -> dict:
     selected = raw_items[:6]
     articles = []
     for idx, item in enumerate(selected):
+        is_essay = item.get("category_hint") == "İktisat & Makaleler"
         articles.append({
             "id": f"rss-{idx+1}",
             "isHero": idx == 0,
             "isColumn": False,
+            "isEssay": is_essay,
             "category": item.get("category_hint", "Dünya & Jeopolitik"),
             "title": item["title"],
             "excerpt": item.get("summary") or "Günün öne çıkan gelişmelerinden biri.",
@@ -126,54 +196,21 @@ def build_fallback_edition(raw_items: list[dict], tr_date: str) -> dict:
             "url": item.get("url", ""),
             "body": [
                 item.get("summary") or item["title"],
-                "Bu başlığın tam editoryal yorumu ve köşe yazısı sentezi için GitHub Secrets veya yerel ortamınızda GEMINI_API_KEY tanımlayabilirsiniz."
+                "API servisleri geçici olarak yanıt veremediğinde bu haber yedek (fallback) modda ham RSS özetiyle gösterilir."
             ],
-            "commentary": "Otomatik özet modu: API anahtarı eklendiğinde bu kutuda haberin piyasa ve gündem etkisi sakin bir dille yorumlanacaktır."
+            "commentary": "Bir sonraki otomatik veya manuel çalıştırmada yorumlu özet tekrar üretilecektir."
         })
-
-    if not articles:
-        articles.append({
-            "id": "bos-baski",
-            "isHero": True,
-            "isColumn": False,
-            "category": "Ekonomi & Merkez Bankaları",
-            "title": "Bugün için henüz yeni RSS verisi çekilemedi",
-            "excerpt": "Önce `python fetch_news.py` komutunu çalıştırarak güncel haberleri toplayın.",
-            "author": "Editör",
-            "source": "Sistem Mesajı",
-            "readTime": "1 dk okuma",
-            "url": "",
-            "body": ["RSS kaynaklarından veri toplandığında bu sayfa otomatik olarak günün başlıklarıyla dolacaktır."],
-            "commentary": "İnternet bağlantısı veya RSS akış adreslerini config/feeds.json dosyasından kontrol edebilirsiniz."
-        })
-
-    articles.append({
-        "id": "kose-otomatik",
-        "isHero": False,
-        "isColumn": True,
-        "category": "Köşe Yazıları",
-        "title": "Sabah Okumasında Gürültüyü Azaltmak",
-        "excerpt": "GEMINI_API_KEY tanımlandığında bu bölüm her sabah günün en kritik 3 temasına odaklanan özgün köşe yazılarıyla otomatik güncellenir.",
-        "author": "İlk Baskı · Editoryal",
-        "source": "İlk Baskı Editoryal Yorumu",
-        "readTime": "2 dk okuma",
-        "url": "",
-        "body": [
-            "Bu alan otomatik olarak günün ekonomi, merkez bankaları ve jeopolitik başlıklarını sakin bir üslupla yorumlayan köşe yazıları için ayrılmıştır.",
-            "Ücretsiz bir Gemini API anahtarı ekleyip otomasyonu çalıştırdığınızda, her sabah 3 farklı perspektif yazısı burada hazır olacaktır."
-        ],
-        "commentary": "Kurulum adımları için README.md dosyasına göz atabilirsiniz."
-    })
 
     return {
         "date_label": tr_date,
-        "issue_note": "Otomatik RSS Baskısı",
+        "issue_note": "Otomatik RSS Yedek Baskısı",
         "three_sentence_summary": [
-            "RSS kaynaklarından günün en güncel başlıkları başarıyla toplandı.",
-            "Aşağıdaki kartlara tıklayarak kaynak bağlantısına ve özet metne ulaşabilirsiniz.",
-            "GEMINI_API_KEY eklendiğinde her sabah tam yorumlu manşet ve köşe yazıları otomatik üretilir."
+            "Günün güncel RSS başlıkları başarıyla toplandı.",
+            "Yapay zekâ editörü anlık yoğunluk nedeniyle yedek modda çalıştı; ham başlık ve kaynak linkleri hazır.",
+            "Bir sonraki sabah baskısında tam yorumlu özet ve köşe yazıları otomatik olarak güncellenecektir."
         ],
         "articles": articles,
+        "quotes": [],
         "calendar": []
     }
 
@@ -196,6 +233,12 @@ def main() -> None:
     edition = call_gemini_editor(raw_items, tr_date)
     if edition is None:
         edition = build_fallback_edition(raw_items, tr_date)
+
+    # Manuel X/Twitter alıntıları varsa üste ekle
+    manual_quotes = load_manual_quotes()
+    if manual_quotes:
+        existing_quotes = edition.get("quotes") or []
+        edition["quotes"] = manual_quotes + existing_quotes
 
     OUT_JSON_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_JSON_PATH.write_text(json.dumps(edition, ensure_ascii=False, indent=2), encoding="utf-8")

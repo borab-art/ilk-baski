@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
   <title>İlk Baskı — Günlük Sabah Gazetesi</title>
   <meta name="theme-color" content="#9F1239" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -74,7 +75,7 @@
             İlk <span class="text-accent dark:text-rose-400 italic font-semibold">Baskı</span>
           </h1>
           <p class="mt-1 text-[11px] sm:text-xs uppercase tracking-[0.22em] text-stone-500 dark:text-stone-400">
-            Günün En Önemli Başlıkları, Sakin Yorumlar ve Sabah Köşesi
+            Günün Manşetleri, Dünya İktisatçıları ve Sabah Köşesi
           </p>
         </button>
       </div>
@@ -84,6 +85,7 @@
   </header>
 
   <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-10">
+    <!-- 3 Cümlede Sabah Özeti -->
     <section class="rounded-2xl bg-paperDark dark:bg-nightCard border border-stone-200 dark:border-nightBorder p-4 sm:p-5">
       <div class="flex items-center gap-2 mb-3">
         <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-accent dark:text-rose-400">
@@ -93,8 +95,10 @@
       <div id="threeSentenceBox" class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm leading-relaxed text-inkSoft dark:text-stone-300"></div>
     </section>
 
+    <!-- Manşet -->
     <section id="heroSection"></section>
 
+    <!-- Haberler + Takvim -->
     <section class="grid grid-cols-1 lg:grid-cols-12 gap-8">
       <div class="lg:col-span-8 space-y-6">
         <div class="flex items-end justify-between border-b border-stone-300 dark:border-nightBorder pb-2">
@@ -105,7 +109,7 @@
       </div>
 
       <aside class="lg:col-span-4 space-y-6">
-        <div id="calendarCard" class="rounded-2xl bg-white dark:bg-nightCard border border-stone-200 dark:border-nightBorder p-5 shadow-sm">
+        <div class="rounded-2xl bg-white dark:bg-nightCard border border-stone-200 dark:border-nightBorder p-5 shadow-sm">
           <div class="flex items-center justify-between mb-4">
             <h3 class="font-editorial text-lg font-bold text-ink dark:text-stone-100 flex items-center gap-2">
               <i data-lucide="calendar-clock" class="w-4 h-4 text-accent dark:text-rose-400"></i> Bugün İzlenecekler
@@ -116,15 +120,39 @@
         </div>
 
         <div class="rounded-2xl bg-navy text-white p-5 space-y-3 shadow-sm">
-          <span class="inline-block text-[10px] font-bold uppercase tracking-[0.18em] text-amber-300">Otomatik Sabah Baskısı</span>
-          <h3 class="font-editorial text-xl font-bold leading-snug">Her Sabah Tek Dokunuşla Güncel</h3>
+          <span class="inline-block text-[10px] font-bold uppercase tracking-[0.18em] text-amber-300">İlk Baskı v2.0</span>
+          <h3 class="font-editorial text-xl font-bold leading-snug">Derinlikli İktisat ve Alıntılar</h3>
           <p class="text-sm text-stone-200 leading-relaxed">
-            Bu sayfayı telefonunuzun tarayıcısından <strong>Ana Ekrana Ekle</strong> seçeneğiyle kaydederek kendi haber uygulamanız gibi açabilirsiniz.
+            Artık Project Syndicate kaynaklı dünya iktisatçısı makaleleri ve X / küresel gündemden şık alıntı kartları da her sabah sayfanızda.
           </p>
         </div>
       </aside>
     </section>
 
+    <!-- Dünya İktisatçıları & Makaleler -->
+    <section id="essaysSection" class="hidden pt-4 border-t-2 border-navy/80 dark:border-sky-800 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-navy dark:text-sky-300">Project Syndicate & Küresel Düşünce</span>
+          <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-ink dark:text-stone-100 mt-0.5">Dünya İktisatçıları & Makaleler</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-stone-500 dark:text-stone-400">Nobel ödüllü iktisatçılar ve önde gelen düşünce kuruluşlarından seçkiler.</p>
+      </div>
+      <div id="essaysGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- X'ten ve Küresel Gündemden Alıntılar -->
+    <section id="quotesSection" class="hidden pt-4 border-t border-stone-300 dark:border-nightBorder space-y-5">
+      <div class="flex items-end justify-between">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-stone-500 dark:text-stone-400">Öne Çıkan Görüşler</span>
+          <h2 class="font-editorial text-2xl font-bold text-ink dark:text-stone-100 mt-0.5">X'ten ve Gündemden Alıntılar</h2>
+        </div>
+      </div>
+      <div id="quotesGrid" class="grid grid-cols-1 md:grid-cols-3 gap-5"></div>
+    </section>
+
+    <!-- Köşe Yazıları -->
     <section id="columnsSection" class="pt-4 border-t-2 border-stone-800 dark:border-stone-500 space-y-6">
       <div>
         <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-accent dark:text-rose-400">Fikir & Analiz</span>
@@ -137,7 +165,7 @@
   <footer class="mt-12 border-t border-stone-300 dark:border-nightBorder bg-paperDark/70 dark:bg-nightCard/60">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500 dark:text-stone-400">
       <div><span class="font-editorial text-base font-bold text-ink dark:text-stone-200">İlk Baskı</span> · Kişisel sabah gazetesi</div>
-      <p class="text-center sm:text-right max-w-md leading-relaxed">Yerli ve yabancı güvenilir RSS kaynaklarından otomatik derlenir; köşe yazıları editoryal yorum amaçlıdır.</p>
+      <p class="text-center sm:text-right max-w-md leading-relaxed">Güvenilir yerli ve yabancı RSS kaynaklarından (BBC, DW, AA, Bloomberg HT, Ekonomim, Project Syndicate, ECB) otomatik derlenir; köşe yazıları editoryal yorum amaçlıdır.</p>
     </div>
   </footer>
 
@@ -193,8 +221,9 @@
   <script>
     const EDITION = __EDITION_DATA__;
     const ARTICLES = EDITION.articles || [];
+    const QUOTES = EDITION.quotes || [];
     const CALENDAR = EDITION.calendar || [];
-    const CATEGORIES = ['Tümü', 'Ekonomi & Merkez Bankaları', 'Türkiye', 'Otomotiv', 'Dünya & Jeopolitik', 'Köşe Yazıları'];
+    const CATEGORIES = ['Tümü', 'Ekonomi & Merkez Bankaları', 'Türkiye', 'Otomotiv', 'Dünya & Jeopolitik', 'İktisat & Makaleler', 'Köşe Yazıları'];
 
     let activeCategory = 'Tümü';
     let currentModalArticleId = null;
@@ -219,12 +248,14 @@
     function esc(str) {
       return String(str || '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
     }
+    function initials(name) {
+      return String(name || 'İB').split(/\s+/).slice(0, 2).map(w => w[0] || '').join('').toUpperCase();
+    }
 
     function renderHeaderMeta() {
       document.getElementById('editionDate').textContent = EDITION.date_label || '';
       document.getElementById('editionNote').textContent = EDITION.issue_note || 'Sabah Baskısı';
-      const box = document.getElementById('threeSentenceBox');
-      box.innerHTML = (EDITION.three_sentence_summary || []).slice(0, 3).map((s, i) => `
+      document.getElementById('threeSentenceBox').innerHTML = (EDITION.three_sentence_summary || []).slice(0, 3).map((s, i) => `
         <div class="flex gap-2.5">
           <span class="font-editorial text-lg font-bold text-accent dark:text-rose-400 leading-none">${i + 1}</span>
           <p>${esc(s)}</p>
@@ -243,7 +274,8 @@
       nav.querySelectorAll('button[data-cat]').forEach(btn => {
         btn.addEventListener('click', () => {
           activeCategory = btn.getAttribute('data-cat');
-          renderCategories(); renderHero(); renderNewsGrid(); renderColumns();
+          renderCategories(); renderHero(); renderNewsGrid(); renderEssays(); renderColumns();
+          if (activeCategory === 'İktisat & Makaleler') document.getElementById('essaysSection').scrollIntoView({ behavior: 'smooth' });
           if (activeCategory === 'Köşe Yazıları') document.getElementById('columnsSection').scrollIntoView({ behavior: 'smooth' });
         });
       });
@@ -251,7 +283,7 @@
 
     function renderHero() {
       const wrap = document.getElementById('heroSection');
-      const hero = ARTICLES.find(a => a.isHero) || ARTICLES.find(a => !a.isColumn);
+      const hero = ARTICLES.find(a => a.isHero) || ARTICLES.find(a => !a.isColumn && !a.isEssay);
       if (!hero || (activeCategory !== 'Tümü' && activeCategory !== hero.category)) {
         wrap.innerHTML = ''; wrap.classList.add('hidden'); return;
       }
@@ -282,16 +314,15 @@
 
     function renderNewsGrid() {
       const grid = document.getElementById('newsGrid');
-      const hero = ARTICLES.find(a => a.isHero) || ARTICLES.find(a => !a.isColumn);
-      let items = ARTICLES.filter(a => !a.isColumn && (!hero || a.id !== hero.id));
-      if (activeCategory !== 'Tümü' && activeCategory !== 'Köşe Yazıları') {
+      const hero = ARTICLES.find(a => a.isHero) || ARTICLES.find(a => !a.isColumn && !a.isEssay);
+      let items = ARTICLES.filter(a => !a.isColumn && !a.isEssay && (!hero || a.id !== hero.id));
+      if (activeCategory !== 'Tümü' && activeCategory !== 'Köşe Yazıları' && activeCategory !== 'İktisat & Makaleler') {
         items = items.filter(a => a.category === activeCategory);
         document.getElementById('feedHeading').textContent = activeCategory;
       } else {
         document.getElementById('feedHeading').textContent = 'Günün Seçkin Başlıkları';
       }
       document.getElementById('articleCounter').textContent = `${items.length} haber`;
-
       grid.innerHTML = items.map(item => {
         const isSaved = savedIds.has(item.id);
         return `
@@ -315,6 +346,60 @@
         `;
       }).join('') || `<p class="text-sm text-stone-500 col-span-2">Bu kategoride bugün ek haber bulunmuyor.</p>`;
       bindCards(grid); lucide.createIcons();
+    }
+
+    function renderEssays() {
+      const sec = document.getElementById('essaysSection');
+      const grid = document.getElementById('essaysGrid');
+      const essays = ARTICLES.filter(a => a.isEssay || a.category === 'İktisat & Makaleler');
+      if (!essays.length) { sec.classList.add('hidden'); return; }
+      sec.classList.remove('hidden');
+      grid.innerHTML = essays.map(item => {
+        const isSaved = savedIds.has(item.id);
+        return `
+          <article data-open-id="${esc(item.id)}" class="cursor-pointer group rounded-2xl bg-white dark:bg-nightCard border border-navy/25 dark:border-sky-900 p-6 shadow-sm hover:border-navy dark:hover:border-sky-400 transition flex flex-col justify-between gap-4">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between text-[11px]">
+                <span class="inline-flex items-center gap-1 font-bold uppercase tracking-wider text-navy dark:text-sky-300"><i data-lucide="book-open" class="w-3.5 h-3.5"></i> Makale</span>
+                <span class="text-stone-500 dark:text-stone-400">${esc(item.readTime)}</span>
+              </div>
+              <h3 class="font-editorial text-xl font-bold leading-snug text-ink dark:text-stone-100 group-hover:text-navy dark:group-hover:text-sky-300 transition">${esc(item.title)}</h3>
+              <p class="text-sm text-inkSoft dark:text-stone-300 leading-relaxed">${esc(item.excerpt)}</p>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-stone-200 dark:border-nightBorder text-xs">
+              <span class="font-medium text-ink dark:text-stone-200 truncate max-w-[75%]">${esc(item.author || item.source)}</span>
+              <button data-save-id="${esc(item.id)}" class="p-1.5 rounded-full hover:bg-stone-100 dark:hover:bg-stone-800 ${isSaved ? 'text-accent' : 'text-stone-400'}"><i data-lucide="${isSaved ? 'bookmark-check' : 'bookmark'}" class="w-4 h-4"></i></button>
+            </div>
+          </article>
+        `;
+      }).join('');
+      bindCards(grid); lucide.createIcons();
+    }
+
+    function renderQuotes() {
+      const sec = document.getElementById('quotesSection');
+      const grid = document.getElementById('quotesGrid');
+      if (!QUOTES.length) { sec.classList.add('hidden'); return; }
+      sec.classList.remove('hidden');
+      grid.innerHTML = QUOTES.map(q => `
+        <div class="rounded-2xl bg-white dark:bg-nightCard border border-stone-200 dark:border-nightBorder p-5 shadow-sm flex flex-col justify-between gap-4">
+          <div class="space-y-3">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-ink dark:bg-stone-100 text-white dark:text-ink flex items-center justify-center font-bold text-xs shrink-0">${esc(initials(q.author))}</div>
+              <div class="min-w-0 flex-1">
+                <p class="font-bold text-sm text-ink dark:text-stone-100 truncate">${esc(q.author)}</p>
+                <p class="text-xs text-stone-500 dark:text-stone-400 truncate">${esc(q.handle ? q.handle : q.role)}</p>
+              </div>
+              <span class="text-xs font-extrabold px-2 py-0.5 rounded bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-200">𝕏</span>
+            </div>
+            <p class="text-sm leading-relaxed text-ink dark:text-stone-200">“${esc(q.text)}”</p>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-stone-100 dark:border-nightBorder text-[11px] text-stone-500 dark:text-stone-400">
+            <span>${esc(q.role && q.handle ? q.role : (q.date || ''))}</span>
+            ${q.url ? `<a href="${esc(q.url)}" target="_blank" rel="noopener noreferrer" class="font-semibold text-accent dark:text-rose-400 hover:underline">Kaynağa Git ↗</a>` : ''}
+          </div>
+        </div>
+      `).join('');
     }
 
     function renderColumns() {
@@ -343,7 +428,6 @@
     }
 
     function renderCalendar() {
-      const card = document.getElementById('calendarCard');
       const list = document.getElementById('calendarList');
       if (!CALENDAR.length) {
         list.innerHTML = `<li class="text-xs text-stone-500">Bugün için öne çıkarılan özel bir takvim maddesi yok.</li>`;
@@ -392,7 +476,7 @@
 
     function toggleSave(id) {
       savedIds.has(id) ? savedIds.delete(id) : savedIds.add(id);
-      persistSaved(); updateSavedUI(); renderHero(); renderNewsGrid(); renderColumns();
+      persistSaved(); updateSavedUI(); renderHero(); renderNewsGrid(); renderEssays(); renderColumns();
       if (currentModalArticleId === id) {
         const b = document.getElementById('modalSaveBtn');
         b.innerHTML = `<i data-lucide="${savedIds.has(id) ? 'bookmark-check' : 'bookmark'}" class="w-4 h-4"></i>`;
@@ -437,7 +521,7 @@
       document.getElementById('themeIcon').setAttribute('data-lucide', dark ? 'sun' : 'moon');
       lucide.createIcons();
     });
-    document.getElementById('brandResetBtn').addEventListener('click', () => { activeCategory = 'Tümü'; renderCategories(); renderHero(); renderNewsGrid(); renderColumns(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    document.getElementById('brandResetBtn').addEventListener('click', () => { activeCategory = 'Tümü'; renderCategories(); renderHero(); renderNewsGrid(); renderEssays(); renderColumns(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
     document.getElementById('openSavedBtn').addEventListener('click', openDrawer);
     document.getElementById('closeSavedBtn').addEventListener('click', closeDrawer);
     document.getElementById('savedDrawer').addEventListener('click', e => { if (e.target.id === 'savedDrawer') closeDrawer(); });
@@ -458,7 +542,7 @@
     });
     document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeModal(); closeDrawer(); } });
 
-    renderHeaderMeta(); renderCategories(); renderHero(); renderNewsGrid(); renderColumns(); renderCalendar(); updateSavedUI(); lucide.createIcons();
+    renderHeaderMeta(); renderCategories(); renderHero(); renderNewsGrid(); renderEssays(); renderQuotes(); renderColumns(); renderCalendar(); updateSavedUI(); lucide.createIcons();
   </script>
 </body>
 </html>
