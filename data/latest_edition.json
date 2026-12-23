@@ -1,0 +1,171 @@
+{
+  "date_label": "23 Aralık 2026, Çarşamba",
+  "issue_note": "Sabah Baskısı",
+  "three_sentence_summary": [
+    "2027 yılı için asgari ücret yüzde 30 artışla 36 bin 521 lira olarak belirlenirken, işçi sendikaları rakamın yetersiz olduğunu savunarak komisyon yapısının değişmesini talep etti.",
+    "Avrupa Merkez Bankası, siber saldırı risklerine karşı vatandaşların evde acil durumlar için nakit para bulundurmasını önerdi.",
+    "Hürmüz Boğazı'nda mayına çarpan iki petrol tankeri alev alırken, bölgedeki jeopolitik gerilim küresel enerji piyasalarını tedirgin ediyor."
+  ],
+  "articles": [
+    {
+      "id": "2027-asgari-ucret-aciklandi",
+      "isHero": true,
+      "isColumn": false,
+      "category": "Ekonomi & Merkez Bankaları",
+      "title": "2027 Yılı Asgari Ücreti 36 Bin 521 Lira Olarak Belirlendi",
+      "excerpt": "Yeni yılda geçerli olacak asgari ücret yüzde 30'luk artışla 36 bin 521 lira olurken, TÜRK-İŞ ve HAK-İŞ rakamın geçim şartlarını karşılamadığını duyurdu.",
+      "author": "İlk Baskı Servisi",
+      "source": "BBC Türkçe",
+      "readTime": "3 dk okuma",
+      "url": "https://www.bbc.com/turkce/articles/cqlykj3lmlv2o",
+      "body": [
+        "Milyonlarca çalışanı ilgilendiren 2027 yılı asgari ücret rakamı net 36 bin 521 lira olarak kamuoyuna duyuruldu. Bu oran, bir önceki döneme kıyasla yaklaşık yüzde 30'luk bir nominal artışa işaret ediyor.",
+        "Ancak karar, işçi kesiminde memnuniyetsizlik yarattı. TÜRK-İŞ ve HAK-İŞ tarafından yapılan ortak açıklamada, belirlenen tutarın çalışanların artan yaşam maliyetlerini ve geçim ihtiyaçlarını karşılamaktan uzak olduğu vurgulandı. İki konfederasyon da Asgari Ücret Tespit Komisyonu'nun mevcut yapısının baştan aşağı yenilenmesi çağrısında bulundu.",
+        "Diğer yandan Ticaret Bakanı Ömer Bolat, ücret artışlarının ardından piyasada yaşanabilecek fahiş fiyat artışlarına karşı gerekli tedbirlerin alındığını ve fırsatçılığa izin verilmeyeceğini belirtti."
+      ],
+      "commentary": "Bu gelişme ne anlama geliyor? Yüzde 30'luk artış bir yandan enflasyonla mücadele dengesini gözetirken, diğer yandan temel geçim sıkıntısı çeken çalışanların alım gücünü koruma konusunda beklentilerin gerisinde kalmış görünüyor. Önümüzdeki günlerde asgari ücret artışının etiketlere yansımasını engellemek için denetimlerin sıkılaşması bekleniyor."
+    },
+    {
+      "id": "amb-nakit-para-uyarisi",
+      "isHero": false,
+      "isColumn": false,
+      "category": "Dünya & Jeopolitik",
+      "title": "Avrupa Merkez Bankası'ndan Siber Tehdit Uyarısı: Evde Nakit Bulundurun",
+      "excerpt": "Artan siber saldırılar nedeniyle internet bankacılığı ve kartlı ödemelerde aksama riskine dikkat çeken AMB, evde acil durum nakdi tutulmasını önerdi.",
+      "author": "İlk Baskı Servisi",
+      "source": "DW Türkçe",
+      "readTime": "2 dk okuma",
+      "url": "https://www.dw.com/tr/avrupa-merkez-bankası-evde-nakit-para-bulundurun/a-80280305",
+      "body": [
+        "Bankacılık altyapılarına yönelik siber saldırıların tırmanışa geçmesi, uluslararası kurumları yeni tedbirler almaya itiyor. Avrupa Merkez Bankası (AMB), olası büyük çaplı dijital kesintilere karşı uyarıda bulundu.",
+        "Açıklamada, internet bankacılığı sistemleri ve kartlı ödeme ağlarının geçici olarak aksayabileceği senaryolarına karşı vatandaşların hazırlıklı olması gerektiği vurgulandı. AMB, acil durumlarda mağduriyet yaşamamak adına evde bir miktar nakit para bulundurulmasını tavsiye etti."
+      ],
+      "commentary": "Bu gelişme ne anlama geliyor? Tamamen dijitalleşen finansal sistemin siber güvenlik açıklarına karşı ne kadar kırılgan olabileceğini gösteren bu uyarı, modern ödeme alışkanlıklarının alternatif risk barındırdığını gözler önüne seriyor."
+    },
+    {
+      "id": "hurmuz-bogazinda-mayin-olayi",
+      "isHero": false,
+      "isColumn": false,
+      "category": "Dünya & Jeopolitik",
+      "title": "Hürmüz Boğazı'nda İki Petrol Tankeri Mayına Çarparak Alev Aldı",
+      "excerpt": "İran ordusu, yasaklı bölgeye giren iki petrol tankerinin deniz mayınlarına çarparak seyrüsemez hale geldiğini duyurdu.",
+      "author": "İlk Baskı Servisi",
+      "source": "Anadolu Ajansı (Dünya)",
+      "readTime": "2 dk okuma",
+      "url": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi/4167854",
+      "body": [
+        "Küresel petrol sevkiyatının en kritik geçiş noktalarından biri olan Hürmüz Boğazı'ndan güvenlik endişelerini artıracak bir haber geldi. İran Deniz Kuvvetleri, bölgenin doğusundaki yasaklı sahaya izinsiz giren iki petrol tankerinin deniz mayınlarına çarptığını bildirdi.",
+        "Patlamalar sonucunda her iki tankerde de yangın çıktığı ve gemilerin seyrine devam edemediği aktarılırken, olay bölgedeki deniz güvenliği ve enerji sevkiyatı konusundaki riskleri yeniden tepeye taşıdı."
+      ],
+      "commentary": "Bu gelişme ne anlama geliyor? Orta Doğu'daki jeopolitik kırılganlıkların enerji koridorlarını doğrudan tehdit etmesi, küresel ham petrol fiyatları üzerinde yukarı yönlü baskı yaratma potansiyeli taşıyor."
+    },
+    {
+      "id": "imamoglu-casusluk-davasi",
+      "isHero": false,
+      "isColumn": false,
+      "category": "Türkiye & Dünya",
+      "title": "İmamoğlu'nun 'Siyasal Casusluk' Davasında Dördüncü Duruşma Görülüyor",
+      "excerpt": "Görevden uzaklaştırılan İBB Başkanı Ekrem İmamoğlu'nun yargılandığı davanın dördüncü duruşması bugün yapılırken, MİT'in mahkemeye sunduğu yanıtlar dikkat çekiyor.",
+      "author": "İlk Baskı Servisi",
+      "source": "BBC Türkçe",
+      "readTime": "3 dk okuma",
+      "url": "https://www.bbc.com/turkce/articles/c8r44xdk09eqo",
+      "body": [
+        "Görevden uzaklaştırılan İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu'nun 'siyasal casusluk' suçlamasıyla yargılandığı davanın dördüncü duruşması bugün gerçekleştiriliyor.",
+        "Dava sürecinde Milli İstihbarat Teşkilatı'nın (MİT) mahkemeye gönderdiği yanıtlarda Hüseyin Gün'ün suçlandığı, ancak İmamoğlu, Necati Özkan ve Merdan Yanardağ hakkında herhangi bir olumsuz tespitin yer almadığı, dosyaya yansıyan detaylar arasında bulunuyor."
+      ],
+      "commentary": "Bu gelişme ne anlama geliyor? Yargı sürecinin seyrini ve siyasi kulisleri yakından etkileyen bu duruşma, kurumlar arası bilgi akışı ve savunma stratejileri açısından davanın seyrini belirleyecek nitelikte."
+    },
+    {
+      "id": "paribu-islem-durdurma",
+      "isHero": false,
+      "isColumn": false,
+      "category": "Ekonomi & Merkez Bankaları",
+      "title": "Paribu'da Sıcak Cüzdan Güvenlik Sorunu Nedeniyle İşlemler Durduruldu",
+      "excerpt": "Kripto para borsası Paribu, güvenlik önlemleri kapsamında para yatırma ve çekme işlemlerinin geçici olarak askıya alındığını açıkladı.",
+      "author": "İlk Baskı Servisi",
+      "source": "Bloomberg HT",
+      "readTime": "2 dk okuma",
+      "url": "https://www.bloomberght.com/paribu-da-para-cekme-ve-yatirma-islemleri-durduruldu-3798556",
+      "body": [
+        "Kripto para platformu Paribu'nun CEO'su Yasin Oral, sıcak cüzdanları etkileyen bir güvenlik sorunu tespit edildiğini duyurdu.",
+        "Sorunun kontrol altına alındığını ve kullanıcı fonlarının güvende olduğunu belirten Oral, ihtiyati tedbir olarak durdurulan yatırma ve çekme işlemlerinin gerekli güvenlik kontrollerinin ardından en kısa sürede yeniden açılacağını kaydetti."
+      ],
+      "commentary": "Bu gelişme ne anlama geliyor? Dijital varlık platformlarındaki siber güvenlik hassasiyeti, yatırımcılar açısından platform güvenilirliğinin ne denli kritik olduğunu bir kez daha hatırlatıyor."
+    },
+    {
+      "id": "kose-yazisi-asgari-ucret-ikilemi",
+      "isHero": false,
+      "isColumn": true,
+      "category": "Köşe Yazıları",
+      "title": "Rakamlar Büyürken Alınan Yol: Asgari Ücret ve Gerçekler",
+      "excerpt": "Yeni yılda geçerli olacak asgari ücret açıklandı ama ne işçinin ne de işverenin yüzü tam anlamıyla gülüyor.",
+      "author": "İlk Baskı Editoryal Yorumu",
+      "source": "İlk Baskı Editoryal Yorumu",
+      "readTime": "3 dk okuma",
+      "url": "",
+      "body": [
+        "Her Aralık ayının sonunda yaşanan o malum bekleyiş nihayet bitti. 2027 yılı için belirlenen 36 bin 521 liralık asgari ücret kağıt üzerinde büyük bir rakam gibi duruyor. Ancak enflasyonun tenceredeki yakan yüzü düşünüldüğünde, bu rakamın ne kadar hızlı eridiğini maalesef tecrübe ediyoruz.",
+        "TÜRK-İŞ ve HAK-İŞ'in masadan kalkarken yaptığı itirazlar sadece birer sendikal refleks değil; sokaktakinin, market reyonuna bakanın gerçeği. Öte yandan Ticaret Bakanlığı'nın fahiş fiyat uyarıları önemli ama denetim mekanizmaları sıkı çalışmadığı sürece bu zamlar kaşıkla verilip kepçeyle geri alınmaya devam edecek.",
+        "Çözüm sadece rakamları artırmakta değil; enflasyon canavarını dizginleyip paranın alım gücünü kalıcı olarak koruyabilmekte yatıyor."
+      ],
+      "commentary": "Bu yazı ne anlama geliyor? Ekonomik göstergelerdeki iyileşme iddialarının, dar gelirlinin mutfağındaki gerçeklikle örtüşmesi için yapısal reformlara ihtiyaç duyulduğunun altını çiziyor."
+    },
+    {
+      "id": "kose-yazisi-dijital-kirilganlik",
+      "isHero": false,
+      "isColumn": true,
+      "category": "Köşe Yazıları",
+      "title": "Nakit Paraya Dönüş Sinyali: Dijital Dünyanın Güvenlik Açığı",
+      "excerpt": "Avrupa Merkez Bankası'nın 'evde nakit bulundurun' uyarısı, kusursuz sandığımız dijital finansal sistemin Achilles tabanını gösteriyor.",
+      "author": "İlk Baskı Editoryal Yorumu",
+      "source": "İlk Baskı Editoryal Yorumu",
+      "readTime": "3 dk okuma",
+      "url": "",
+      "body": [
+        "Cüzdanlarımızda kartlardan başka bir şey taşımadığımız, her alışverişi bir bip sesiyle hallettiğimiz o konforlu dönemin bir arka yüzü var: Siber tehditler.",
+        "Avrupa Merkez Bankası'nın bankalara yönelik artan siber saldırılar nedeniyle vatandaşlara 'evde acil durum nakdi bulundurun' demesi, aslında dijital çağın konforlu ama bir o kadar da kırılgan yapısını suratımıza çarpıyor. Dün Paribu'da yaşanan geçici durdurma da yerel ölçekte benzer bir endişenin tahliliydi.",
+        "Tamamen dijitalleşen bir dünyanın, olası bir büyük kesinti ya da siber saldırıda ne kadar savunmasız kalabileceğini unutmamak gerekiyor."
+      ],
+      "commentary": "Bu yazı ne anlama geliyor? Teknolojiye olan körü körüne bağımlılığın getirdiği riskleri hatırlatıyor ve geleneksel tedbirlerin tamamen rafa kaldırılamayacağını savunuyor."
+    },
+    {
+      "id": "kose-yazisi-jeopolitik-firtina",
+      "isHero": false,
+      "isColumn": true,
+      "category": "Köşe Yazıları",
+      "title": "Hürmüz'den Yükselen Dumanlar ve Küresel Enerji Dengesi",
+      "excerpt": "Hürmüz Boğazı'nda mayına çarpan tankerler, dünyanın en hassas damarlarından birinin yeniden tehlike altında olduğunu gösterdi.",
+      "author": "İlk Baskı Editoryal Yorumu",
+      "source": "İlk Baskı Editoryal Yorumu",
+      "readTime": "3 dk okuma",
+      "url": "",
+      "body": [
+        "Dünya haritasına baktığımızda bazı noktaların ne kadar hayati olduğunu her krizde yeniden hatırlıyoruz. Hürmüz Boğazı'nda mayına çarpan iki petrol tankeri, sadece iki geminin kaza yapmasından ibaret değil.",
+        "Küresel enerji damarlarının ne denli kırılgan bir jeopolitik fırtınanın ortasında kaldığının canlı kanıtı. Bir yandan Rusya'nın enerji bütçesini düşüş beklentisiyle hazırlaması, diğer yandan Orta Doğu'daki bu tür çatışmalar, önümüzdeki yıl enerji piyasalarının yine fırtınalı geçeceğini söylüyor.",
+        "Barış ve diplomasi kanalları tıkandıkça, faturayı her zamanki gibi küresel tüketici ödüyor."
+      ],
+      "commentary": "Bu yazı ne anlama geliyor? Yerel gibi görünen denizcilik kazalarının aslında küresel enflasyon ve enerji maliyetleri üzerinde ne kadar büyük domino etkisi yaratabileceğini vurguluyor."
+    }
+  ],
+  "calendar": [
+    {
+      "time": "Gün içi",
+      "region": "TR",
+      "title": "Ekrem İmamoğlu'nun siyasal casusluk davası dördüncü duruşması takip ediliyor",
+      "importance": "Yüksek"
+    },
+    {
+      "time": "09:00",
+      "region": "TR",
+      "title": "Paribu'daki güvenlik incelemesi ve işlemlerin yeniden açılma durumu",
+      "importance": "Orta"
+    },
+    {
+      "time": "Gün içi",
+      "region": "EU",
+      "title": "Avrupa genelinde siber güvenlik ve bankacılık altyapı önlemlerine ilişkin gelişmeler",
+      "importance": "Orta"
+    }
+  ]
+}
