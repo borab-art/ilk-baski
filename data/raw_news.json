@@ -1,16 +1,36 @@
 {
-  "fetched_at": "2026-12-23T20:40:05.233610+00:00",
-  "total_collected": 102,
+  "fetched_at": "2026-12-23T21:12:17.148639+00:00",
+  "total_collected": 148,
   "errors": [],
   "items": [
     {
       "source": "Ekonomim",
       "lang": "tr",
       "category_hint": "Ekonomi & Merkez Bankaları",
-      "title": "Çelik devinden borç krizi hamlesi: Devlet desteğine başvurdu",
-      "summary": "Rusya'nın en büyük çelik boru üreticisi TMK, yüksek faiz ve artan borç yükü nedeniyle devlet desteğine başvururken bankalarla borçlarını yeniden yapılandırmak için görüşmelere başladı.",
-      "url": "https://www.ekonomim.com/ekonomi/celik-devinden-borc-krizi-hamlesi-devlet-destegine-basvurdu-haberi-939437",
-      "published_at": "2026-12-23T18:34:00+00:00",
+      "title": "2027'de borsalarda kazanmak zor olacak",
+      "summary": "Yapay zeka yatırımları ve şirket kârları 2026'da küresel borsaları yukarı taşırken, İran savaşı enerji hisselerine de güçlü kazançlar getirdi. 2027'de yükselişin sürmesi bekleniyor. Ancak yüksek faiz, jeopolitik riskler ve yavaşlayan kâr ortamında ABD ve Japonya öne çıkarken, Avrupa borsalarına karşı daha temkinli bir duruş sergilenebilir.",
+      "url": "https://www.ekonomim.com/ekonomi/2027de-borsalarda-kazanmak-zor-olacak-haberi-939453",
+      "published_at": "2026-12-23T21:08:00+00:00",
+      "score": 9
+    },
+    {
+      "source": "Anadolu Ajansı (Dünya)",
+      "lang": "tr",
+      "category_hint": "Dünya & Jeopolitik",
+      "title": "İsrail Maliye Bakanı, Batı Şeria'daki yasa dışı yerleşimlerin \"güvenliği\" için 30 milyon dolar ödeneği onayladı",
+      "summary": "İsrail’in yeni Maliye Bakanı Liran Avişar Ben-Horin, işgal altındaki Batı Şeria’daki yasa dışı yerleşimlerin \"güvenliği\" için 100 milyon şekel (30 milyon ABD doları) ödenek ayrılmasını onayladı.",
+      "url": "https://www.aa.com.tr/tr/dunya/israil-maliye-bakani-bati-seriadaki-yasa-disi-yerlesimlerin-guvenligi-icin-30-milyon-dolar-odenegi-onayladi/4168959",
+      "published_at": "2026-12-23T15:58:54+00:00",
+      "score": 9
+    },
+    {
+      "source": "Bloomberg HT",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "Hanehalkı altından uzaklaştı",
+      "summary": "Türkiye Cumhuriyet Merkez Bankası (TCMB) Hanehalkı Beklenti Anketi'ne göre, Şubat ayında yüzde 55,5 ile yılın en yüksek seviyesine ulaşan altın yatırımı tercihi Aralık'ta 15,7 puan gerileyerek yüzde 39,8'e indi.",
+      "url": "https://www.bloomberght.com/hanehalki-altindan-uzaklasti-3798614",
+      "published_at": "2026-12-23T11:47:39+00:00",
       "score": 9
     },
     {
@@ -61,6 +81,16 @@
       "summary": "Türkiye'de asgari ücret yüzde 30 artırıldı ancak açlık sınırının altında kaldı. Yeni ücret enflasyon kayıplarını karşılıyor mu, diğer ücretleri nasıl etkileyecek?",
       "url": "https://www.dw.com/tr/yeni-asgari-ücret-geçinmeye-yetecek-mi/a-80286659?maca=tur-rss-tur-all-1495-xml-mrss",
       "published_at": "2026-12-23T12:37:00+00:00",
+      "score": 7
+    },
+    {
+      "source": "Bloomberg HT",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "AMB/Simkus: AMB faizleri artırmak zorunda kalacak",
+      "summary": "Avrupa Merkez Bankası (AMB) Yönetim Kurulu üyesi Gediminas Simkus, AMB'nin para politikasını sıkılaştırma sürecinin sona ermesinin pek olası görünmediğini söyledi.",
+      "url": "https://www.bloomberght.com/ambsimkus-amb-faizleri-artirmak-zorunda-kalacak-3798615",
+      "published_at": "2026-12-23T12:00:59+00:00",
       "score": 7
     },
     {
@@ -144,6 +174,26 @@
       "score": 5
     },
     {
+      "source": "Anadolu Ajansı (Dünya)",
+      "lang": "tr",
+      "category_hint": "Dünya & Jeopolitik",
+      "title": "İsrail, iki haftada Batı Şeria'da yaklaşık 900 gözaltı ve saha sorgusu gerçekleştirdi",
+      "summary": "İsrail ordusunun, işgal altındaki Batı Şeria'da 9 Aralık'tan bu yana yaklaşık 900 gözaltı ve saha sorgusu gerçekleştirdiği bildirildi.",
+      "url": "https://www.aa.com.tr/tr/dunya/israil-iki-haftada-bati-seriada-yaklasik-900-gozalti-ve-saha-sorgusu-gerceklestirdi/4168974",
+      "published_at": "2026-12-23T16:11:33+00:00",
+      "score": 5
+    },
+    {
+      "source": "Anadolu Ajansı (Dünya)",
+      "lang": "tr",
+      "category_hint": "Dünya & Jeopolitik",
+      "title": "Polonya'da vatandaşlara siber saldırılara karşı yakıt ve nakit para bulundurma çağrısı",
+      "summary": "Polonya Enerji Bakan Yardımcısı Piotr Maslowski, ülkede artan siber saldırılar nedeniyle vatandaşlara Noel ve yılbaşı döneminde araçlarının yakıt depolarını doldurmaları ve evlerinde nakit para bulundurmaları çağrısında bulundu.",
+      "url": "https://www.aa.com.tr/tr/dunya/polonyada-vatandaslara-siber-saldirilara-karsi-yakit-ve-nakit-para-bulundurma-cagrisi/4168946",
+      "published_at": "2026-12-23T15:44:43+00:00",
+      "score": 5
+    },
+    {
       "source": "BBC Türkçe",
       "lang": "tr",
       "category_hint": "Türkiye & Dünya",
@@ -204,6 +254,16 @@
       "score": 5
     },
     {
+      "source": "Bloomberg HT",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "Fed'in takip ettiği enflasyon göstergesi beklentiye paralel geldi",
+      "summary": "ABD'de Fed'in takip ettiği enflasyon göstergesi olan çekirdek PCE Kasım ayında aylık yüzde 0,2 arttı ve beklentilere paralel geldi.",
+      "url": "https://www.bloomberght.com/fed-in-takip-ettigi-enflasyon-gostergesi-3798625",
+      "published_at": "2026-12-23T13:05:59+00:00",
+      "score": 5
+    },
+    {
       "source": "Anadolu Ajansı (Ekonomi)",
       "lang": "tr",
       "category_hint": "Ekonomi & Merkez Bankaları",
@@ -214,6 +274,26 @@
       "score": 5
     },
     {
+      "source": "Bloomberg HT",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "2026'da en çok konuşulan konu jeopolitik oldu",
+      "summary": "2026'da küresel piyasaları etkileyen tek bir jeopolitik gelişme vardı: ABD-İsrail'in başlattığı İran savaşı.",
+      "url": "https://www.bloomberght.com/2026-da-en-cok-konusulan-konu-jeopolitik-oldu-3798617",
+      "published_at": "2026-12-23T12:13:29+00:00",
+      "score": 5
+    },
+    {
+      "source": "Anadolu Ajansı (Ekonomi)",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "QNB Türkiye Genel Müdürü Tan, net faiz marjında iyileşmenin sürmesini bekliyor",
+      "summary": "QNB Türkiye Genel Müdürü Ömür Tan, 2027’de faiz indirimleriyle birlikte net faiz marjındaki iyileşmenin hızlanmasını beklediklerini ifade etti.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/qnb-turkiye-genel-muduru-tan-net-faiz-marjinda-iyilesmenin-surmesini-bekliyor/4168535",
+      "published_at": "2026-12-23T11:50:07+00:00",
+      "score": 5
+    },
+    {
       "source": "BBC Türkçe",
       "lang": "tr",
       "category_hint": "Türkiye & Dünya",
@@ -221,6 +301,36 @@
       "summary": "ABD Başkanı Donald Trump, İsrail'in yeni Başbakanı Gadi Eisenkot ile yaptığı görüşmenin ardından, İran'a yönelik yeni bir askeri operasyon için acil bir plan bulunmadığını söyledi.",
       "url": "https://www.bbc.com/turkce/articles/c91448ngz354o?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-23T11:24:54+00:00",
+      "score": 5
+    },
+    {
+      "source": "Anadolu Ajansı (Ekonomi)",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "Avrupa piyasaları 2027'ye siyasi ve ekonomik belirsizliklerin gölgesinde giriyor",
+      "summary": "Avrupa piyasaları 2027'ye Fransa'daki seçimlere ilişkin belirsizlikler, kıta genelinde aşırı sağın güç kazanması ve Orta Doğu'daki gerilimin artırdığı enerji maliyetlerinin gölgesinde giriyor.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/avrupa-piyasalari-2027ye-siyasi-ve-ekonomik-belirsizliklerin-golgesinde-giriyor/4168233",
+      "published_at": "2026-12-23T09:10:45+00:00",
+      "score": 5
+    },
+    {
+      "source": "Anadolu Ajansı (Ekonomi)",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "Gelecek yıl Türkiye'de enerji depolama sektöründe 3,5 milyar dolarlık yeni yatırım öngörülüyor",
+      "summary": "Türkiye'de enerji depolama sektöründe ön lisans aşamasındaki projelerin sahaya yansımasıyla bu yıl yaklaşık 1,2 milyar dolarlık yatırım gerçekleştirilirken gelecek yıl 3,5 milyar dolarlık yeni yatırım yapılması bekleniyor.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/gelecek-yil-turkiyede-enerji-depolama-sektorunde-3-5-milyar-dolarlik-yeni-yatirim-ongoruluyor/4168150",
+      "published_at": "2026-12-23T08:14:43+00:00",
+      "score": 5
+    },
+    {
+      "source": "BBC Türkçe",
+      "lang": "tr",
+      "category_hint": "Türkiye & Dünya",
+      "title": "Alzheimer tedavisinde umut veren yeni ilaç: İlk denemeler ne gösteriyor?",
+      "summary": "İlaç, sağlıklı gönüllülerde hastalıkla bağlantılı tau proteininin seviyelerini düşürdü ancak demans hastalarına fayda sağlayıp sağlayamayacağını söylemek için henüz çok erken.",
+      "url": "https://www.bbc.com/turkce/articles/c6kggmx4zxyko?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T14:11:50+00:00",
       "score": 5
     },
     {
@@ -254,6 +364,16 @@
       "score": 4
     },
     {
+      "source": "BBC World News",
+      "lang": "en",
+      "category_hint": "Dünya & Jeopolitik",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T20:04:03+00:00",
+      "score": 4
+    },
+    {
       "source": "BBC Business",
       "lang": "en",
       "category_hint": "Ekonomi & Merkez Bankaları",
@@ -262,6 +382,46 @@
       "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-22T11:56:42+00:00",
       "score": 4
+    },
+    {
+      "source": "Ekonomim",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "Hazine ve Maliye Bakanlığında üst düzey atamalar",
+      "summary": "Hazine ve Maliye Bakanlığı Finansal Piyasalar ve Kambiyo Genel Müdürü Deniz Yılmaz görevden alınırken, yerine Serdar Ülker atandı. Bakanlık bünyesindeki diğer birimlere de dört atama yapıldı.",
+      "url": "https://www.ekonomim.com/ekonomi/hazine-ve-maliye-bakanliginda-ust-duzey-atamalar-haberi-939451",
+      "published_at": "2026-12-23T21:01:00+00:00",
+      "score": 3
+    },
+    {
+      "source": "Ekonomim",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "BM tarihinde bir ilk: Catherine Pollard Genel Sekreterlik görevine getirildi",
+      "summary": "Birleşmiş Milletler (BM) Genel Kurulu, Catherine Pollard'ın geçici Genel Sekreter olarak atanmasını oy birliğiyle onayladı. Pollard, 1 Ocak'ta göreve başlayarak BM tarihinde Genel Sekreterlik görevini üstlenen ilk kadın olacak.",
+      "url": "https://www.ekonomim.com/dunya/bm-tarihinde-bir-ilk-catherine-pollard-genel-sekreterlik-gorevine-getirildi-haberi-939450",
+      "published_at": "2026-12-23T20:50:00+00:00",
+      "score": 3
+    },
+    {
+      "source": "Anadolu Ajansı (Dünya)",
+      "lang": "tr",
+      "category_hint": "Dünya & Jeopolitik",
+      "title": "BM Genel Kurulu, Guterres'in yerine Catherine Pollard'ın \"Geçici Genel Sekreter\" olarak atanmasını onayladı",
+      "summary": "BM Genel Kurulu, 31 Aralık'ta görev süresi bitecek Genel Sekreter Guterres'in yerine BMGK tarafından tavsiye edilen Catherine Pollard'ın \"Geçici Genel Sekreter\" olarak atanmasını oy birliğiyle onayladı.",
+      "url": "https://www.aa.com.tr/tr/dunya/bm-genel-kurulu-guterresin-yerine-catherine-pollardin-gecici-genel-sekreter-olarak-atanmasini-onayladi/4169201",
+      "published_at": "2026-12-23T20:46:45+00:00",
+      "score": 3
+    },
+    {
+      "source": "Anadolu Ajansı (Dünya)",
+      "lang": "tr",
+      "category_hint": "Dünya & Jeopolitik",
+      "title": "SpaceX, Ukrayna'da Starlink'in kötüye kullanımını önlemek için hız sınırı uyguladığını açıkladı",
+      "summary": "ABD'li uzay ve uydu teknolojileri şirketi SpaceX, Ukrayna'da Starlink uydu internet hizmetinin insansız hava araçları (İHA) üzerinden askeri amaçlarla kötüye kullanılmasını önlemek için iletişim hızına sınır getirdiğini bildirdi.",
+      "url": "https://www.aa.com.tr/tr/dunya/spacex-ukraynada-starlinkin-kotuye-kullanimini-onlemek-icin-hiz-siniri-uyguladigini-acikladi/4169199",
+      "published_at": "2026-12-23T20:43:02+00:00",
+      "score": 3
     },
     {
       "source": "Anadolu Ajansı (Dünya)",
@@ -344,16 +504,6 @@
       "score": 3
     },
     {
-      "source": "Ekonomim",
-      "lang": "tr",
-      "category_hint": "Ekonomi & Merkez Bankaları",
-      "title": "TürkAkım'ın işletmecisi Rusya'daki davayı kazandı",
-      "summary": "TürkAkım doğal gaz boru hattının işletmecisi South Stream Transport B.V., Hollandalı ve Ukraynalı enerji şirketlerine karşı Rusya'da açtığı davayı kazanırken mahkeme, şirketin taleplerinin tamamını kabul etti.",
-      "url": "https://www.ekonomim.com/ekonomi/turkakimin-isletmecisi-rusyadaki-davayi-kazandi-haberi-939436",
-      "published_at": "2026-12-23T18:29:00+00:00",
-      "score": 3
-    },
-    {
       "source": "Anadolu Ajansı (Dünya)",
       "lang": "tr",
       "category_hint": "Dünya & Jeopolitik",
@@ -384,6 +534,26 @@
       "score": 3
     },
     {
+      "source": "Anadolu Ajansı (Dünya)",
+      "lang": "tr",
+      "category_hint": "Dünya & Jeopolitik",
+      "title": "Influenza ve Kovid-19, Avrupa'dan Asya'ya, Amerika'dan Afrika'ya kadar birçok ülkede artış gösteriyor",
+      "summary": "Dünya genelinde grip testlerinin pozitiflik oranı yaklaşık yüzde 20'ye, Kovid-19 testlerinin pozitiflik oranı ise yüzde 10'a yükselirken, bazı ülkelerde hastaneye yatışlar son yılların en yüksek seviyelerine ulaştı.",
+      "url": "https://www.aa.com.tr/tr/dunya/influenza-ve-kovid-19-avrupadan-asyaya-amerikadan-afrikaya-kadar-bircok-ulkede-artis-gosteriyor/4169022",
+      "published_at": "2026-12-23T17:17:54+00:00",
+      "score": 3
+    },
+    {
+      "source": "Anadolu Ajansı (Dünya)",
+      "lang": "tr",
+      "category_hint": "Dünya & Jeopolitik",
+      "title": "Hamas: Ateşkes anlaşmasına ve İsrail'deki hükümet değişikliğine rağmen Gazze'deki soykırım durmadı",
+      "summary": "Hamas, ateşkes anlaşmasına ve İsrail'deki hükümet değişikliğine rağmen Gazze Şeridi'ndeki soykırımın durmadığını bildirdi.",
+      "url": "https://www.aa.com.tr/tr/dunya/hamas-ateskes-anlasmasina-ve-israildeki-hukumet-degisikligine-ragmen-gazzedeki-soykirim-durmadi/4169020",
+      "published_at": "2026-12-23T17:14:18+00:00",
+      "score": 3
+    },
+    {
       "source": "Bloomberg HT",
       "lang": "tr",
       "category_hint": "Ekonomi & Merkez Bankaları",
@@ -402,6 +572,236 @@
       "url": "https://www.dw.com/tr/casusluk-davası-gazeteci-merdan-yanardağ-tahliye-edildi/a-80289549?maca=tur-rss-tur-all-1495-xml-mrss",
       "published_at": "2026-12-23T16:56:00+00:00",
       "score": 3
+    },
+    {
+      "source": "Anadolu Ajansı (Ekonomi)",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "Bakan Kacır: Türkiye'de elektrikli araç dönüşümünü hızlandıracağız",
+      "summary": "Sanayi ve Teknoloji Bakanı Kacır, \"Türkiye'de elektrikli araç dönüşümünü hızlandıracağız. Kamu alımları, destek ve teşviklerle sektörün önüne bir perspektif sunacak ve mutlaka elektrifikasyonu hızlandıracağız.\" dedi.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiyede-elektrikli-arac-donusumunu-hizlandiracagiz/4169003",
+      "published_at": "2026-12-23T16:53:03+00:00",
+      "score": 3
+    },
+    {
+      "source": "Anadolu Ajansı (Dünya)",
+      "lang": "tr",
+      "category_hint": "Dünya & Jeopolitik",
+      "title": "İngiltere Deniz Ticaret Operasyonları: Basra Körfezi'nde bir tankere saldırı düzenlendi",
+      "summary": "İngiltere Deniz Ticaret Operasyonları (UKMTO), Irak'ın güneyindeki Basra kentinin güneyinde seyreden bir tankerin kimliği belirsiz bir mermiyle vurulduğunu bildirdi.",
+      "url": "https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticaret-operasyonlari-basra-korfezinde-bir-tankere-saldiri-duzenlendi/4168999",
+      "published_at": "2026-12-23T16:47:29+00:00",
+      "score": 3
+    },
+    {
+      "source": "Bloomberg HT",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "İngiltere'den 6,6 milyar dolarlık ATM şirketi satın alımına onay",
+      "summary": "İngiltere Rekabet ve Piyasalar Kurumu, Brink's'in ATM sağlayıcısı NCR Atleos'u 6,6 milyar dolara satın almasını onayladı.",
+      "url": "https://www.bloomberght.com/ingiltere-den-6-6-milyar-dolarlik-atm-sirketi-satin-alimina-onay-3798667",
+      "published_at": "2026-12-23T16:10:56+00:00",
+      "score": 3
+    },
+    {
+      "source": "Bloomberg HT",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "ABD'de işsizlik maaşı başvuruları sabit kaldı",
+      "summary": "ABD'de ilk kez işsizlik maaşına başvuranların sayısı, 19 Aralık ile biten haftada 181 bin ile sabit kalarak piyasa beklentilerinin altında gerçekleşti.",
+      "url": "https://www.bloomberght.com/abd-de-issizlik-maasi-basvurulari-sabit-kaldi-3798633",
+      "published_at": "2026-12-23T13:48:39+00:00",
+      "score": 3
+    },
+    {
+      "source": "Bloomberg HT",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "ABD'de dayanıklı mal siparişleri ve büyüme verileri açıklandı",
+      "summary": "ABD'de imalat faaliyetinin önemli bir göstergesi olan dayanıklı mal siparişlerinde belirgin bir düşüş görüldü.",
+      "url": "https://www.bloomberght.com/abd-de-dayanikli-mal-siparisleri-ve-buyume-verileri-aciklandi-3798632",
+      "published_at": "2026-12-23T13:41:28+00:00",
+      "score": 3
+    },
+    {
+      "source": "Anadolu Ajansı (Ekonomi)",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "ABD ekonomisi üçüncü çeyrekte yüzde 4,3 büyüdü",
+      "summary": "ABD ekonomisi, bu yılın üçüncü çeyreğinde yüzde 4,3 ile tahminler doğrultusunda büyüme kaydetti.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/abd-ekonomisi-ucuncu-ceyrekte-yuzde-4-3-buyudu/4168757",
+      "published_at": "2026-12-23T13:35:23+00:00",
+      "score": 3
+    },
+    {
+      "source": "Bloomberg HT",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "TAV Havalimanları, Almatı Havalimanı'nın tek sahibi oldu",
+      "summary": "TAV Havalimanları, Almatı Havalimanı'nın kalan yüzde 15'lik hissesini 133 milyon dolar karşılığında satın aldı.",
+      "url": "https://www.bloomberght.com/tav-havalimanlari-almati-havalimaninin-tek-sahibi-oldu-3798626",
+      "published_at": "2026-12-23T13:11:07+00:00",
+      "score": 3
+    },
+    {
+      "source": "Anadolu Ajansı (Ekonomi)",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "Aksa Jeneratör, Suudi Arabistanlı Gulf Power'ın hisselerinin yüzde 51'ini almak için anlaşma imzaladı",
+      "summary": "Aksa Jeneratör, Suudi Arabistan merkezli Alkhorayef Grubu şirketlerinden Alkhorayef Energy Systems'in hisselerinin (Gulf Power) yüzde 51'lik kısmını satın almak üzere Alkhorayef Industries ile anlaşma imzaladı.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/aksa-jenerator-suudi-arabistanli-gulf-powerin-hisselerinin-yuzde-51ini-almak-icin-anlasma-imzaladi/4168703",
+      "published_at": "2026-12-23T13:03:19+00:00",
+      "score": 3
+    },
+    {
+      "source": "Bloomberg HT",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "Rus petrolünde canlanma sinyali",
+      "summary": "Rusya Başbakan Yardımcısı Novak, Ukrayna'nın rafinerilere yönelik saldırılarının azalmasıyla petrol üretiminin aralık ayında artmasını beklediklerini söyledi.",
+      "url": "https://www.bloomberght.com/rus-petrolunde-canlanma-sinyali-3798618",
+      "published_at": "2026-12-23T12:38:35+00:00",
+      "score": 3
+    },
+    {
+      "source": "DW Türkçe",
+      "lang": "tr",
+      "category_hint": "Türkiye & Dünya",
+      "title": "Alman gümrüğünde şaşkınlık: Çantadan dört köpek yavrusu çıktı",
+      "summary": "Türkiye'den Almanya'ya gelen yolcunun çantasında toplam değeri 6 bin euro olan dört köpek yavrusu bulundu. Gümrüğe bildirilmeyen ve belgeleri sahte olan yavrular karantinaya alındı. Yolcu hakkında işlem yapıldı.",
+      "url": "https://www.dw.com/tr/alman-gümrüğünde-şaşkınlık-çantadan-dört-köpek-yavrusu-çıktı/a-80286819?maca=tur-rss-tur-all-1495-xml-mrss",
+      "published_at": "2026-12-23T12:38:00+00:00",
+      "score": 3
+    },
+    {
+      "source": "DW Türkçe",
+      "lang": "tr",
+      "category_hint": "Türkiye & Dünya",
+      "title": "AfD uyarısı: Asıl tehlike yeni Hitler değil, Erdoğan türü otoriterlik",
+      "summary": "Eski Almanya Cumhurbaşkanı Joachim Gauck, aşırı sağcı AfD'nin yükselişine dair, \"Asıl tehlike yeni bir Hitler'in dönüşü değil. Asıl tehlike, örneğin Erdoğan'da (...) gördüğümüz türden otoriter bir yönetim\" dedi.",
+      "url": "https://www.dw.com/tr/afd-uyarısı-asıl-tehlike-yeni-hitler-değil-erdoğan-türü-otoriterlik/a-80286910?maca=tur-rss-tur-all-1495-xml-mrss",
+      "published_at": "2026-12-23T12:32:00+00:00",
+      "score": 3
+    },
+    {
+      "source": "BBC Türkçe",
+      "lang": "tr",
+      "category_hint": "Türkiye & Dünya",
+      "title": "Sırbistan'da öğrenci hareketi, Vucic'i devirdikten iki ay sonra başbakan adayında uzlaştı",
+      "summary": "Sırbistan Ulusal Bankası'nın eski başkanı Dejan Soskic, Öğrenci Listesi'nde büyük bir devlet kurumunu yönetme deneyimine sahip az kişiden biri.",
+      "url": "https://www.bbc.com/turkce/articles/crq55exzyjveo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T11:44:12+00:00",
+      "score": 3
+    },
+    {
+      "source": "Bloomberg HT",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "Seyidoğlu/Göksu: Gıdada fiyat artışları Şubat ayını bulabilir",
+      "summary": "Seyidoğlu Gıda Genel Müdürü Mehmet Göksu, yüzde 30'luk asgari ücret artışının gıda fiyatlarına hemen yansımayacağını belirterek, sektörde olası fiyat düzenlemeleri için Şubat ayını işaret etti.",
+      "url": "https://www.bloomberght.com/seyidoglugoksu-gidada-fiyat-artislari-subat-ayini-bulabilir-3798613",
+      "published_at": "2026-12-23T11:24:17+00:00",
+      "score": 3
+    },
+    {
+      "source": "Anadolu Ajansı (Ekonomi)",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "Rusya ocakta benzin ithalatını sürdürecek",
+      "summary": "Rusya Başbakan Yardımcısı Aleksandr Novak, akaryakıt ihracatına yönelik kısıtlamaların ocak ortasında tekrar gözden geçirileceğini belirterek, Ocak 2027'de benzin ithalatına devam edileceğini bildirdi.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/rusya-ocakta-benzin-ithalatini-surdurecek/4168431",
+      "published_at": "2026-12-23T10:34:12+00:00",
+      "score": 3
+    },
+    {
+      "source": "Anadolu Ajansı (Ekonomi)",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "Toyota 2027'de küresel üretimini 10 milyon araca çıkarmayı hedefliyor",
+      "summary": "Japon otomotiv üreticisi Toyota, küresel araç üretimini 2027'de yüzde 3 artırarak 10 milyon adede çıkarmayı hedefliyor.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/toyota-2027de-kuresel-uretimini-10-milyon-araca-cikarmayi-hedefliyor/4168273",
+      "published_at": "2026-12-23T09:31:39+00:00",
+      "score": 3
+    },
+    {
+      "source": "BBC Türkçe",
+      "lang": "tr",
+      "category_hint": "Türkiye & Dünya",
+      "title": "Clint Eastwood: Amerikan sinemasının devlerinden birine dönüşen 'İsimsiz Adam'",
+      "summary": "Eastwood, western türünün yeniden yükselişine öncülük etti ve kamera arkasında da en az oyunculuktaki kadar başarılı olduğunu kanıtladı.",
+      "url": "https://www.bbc.com/turkce/articles/c3dxxr8v25e2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T09:12:15+00:00",
+      "score": 3
+    },
+    {
+      "source": "Anadolu Ajansı (Ekonomi)",
+      "lang": "tr",
+      "category_hint": "Ekonomi & Merkez Bankaları",
+      "title": "Ticaret Bakanlığı ekipleri yeni asgari ücretin açıklanmasının ardından fiyat denetimlerini sıklaştırdı",
+      "summary": "Ticaret Bakanlığı ekipleri, asgari ücretin açıklanması nedeniyle fahiş fiyat denetimlerine ağırlık verdi.",
+      "url": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-ekipleri-yeni-asgari-ucretin-aciklanmasinin-ardindan-fiyat-denetimlerini-siklastirdi/4168202",
+      "published_at": "2026-12-23T08:50:53+00:00",
+      "score": 3
+    },
+    {
+      "source": "DW Türkçe",
+      "lang": "tr",
+      "category_hint": "Türkiye & Dünya",
+      "title": "Trump Eisenkot ile görüştü, Erdoğan'ı övdü",
+      "summary": "İsrail Başbakanı Eisenkot ile ABD Başkanı Trump'ın Miami'deki görüşmesinden İran, Gazze ve Suriye ile ilgili önemli mesajlar çıktı. Trump, Erdoğan'ı da övdü, \"O benim tarafımda, dolayısıyla İsrail'in de tarafında\" dedi",
+      "url": "https://www.dw.com/tr/trump-eisenkot-ile-görüştü-erdoğan-ı-övdü/a-80283163?maca=tur-rss-tur-all-1495-xml-mrss",
+      "published_at": "2026-12-23T07:32:00+00:00",
+      "score": 3
+    },
+    {
+      "source": "BBC Türkçe",
+      "lang": "tr",
+      "category_hint": "Türkiye & Dünya",
+      "title": "CHP ile Yeni Parti arasında imza çuvalları tartışması",
+      "summary": "CHP'nin teslim alınmasını istediği Ekrem İmamoğlu'nun cumhurbaşkanı adaylığı için toplanan imzaların bulunduğu çuvalları önce almaya karar veren Yeni Parti, iki parti arasında yapılan temasların ardından bu kararından vazgeçti",
+      "url": "https://www.bbc.com/turkce/articles/cwn77ye1mk7lo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T00:52:02+00:00",
+      "score": 3
+    },
+    {
+      "source": "BBC Türkçe",
+      "lang": "tr",
+      "category_hint": "Türkiye & Dünya",
+      "title": "Kaza mı, Rusya'nın saldırısı mı? Sırbistan'daki patlayıcı fabrikasında yaşanan faciaya ilişkin teoriler",
+      "summary": "Sırbistan'da en az 16 kişinin hayatını kaybettiği patlayıcı fabrikasındaki patlamanın nedeni araştırılırken, Batı'da bazı çevreler olayın arkasında Rusya'nın olabileceğini düşünüyor.",
+      "url": "https://www.bbc.com/turkce/articles/cwj0041gm7g3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T00:12:51+00:00",
+      "score": 3
+    },
+    {
+      "source": "BBC Türkçe",
+      "lang": "tr",
+      "category_hint": "Türkiye & Dünya",
+      "title": "Kanada neden vatandaşlarından nakit para bulundurmalarını istiyor?",
+      "summary": "Kanada'da devlet yetkilileri, finans kuruluşlarına yönelik yapay zeka destekli siber saldırı endişesinin artması üzerine sisteme güveni artırıcı açıklamalar yapmaya devam ediyor.",
+      "url": "https://www.bbc.com/turkce/articles/cm4ggd2vd4d9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22T06:57:59+00:00",
+      "score": 3
+    },
+    {
+      "source": "BBC World News",
+      "lang": "en",
+      "category_hint": "Dünya & Jeopolitik",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-23T18:43:15+00:00",
+      "score": 2
+    },
+    {
+      "source": "Project Syndicate (Görüş & İktisat)",
+      "lang": "en",
+      "category_hint": "İktisat & Makaleler",
+      "title": "The World Can’t Wait for the G20",
+      "summary": "The world’s largest economies seem to have neither the answers nor the means to address today's global economic challenges. As the G20 falters, alternative gatherings like the Hope Summit in Barbados are searching for practical ways to reduce debt burdens and build climate-resilient economies.",
+      "url": "https://www.project-syndicate.org/commentary/efforts-to-build-better-global-economy-must-go-beyond-g20-by-danny-sriskandarajah-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=section-economics&utm_content=en",
+      "published_at": "2026-12-23T17:09:39+00:00",
+      "score": 2
     }
   ]
 }
