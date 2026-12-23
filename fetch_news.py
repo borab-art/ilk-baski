@@ -102,7 +102,7 @@ def parse_feed_items(xml_bytes: bytes, source_name: str, category_hint: str, lan
             "lang": lang,
             "category_hint": category_hint,
             "title": title,
-            "summary": summary[:450],
+            "summary": summary[:2500],
             "url": link,
             "published_at": pub_dt.isoformat() if pub_dt else None,
         })
@@ -123,7 +123,7 @@ def score_item(item: dict, keywords: list[str]) -> int:
 def main() -> None:
     config = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
     keywords = config.get("priority_keywords", [])
-    max_per_feed = int(config.get("max_items_per_feed", 12))
+    max_per_feed = int(config.get("max_items_per_feed", 20))
     lookback_hours = int(config.get("lookback_hours", 36))
     cutoff = datetime.now(timezone.utc) - timedelta(hours=lookback_hours)
 
@@ -169,7 +169,7 @@ def main() -> None:
         "fetched_at": datetime.now(timezone.utc).isoformat(),
         "total_collected": len(unique_items),
         "errors": errors,
-        "items": unique_items[:40],
+        "items": unique_items[:80],
     }
     OUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Kaydedildi: {OUT_PATH} ({len(payload['items'])} seçkin haber)")

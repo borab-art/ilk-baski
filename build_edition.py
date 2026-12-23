@@ -81,7 +81,7 @@ def request_gemini_with_fallback(prompt: str, api_key: str) -> dict | None:
                     headers={"Content-Type": "application/json"},
                     method="POST",
                 )
-                with urllib.request.urlopen(req, timeout=75) as resp:
+                with urllib.request.urlopen(req, timeout=110) as resp:
                     data = json.loads(resp.read().decode("utf-8"))
                 text = data["candidates"][0]["content"]["parts"][0]["text"]
                 text = re.sub(r"^```json\s*|\s*```$", "", text.strip())
@@ -116,7 +116,7 @@ def call_gemini_editor(raw_items: list[dict], tr_date: str) -> dict | None:
         print("[BİLGİ] GEMINI_API_KEY tanımlı değil; yedek (fallback) modda baskı üretilecek.")
         return None
 
-    digest_input = json.dumps(raw_items[:36], ensure_ascii=False, indent=2)
+    digest_input = json.dumps(raw_items[:65], ensure_ascii=False, indent=2)
     prompt = f"""
 Sen "İlk Baskı" adlı bağımsız, sakin, tarafsız ve yorumlamalı dijital sabah gazetesinin genel yayın yönetmenisin.
 Bugünün tarihi: {tr_date}.
@@ -128,12 +128,12 @@ Görevlerin:
 1. Kuru veri yığmak yerine en kritik gelişmeleri seç. Her haberde yalnızca anlamlı 1-2 rakamı koru.
 2. İngilizce başlık ve makaleleri akıcı, doğal Türkçeye çevirerek harmanla.
 3. "three_sentence_summary": Sabah kahvesi eşliğinde okunacak tam 3 kısa ve vurucu cümle üret.
-4. "articles" listesinde şunlar olsun:
-   - 1 adet manşet (`isHero: true`)
-   - 5 adet seçkin haber (`isHero: false`, `isColumn: false`, `isEssay: false`)
-   - 3 adet **İktisat & Makaleler** özeti (`isEssay: true`, `category: "İktisat & Makaleler"` — öncelikle Project Syndicate ve diğer derinlikli analizlerden; kaynakta varsa yazar/kurum adını koru, asla uydurma!)
-   - 3-4 adet özgün **Köşe Yazısı** (`isColumn: true`, `category: "Köşe Yazıları"` — bugünün ana temalarını uzun vadeli perspektifle yorumlayan, sohbet tadında yazılar; `source` alanına "İlk Baskı Editoryal Yorumu" yaz.)
-5. "quotes": Haber metinlerinde doğrudan geçen veya önde gelen iktisatçıların / merkez bankası yetkililerinin gerçekten ifade ettiği 2-3 kısa değerlendirmeyi X/Twitter alıntı kartı biçiminde çıkar. **ASLA uydurma alıntı veya sahte @handle yazma**; `handle` alanı yalnızca gerçekten biliniyorsa veya boş bırakılarak `role` alanında kurum/unvan yazılsın, `url` olarak orijinal haber linkini ver.
+4. "articles" listesinde şunlar olsun (her yazı okurken doyurucu ve bütünlüklü olsun, kısa 2 cümlelik özetler bırakma!):
+   - 1 adet manşet (`isHero: true`) — en az 4 paragraf, olayın arka planı + rakamları + etkisiyle birlikte.
+   - 8 ila 10 adet seçkin haber (`isHero: false`, `isColumn: false`, `isEssay: false`) — her biri en az 3 paragraf; ekonomi, merkez bankaları, altın/emtia, otomotiv, Türkiye ve dünya siyaseti dengeli dağılsın.
+   - 5 ila 6 adet **İktisat & Makaleler** yazısı (`isEssay: true`, `category: "İktisat & Makaleler"` — özellikle Project Syndicate ve derinlikli analiz kaynaklarından; her biri en az 3-4 detaylı paragraf, gerçek yazar/kurum adını koru ve orijinal `url` alanını mutlaka ver, asla uydurma!).
+   - 4 adet uzun ve doyurucu **Köşe Yazısı** (`isColumn: true`, `category: "Köşe Yazıları"` — her biri 5-6 paragraf / yaklaşık 400-500 kelime uzunluğunda, giriş-gelişme-sonuç bütünlüğü olan, sohbet tadında ama derinlikli analizler; `source` alanına "İlk Baskı Editoryal Yorumu" yaz).
+5. "quotes": Haber metinlerinde doğrudan geçen veya önde gelen iktisatçıların / merkez bankası yetkililerinin gerçekten ifade ettiği 3-4 kısa değerlendirmeyi X/Twitter alıntı kartı biçiminde çıkar. **ASLA uydurma alıntı veya sahte @handle yazma**; `handle` alanı yalnızca gerçekten biliniyorsa veya boş bırakılarak `role` alanında kurum/unvan yazılsın, `url` olarak orijinal haber linkini ver.
 6. "calendar": Haberlerde geçen en önemli 3-4 takip maddesi (yoksa boş liste döndür, uydurma).
 
 Yalnızca geçerli JSON döndür. Şema:
@@ -152,7 +152,7 @@ Yalnızca geçerli JSON döndür. Şema:
       "excerpt": "...",
       "author": "...",
       "source": "Kaynak adı",
-      "readTime": "3 dk okuma",
+      "readTime": "Gerçek kelime sayısına uygun okuma süresi (ör. 4 dk okuma)",
       "url": "Varsa orijinal bağlantı, yoksa boş string",
       "body": ["Paragraf 1", "Paragraf 2"],
       "commentary": "Bu gelişme ne anlama geliyor?"

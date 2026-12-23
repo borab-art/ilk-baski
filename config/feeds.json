@@ -1,7 +1,7 @@
 {
   "edition_name": "İlk Baskı",
   "timezone_offset_hours": 3,
-  "max_items_per_feed": 12,
+  "max_items_per_feed": 20,
   "lookback_hours": 48,
   "priority_keywords": [
     "faiz", "tcmb", "merkez bankası", "fed", "ecb", "imf", "dünya bankası", "world bank",
