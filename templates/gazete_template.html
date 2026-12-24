@@ -14,7 +14,7 @@
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,500;1,700&display=swap" rel="stylesheet" />
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -31,6 +31,7 @@
             inkSoft: '#44403C',
             accent: '#9F1239',
             navy: '#1E3A5F',
+            pine: '#2C4A3E',
             night: '#141311',
             nightCard: '#1F1D1A',
             nightBorder: '#33302B',
@@ -54,6 +55,8 @@
       <div class="flex items-center justify-between py-2.5 text-xs text-stone-600 dark:text-stone-400 border-b border-stone-200 dark:border-nightBorder/80">
         <div class="flex items-center gap-2 truncate">
           <span id="editionDate" class="font-semibold text-ink dark:text-stone-200"></span>
+          <span class="text-stone-400">•</span>
+          <span id="weatherInfo" class="font-medium text-stone-700 dark:text-stone-300">Bursa</span>
           <span class="hidden sm:inline text-stone-400">•</span>
           <span id="editionNote" class="hidden sm:inline">Sabah Baskısı</span>
         </div>
@@ -69,12 +72,13 @@
         </div>
       </div>
 
-      <div class="py-4 text-center border-b border-double border-b-[3px] border-stone-800 dark:border-stone-500">
+      <!-- Times Tarzı Büyük Masthead -->
+      <div class="py-4 sm:py-5 text-center border-t border-b-double border-b-[4px] border-stone-900 dark:border-stone-400 mt-1">
         <button id="brandResetBtn" class="focus:outline-none">
-          <h1 class="font-editorial text-3xl sm:text-5xl font-extrabold tracking-tight text-ink dark:text-stone-100">
-            İlk <span class="text-accent dark:text-rose-400 italic font-semibold">Baskı</span>
+          <h1 class="font-editorial text-5xl sm:text-7xl font-black tracking-tight leading-none text-ink dark:text-stone-100 uppercase">
+            İlk <span class="text-accent dark:text-rose-400 italic font-bold">Baskı</span>
           </h1>
-          <p class="mt-1 text-[11px] sm:text-xs uppercase tracking-[0.22em] text-stone-500 dark:text-stone-400">
+          <p class="mt-2 text-[10px] sm:text-xs uppercase tracking-[0.26em] text-stone-600 dark:text-stone-400">
             Günün Manşetleri, Dünya İktisatçıları ve Sabah Köşesi
           </p>
         </button>
@@ -120,14 +124,17 @@
         </div>
 
         <div class="rounded-2xl bg-navy text-white p-5 space-y-3 shadow-sm">
-          <span class="inline-block text-[10px] font-bold uppercase tracking-[0.18em] text-amber-300">İlk Baskı v2.0</span>
+          <span class="inline-block text-[10px] font-bold uppercase tracking-[0.18em] text-amber-300">İlk Baskı v2.1</span>
           <h3 class="font-editorial text-xl font-bold leading-snug">Derinlikli İktisat ve Alıntılar</h3>
           <p class="text-sm text-stone-200 leading-relaxed">
-            Artık Project Syndicate kaynaklı dünya iktisatçısı makaleleri ve X / küresel gündemden şık alıntı kartları da her sabah sayfanızda.
+            Project Syndicate kaynaklı dünya iktisatçısı makaleleri, X alıntı kartları ve Çarşamba–Cumartesi mevsimsel gezi rehberi her sabah sayfanızda.
           </p>
         </div>
       </aside>
     </section>
+
+    <!-- Mevsimsel Gezi Rehberi (Çarşamba ve Cumartesi günleri görünür) -->
+    <section id="travelSection" class="hidden"></section>
 
     <!-- Dünya İktisatçıları & Makaleler -->
     <section id="essaysSection" class="hidden pt-4 border-t-2 border-navy/80 dark:border-sky-800 space-y-6">
@@ -223,6 +230,7 @@
     const ARTICLES = EDITION.articles || [];
     const QUOTES = EDITION.quotes || [];
     const CALENDAR = EDITION.calendar || [];
+    const TRAVEL = EDITION.travel_guide || null;
     const CATEGORIES = ['Tümü', 'Ekonomi & Merkez Bankaları', 'Türkiye', 'Otomotiv', 'Dünya & Jeopolitik', 'İktisat & Makaleler', 'Köşe Yazıları'];
 
     let activeCategory = 'Tümü';
@@ -252,6 +260,26 @@
       return String(name || 'İB').split(/\s+/).slice(0, 2).map(w => w[0] || '').join('').toUpperCase();
     }
 
+    async function fetchBursaWeather() {
+      const el = document.getElementById('weatherInfo');
+      if (!el) return;
+      try {
+        const res = await fetch('https://api.open-meteo.com/v1/forecast?latitude=40.21&longitude=28.98&current_weather=true&timezone=Europe%2FIstanbul');
+        const data = await res.json();
+        const temp = Math.round(data.current_weather.temperature);
+        const code = data.current_weather.weathercode;
+        const map = {
+          0: 'Açık', 1: 'Çoğunlukla Açık', 2: 'Parçalı Bulutlu', 3: 'Kapalı',
+          45: 'Sisli', 48: 'Kırağılı Sis', 51: 'Hafif Çisenti', 53: 'Çisenti',
+          61: 'Hafif Yağmurlu', 63: 'Yağmurlu', 65: 'Kuvvetli Yağmurlu',
+          71: 'Hafif Karlı', 73: 'Karlı', 80: 'Sağanak', 95: 'Fırtınalı'
+        };
+        el.textContent = `Bursa ${temp}°C • ${map[code] || 'Açık'}`;
+      } catch (e) {
+        el.textContent = 'Bursa';
+      }
+    }
+
     function renderHeaderMeta() {
       document.getElementById('editionDate').textContent = EDITION.date_label || '';
       document.getElementById('editionNote').textContent = EDITION.issue_note || 'Sabah Baskısı';
@@ -261,6 +289,43 @@
           <p>${esc(s)}</p>
         </div>
       `).join('');
+    }
+
+    function renderTravelGuide() {
+      const sec = document.getElementById('travelSection');
+      if (!TRAVEL || !TRAVEL.title) { sec.classList.add('hidden'); return; }
+      sec.classList.remove('hidden');
+      sec.innerHTML = `
+        <div class="rounded-2xl bg-[#F3F0E8] dark:bg-nightCard border border-stone-300 dark:border-nightBorder border-t-4 border-t-pine dark:border-t-emerald-500 p-6 sm:p-8 space-y-5 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.2em] text-pine dark:text-emerald-400">
+              <i data-lucide="compass" class="w-4 h-4"></i> Rota & Keşif
+            </span>
+            <span class="px-2.5 py-0.5 rounded-full bg-pine/10 dark:bg-emerald-950 text-pine dark:text-emerald-300 text-xs font-semibold">
+              ${esc(TRAVEL.season || 'Mevsimsel Seçki')}
+            </span>
+          </div>
+          <div class="space-y-2">
+            <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-ink dark:text-stone-100">${esc(TRAVEL.title)}</h2>
+            <p class="text-sm sm:text-base italic text-inkSoft dark:text-stone-300 leading-relaxed">${esc(TRAVEL.lead)}</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-4 border-t border-stone-300/80 dark:border-nightBorder text-sm leading-relaxed">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-pine dark:text-emerald-400 mb-1">Neden Şimdi?</p>
+              <p class="text-inkSoft dark:text-stone-300">${esc(TRAVEL.why_now)}</p>
+            </div>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-pine dark:text-emerald-400 mb-1">Mutlaka Gör</p>
+              <p class="text-inkSoft dark:text-stone-300">${esc(TRAVEL.must_see)}</p>
+            </div>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-pine dark:text-emerald-400 mb-1">İpucu</p>
+              <p class="text-inkSoft dark:text-stone-300">${esc(TRAVEL.tip)}</p>
+            </div>
+          </div>
+        </div>
+      `;
+      lucide.createIcons();
     }
 
     function renderCategories() {
@@ -542,7 +607,7 @@
     });
     document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeModal(); closeDrawer(); } });
 
-    renderHeaderMeta(); renderCategories(); renderHero(); renderNewsGrid(); renderEssays(); renderQuotes(); renderColumns(); renderCalendar(); updateSavedUI(); lucide.createIcons();
+    renderHeaderMeta(); renderCategories(); renderHero(); renderNewsGrid(); renderTravelGuide(); renderEssays(); renderQuotes(); renderColumns(); renderCalendar(); updateSavedUI(); fetchBursaWeather(); lucide.createIcons();
   </script>
 </body>
 </html>
