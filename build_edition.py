@@ -1,8 +1,9 @@
 """
-İlk Baskı v2.0 — Otomatik Editör & HTML Baskı Üretici
+İlk Baskı v2.1 — Otomatik Editör & HTML Baskı Üretici
 - Çoklu model yedeği + üstel geri çekilmeli (retry/backoff) 503/404/429 koruması
 - Nobel ödüllü iktisatçılar ve düşünce kuruluşları (Project Syndicate vb.) için ayrı makale bölümü
 - X / Twitter tarzı şık alıntı kartları (config/quotes.json + haber içindeki gerçek açıklamalar)
+- Çarşamba ve Cumartesi günleri mevsimsel "Rota & Keşif" gezi rehberi köşesi
 """
 
 from __future__ import annotations
@@ -40,6 +41,22 @@ DEFAULT_MODEL_CHAIN = [
 
 def format_tr_date(dt: datetime) -> str:
     return f"{dt.day} {MONTHS_TR[dt.month]} {dt.year}, {DAYS_TR[dt.weekday()]}"
+
+
+def get_travel_context(dt: datetime) -> tuple[bool, str, str]:
+    """Sadece Çarşamba (2) ve Cumartesi (5) günleri gezi rehberi aktif olur."""
+    if dt.weekday() not in (2, 5):
+        return False, "", ""
+
+    month = dt.month
+    if month in (12, 1, 2):
+        return True, "Kış", "Prag, Rize/Ayder, Kars, Viyana, Uludağ, Abant"
+    elif month in (3, 4, 5):
+        return True, "İlkbahar", "Kapadokya, Amasra, Toskana, Floransa, Şirince"
+    elif month in (6, 7, 8):
+        return True, "Yaz", "Kaş, Bozcaada, Amalfi, Dubrovnik, Karadeniz yaylaları"
+    else:
+        return True, "Sonbahar", "Yedigöller, Safranbolu, Münih, Brugge, Budapeşte"
 
 
 def load_manual_quotes() -> list[dict]:
@@ -91,7 +108,6 @@ def request_gemini_with_fallback(prompt: str, api_key: str) -> dict | None:
             except urllib.error.HTTPError as exc:
                 print(f"[UYARI] {model} HTTP {exc.code}: {exc.reason}")
                 if exc.code == 404:
-                    # Model adı mevcut değil -> bir sonraki modele geç
                     break
                 if exc.code in (429, 500, 502, 503, 504) and attempt < 2:
                     wait_sec = 4 * attempt
@@ -110,11 +126,32 @@ def request_gemini_with_fallback(prompt: str, api_key: str) -> dict | None:
     return None
 
 
-def call_gemini_editor(raw_items: list[dict], tr_date: str) -> dict | None:
+def call_gemini_editor(raw_items: list[dict], tr_date: str, tr_now: datetime) -> dict | None:
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
         print("[BİLGİ] GEMINI_API_KEY tanımlı değil; yedek (fallback) modda baskı üretilecek.")
         return None
+
+    include_travel, season, travel_examples = get_travel_context(tr_now)
+    travel_instruction = ""
+    travel_schema = '"travel_guide": null'
+
+    if include_travel:
+        travel_instruction = (
+            f'7. "travel_guide": Bugün {DAYS_TR[tr_now.weekday()]} olduğu için gazetenin "Rota & Keşif" köşesi aktif! '
+            f'{season} mevsimine uygun, Türkiye veya Avrupa\'dan tek bir şehir/rota seç (örnek ton: {travel_examples}). '
+            'Sakin, editoryal bir gezi rehberi hazırla.'
+        )
+        travel_schema = (
+            '"travel_guide": {\n'
+            f'    "season": "{season} Rotası",\n'
+            '    "title": "Şehir Adı: Çarpıcı alt başlık",\n'
+            '    "lead": "1-2 cümlelik atmosferik giriş",\n'
+            '    "why_now": "Neden bu mevsimde gidilmeli?",\n'
+            '    "must_see": "Mutlaka görülmesi gereken 2-3 yer",\n'
+            '    "tip": "Kısa pratik veya fotoğraf/yürüyüş ipucu"\n'
+            '  }'
+        )
 
     digest_input = json.dumps(raw_items[:65], ensure_ascii=False, indent=2)
     prompt = f"""
@@ -129,12 +166,13 @@ Görevlerin:
 2. İngilizce başlık ve makaleleri akıcı, doğal Türkçeye çevirerek harmanla.
 3. "three_sentence_summary": Sabah kahvesi eşliğinde okunacak tam 3 kısa ve vurucu cümle üret.
 4. "articles" listesinde şunlar olsun (her yazı okurken doyurucu ve bütünlüklü olsun, kısa 2 cümlelik özetler bırakma!):
-   - 1 adet manşet (`isHero: true`) — en az 4 paragraf, olayın arka planı + rakamları + etkisiyle birlikte.
-   - 8 ila 10 adet seçkin haber (`isHero: false`, `isColumn: false`, `isEssay: false`) — her biri en az 3 paragraf; ekonomi, merkez bankaları, altın/emtia, otomotiv, Türkiye ve dünya siyaseti dengeli dağılsın.
-   - 5 ila 6 adet **İktisat & Makaleler** yazısı (`isEssay: true`, `category: "İktisat & Makaleler"` — özellikle Project Syndicate ve derinlikli analiz kaynaklarından; her biri en az 3-4 detaylı paragraf, gerçek yazar/kurum adını koru ve orijinal `url` alanını mutlaka ver, asla uydurma!).
-   - 4 adet uzun ve doyurucu **Köşe Yazısı** (`isColumn: true`, `category: "Köşe Yazıları"` — her biri 5-6 paragraf / yaklaşık 400-500 kelime uzunluğunda, giriş-gelişme-sonuç bütünlüğü olan, sohbet tadında ama derinlikli analizler; `source` alanına "İlk Baskı Editoryal Yorumu" yaz).
+  - 1 adet manşet (`isHero: true`) — en az 4 paragraf, olayın arka planı + rakamları + etkisiyle birlikte.
+  - 8 ila 10 adet seçkin haber (`isHero: false`, `isColumn: false`, `isEssay: false`) — her biri en az 3 paragraf; ekonomi, merkez bankaları, altın/emtia, otomotiv, Türkiye ve dünya siyaseti dengeli dağılsın.
+  - 5 ila 6 adet **İktisat & Makaleler** yazısı (`isEssay: true`, `category: "İktisat & Makaleler"` — özellikle Project Syndicate ve derinlikli analiz kaynaklarından; her biri en az 3-4 detaylı paragraf, gerçek yazar/kurum adını koru ve orijinal `url` alanını mutlaka ver, asla uydurma!).
+  - 4 adet uzun ve doyurucu **Köşe Yazısı** (`isColumn: true`, `category: "Köşe Yazıları"` — her biri 5-6 paragraf / yaklaşık 400-500 kelime uzunluğunda, giriş-gelişme-sonuç bütünlüğü olan, sohbet tadında ama derinlikli analizler; `source` alanına "İlk Baskı Editoryal Yorumu" yaz).
 5. "quotes": Haber metinlerinde doğrudan geçen veya önde gelen iktisatçıların / merkez bankası yetkililerinin gerçekten ifade ettiği 3-4 kısa değerlendirmeyi X/Twitter alıntı kartı biçiminde çıkar. **ASLA uydurma alıntı veya sahte @handle yazma**; `handle` alanı yalnızca gerçekten biliniyorsa veya boş bırakılarak `role` alanında kurum/unvan yazılsın, `url` olarak orijinal haber linkini ver.
 6. "calendar": Haberlerde geçen en önemli 3-4 takip maddesi (yoksa boş liste döndür, uydurma).
+{travel_instruction}
 
 Yalnızca geçerli JSON döndür. Şema:
 {{
@@ -170,7 +208,8 @@ Yalnızca geçerli JSON döndür. Şema:
   ],
   "calendar": [
     {{"time": "Gün içi", "region": "TR", "title": "...", "importance": "Yüksek"}}
-  ]
+  ],
+  {travel_schema}
 }}
 """.strip()
 
@@ -211,7 +250,8 @@ def build_fallback_edition(raw_items: list[dict], tr_date: str) -> dict:
         ],
         "articles": articles,
         "quotes": [],
-        "calendar": []
+        "calendar": [],
+        "travel_guide": None
     }
 
 
@@ -230,7 +270,7 @@ def main() -> None:
         raw_payload = json.loads(RAW_NEWS_PATH.read_text(encoding="utf-8"))
         raw_items = raw_payload.get("items", [])
 
-    edition = call_gemini_editor(raw_items, tr_date)
+    edition = call_gemini_editor(raw_items, tr_date, tr_now)
     if edition is None:
         edition = build_fallback_edition(raw_items, tr_date)
 
