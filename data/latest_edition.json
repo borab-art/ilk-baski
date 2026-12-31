@@ -1,426 +1,122 @@
 {
-  "date_label": "30 Aralık 2026, Çarşamba",
-  "issue_note": "Sabah Baskısı",
+  "date_label": "31 Aralık 2026, Perşembe",
+  "issue_note": "Otomatik RSS Yedek Baskısı",
   "three_sentence_summary": [
-    "ABD'nin Küba'ya yönelik askeri operasyonu ve uluslararası tepkiler küresel jeopolitik dengeleri sarsarken, petrol fiyatları ABD stok verileriyle geriledi.",
-    "Altın piyasası Fed beklentileriyle 3.530 dolara gerilerken, Goldman Sachs yapay zekanın enflasyon üzerindeki geçici etkilerine dikkat çekti.",
-    "İlk Baskı'nın bugünkü sayısında, merkez bankacılığında ileriye dönük yönlendirmenin sonundan yapay zekanın ekonomi politikalarına etkilerine kadar derinlemesine analizler yer alıyor."
+    "Günün güncel RSS başlıkları başarıyla toplandı.",
+    "Yapay zekâ editörü anlık yoğunluk nedeniyle yedek modda çalıştı; ham başlık ve kaynak linkleri hazır.",
+    "Bir sonraki sabah baskısında tam yorumlu özet ve köşe yazıları otomatik olarak güncellenecektir."
   ],
   "articles": [
     {
-      "id": "abd-kuba-askeri-operasyonu-jeopolitik-kriz",
+      "id": "rss-1",
       "isHero": true,
       "isColumn": false,
       "isEssay": false,
-      "category": "Dünya & Jeopolitik",
-      "title": "ABD'nin Küba Operasyonu Küresel Piyasaları ve Diplomasiyi Nasıl Sarstı?",
-      "excerpt": "ABD'nin Küba'ya düzenlediği askeri operasyon ve ardından gelen sert uluslararası tepkiler, BM Güvenlik Konseyi'ni acil toplantıya iterken finans piyasalarında risk iştahını baskıladı.",
-      "author": "İlk Baskı Servisi",
-      "source": "BBC Türkçe / DW Türkçe / Ekonomim",
-      "readTime": "5 dk okuma",
-      "url": "https://www.ekonomim.com/dunya/trump-yarim-kuremizi-dusmanlardan-arindirmak-icin-her-turlu-araci-kullanacagiz-haberi-940602",
+      "category": "Ekonomi & Merkez Bankaları",
+      "title": "200 bin TL'nin 32 günlük getirisi ne kadar? İşte banka banka faiz kazancı",
+      "excerpt": "Yıl sonunda bankaların mevduat faiz oranlarında rekabet hızlandı. 200 bin TL birikimini 32 gün vadeli mevduatta değerlendirmek isteyenler için bankaların sunduğu faiz oranları ve vade sonu kazançları belli oldu. Bankalar arasında en yüksek ve en düşük getiri arasındaki fark 1.663 TL'ye ulaşırken, 200 bin TL'nin 32 günlük net faiz getirisi de yeniden gündeme geldi. Peki, hangi banka 200 bin TL'ye ne kadar faiz veriyor? 32 günlük vadede en yüksek kazanç hangi bankada? İşte banka banka güncel mevduat faiz oranları ve vade sonunda elde edilecek tutarlar...",
+      "author": "Ekonomim",
+      "source": "Ekonomim",
+      "readTime": "2 dk okuma",
+      "url": "https://www.ekonomim.com/foto-galeri/ekonomi/200-bin-tlnin-32-gunluk-getirisi-ne-kadar-iste-banka-banka-faiz-kazanci-galeri-940817",
       "body": [
-        "Pazartesi günü ABD güçlerinin Küba'ya yönelik gerçekleştirdiği askeri operasyon, uluslararası ilişkilerde krizin fitilini ateşledi. ABD Başkanı Donald Trump, ülkesinin güvenliği için her türlü aracı kullanmaktan çekinmeyeceklerini savunurken, yeni Monroe Doktrini'ni vurguladı.",
-        "Ancak bu hamle Washington ile Avrupalı müttefikleri arasında derin bir mesafe yarattı. Birleşmiş Milletler Güvenlik Konseyi, Rusya ve Çin'in talebiyle acil olarak toplandı. Toplantıda konuşan BM Genel Sekreteri Antonio Guterres, saldırının uluslararası hukuku açıkça ihlal ettiğini belirtti.",
-        "Operasyonun ardından tahmin piyasası Polymarket'te yaşanan sıra dışı hareketlilik de dikkat çekti. Analiz firması BetInt'in raporuna göre, saldırıdan saatler önce açılan 61 yeni hesap üzerinden yapılan bahislerle 143 bin dolar haksız kazanç elde edilmesi, askeri sırların bahis piyasalarında sızdırıldığına dair endişeleri doruğa çıkardı.",
-        "Piyasalar cephesinde ise New York borsası jeopolitik belirsizlikler, yapay zeka sektörüne yönelik soru işaretleri ve tahvil faizlerindeki yükselişle günü düşüşle tamamlarken, Brent petrol arz endişeleri ve ABD stok verilerinin etkisiyle 89 doların altına geriledi."
+        "Yıl sonunda bankaların mevduat faiz oranlarında rekabet hızlandı. 200 bin TL birikimini 32 gün vadeli mevduatta değerlendirmek isteyenler için bankaların sunduğu faiz oranları ve vade sonu kazançları belli oldu. Bankalar arasında en yüksek ve en düşük getiri arasındaki fark 1.663 TL'ye ulaşırken, 200 bin TL'nin 32 günlük net faiz getirisi de yeniden gündeme geldi. Peki, hangi banka 200 bin TL'ye ne kadar faiz veriyor? 32 günlük vadede en yüksek kazanç hangi bankada? İşte banka banka güncel mevduat faiz oranları ve vade sonunda elde edilecek tutarlar...",
+        "API servisleri geçici olarak yanıt veremediğinde bu haber yedek (fallback) modda ham RSS özetiyle gösterilir."
       ],
-      "commentary": "Washington'un tek taraflı askeri müdahaleleri sadece diplomatik arenada değil, tahmin piyasalarından emtia fiyatlarına kadar geniş bir alanda kırılganlık yaratıyor."
+      "commentary": "Bir sonraki otomatik veya manuel çalıştırmada yorumlu özet tekrar üretilecektir."
     },
     {
-      "id": "petrol-piyasasinda-gerilim-ve-stoklar",
+      "id": "rss-2",
       "isHero": false,
       "isColumn": false,
       "isEssay": false,
       "category": "Ekonomi & Merkez Bankaları",
-      "title": "Petrol Piyasasında Arz Kaygıları ve Stok Verileri",
-      "summary": "Suudi Arabistan'daki enerji tesislerine yönelik Husi saldırıları ve ABD'nin Küba operasyonu arz güvenliğini tehdit ederken, ABD ham petrol stoklarındaki beklenti üstü artış fiyatları 89 doların altına çekti.",
-      "author": "Ekonomi Servisi",
+      "title": "Altın ve gümüşte 13 yılın en sert düşüşü: 2027 için uyarı",
+      "excerpt": "Altın ve gümüş fiyatları, yılın son işlem gününde yaşanan toparlanmaya rağmen 2013'ten bu yana en sert yıllık düşüşüne hazırlanıyor. Ocak ayında tarihi zirvesini gören ons altın, yaklaşık yüzde 36 gerilerken analistler 2027 yılı için 3 bin 400 dolar seviyesine dikkat çekiyor.",
+      "author": "Ekonomim",
       "source": "Ekonomim",
-      "readTime": "3 dk okuma",
-      "url": "https://www.ekonomim.com/sektorler/enerji/petrolde-dusus-suruyor-abd-stoklarindaki-artis-fiyatlari-baskiladi-haberi-940609",
+      "readTime": "2 dk okuma",
+      "url": "https://www.ekonomim.com/finans/haberler/altin-ve-gumuste-13-yilin-en-sert-dususu-2027-icin-uyari-haberi-940814",
       "body": [
-        "Küresel enerji piyasaları, Orta Doğu'daki hareketlilik ve Karayipler'deki askeri gerilimin baskısı altında yön arıyor. Suudi Arabistan'daki enerji tesislerine yönelik Husi saldırıları normal şartlarda yukarı yönlü sert fiyat hareketlerine yol açabilecekken, ABD'den gelen stok verileri piyasaların seyrini değiştirdi.",
-        "Açıklanan verilere göre ABD'de ham petrol stokları beklentilerin üzerinde artış kaydetti. Bu gelişme, arz endişelerinin bir ölçüde hafiflemesine neden olurken Brent petrol 89 doların, ABD ham petrolü WTI ise 79 doların altına geriledi.",
-        "Öte yandan Rusya Maliye Bakanı Anton Siluanov, bu yıl petrol ve doğalgaz gelirlerinin bütçe hedefinin 1 trilyon ruble (yaklaşık 12,1 milyar dolar) altında kalacağını açıkladı. Küba'ya yönelik ablukalar ve İran'ın fon modeli arayışları, enerji finansmanındaki yapısal değişimleri gözler önüne seriyor."
+        "Altın ve gümüş fiyatları, yılın son işlem gününde yaşanan toparlanmaya rağmen 2013'ten bu yana en sert yıllık düşüşüne hazırlanıyor. Ocak ayında tarihi zirvesini gören ons altın, yaklaşık yüzde 36 gerilerken analistler 2027 yılı için 3 bin 400 dolar seviyesine dikkat çekiyor.",
+        "API servisleri geçici olarak yanıt veremediğinde bu haber yedek (fallback) modda ham RSS özetiyle gösterilir."
       ],
-      "commentary": "Jeopolitik risk priminin yüksek olduğu bir dönemde stok verilerinin fiyatlar üzerindeki baskısı, talep yönlü endişelerin de ciddiye alındığını gösteriyor."
+      "commentary": "Bir sonraki otomatik veya manuel çalıştırmada yorumlu özet tekrar üretilecektir."
     },
     {
-      "id": "altin-piyasasi-ve-2027-beklentileri",
+      "id": "rss-3",
       "isHero": false,
       "isColumn": false,
       "isEssay": false,
       "category": "Ekonomi & Merkez Bankaları",
-      "title": "Altın Yatırımcısı İçin Gözler 2027'ye Çevrildi",
-      "summary": "Fed'in aralık ayı toplantı tutanakları öncesinde ons altın 3.530 dolara gerilerken, analistler 2027'nin ilk yarısında dalgalanmanın süreceğini öngörüyor.",
-      "author": "Finans Masası",
+      "title": "Dolar/TL bugün ne kadar? (31 Aralık 2026 dolar - Euro fiyatları)",
+      "excerpt": "Yatırımcılar ve vatandaşların iç ve dış piyasaya hakim olmak için yakından takip ettiği altın ve döviz kurundaki son ve güncel veriler merak ediliyor. Peki, dolar - Euro fiyatları bugün kaç lira? Güncel dolar fiyatları ne? İşte 31 Aralık 2026 Perşembe gününe ilişkin döviz kuru fiyatları...",
+      "author": "Ekonomim",
       "source": "Ekonomim",
-      "readTime": "3 dk okuma",
-      "url": "https://www.ekonomim.com/finans/haberler/altin-yatirimcisina-tarih-verildi-fiyatlarda-yukselis-ne-zaman-baslayacak-haberi-940601",
+      "readTime": "2 dk okuma",
+      "url": "https://www.ekonomim.com/finans/haberler/dolar/dolartl-bugun-ne-kadar-31-aralik-2026-dolar-euro-fiyatlari-haberi-940812",
       "body": [
-        "Altın fiyatları, Fed'in aralık ayı toplantı tutanaklarının yayımlanması beklenirken bir aydan uzun sürenin en düşük seviyelerine yakın seyrediyor. Ons altın 3.530 dolara kadar gerilerken, gram altın da iç piyasada 6 bin TL'nin altında alıcı buluyor.",
-        "Analistler, değerli metallerdeki bu gevşemenin yıl sonu kâr realizasyonları ve merkez bankalarının faiz patikasına ilişkin temkinli duruşundan kaynaklandığını belirtiyor. 2027'nin ilk yarısında dalgalı seyrin devam etmesi beklenirken, daha güçlü bir toparlanma için yılın ikinci yarısına işaret ediliyor.",
-        "Küresel piyasalardaki belirsizliklerin güvenli liman talebini canlı tutması bekense de, faiz getirili enstrümanların cazibesi kısa vadede altın üzerinde baskı yaratmaya devam ediyor."
+        "Yatırımcılar ve vatandaşların iç ve dış piyasaya hakim olmak için yakından takip ettiği altın ve döviz kurundaki son ve güncel veriler merak ediliyor. Peki, dolar - Euro fiyatları bugün kaç lira? Güncel dolar fiyatları ne? İşte 31 Aralık 2026 Perşembe gününe ilişkin döviz kuru fiyatları...",
+        "API servisleri geçici olarak yanıt veremediğinde bu haber yedek (fallback) modda ham RSS özetiyle gösterilir."
       ],
-      "commentary": "Kısa vadeli dalgalanmalar yatırımcıyı tedirgin etse de, makroekonomik belirsizlikler altının portföylerdeki ağırlığını korumasını sağlıyor."
+      "commentary": "Bir sonraki otomatik veya manuel çalıştırmada yorumlu özet tekrar üretilecektir."
     },
     {
-      "id": "goldman-sachs-yapay-zeka-enflasyon-analizi",
+      "id": "rss-4",
       "isHero": false,
       "isColumn": false,
       "isEssay": false,
       "category": "Ekonomi & Merkez Bankaları",
-      "title": "Goldman Sachs'tan Yapay Zeka ve Enflasyon Raporu",
-      "summary": "Goldman Sachs, üretken yapay zekanın ABD'de çekirdek PCE enflasyonunu yaklaşık 0,5 puan yukarı çektiğini, ancak bu etkinin 2028'de tersine döneceğini öngörüyor.",
-      "author": "Küresel Ekonomi Servisi",
-      "source": "Ekonomim",
-      "readTime": "3 dk okuma",
-      "url": "https://www.ekonomim.com/kuresel-ekonomi/goldman-sachstan-carpici-analiz-yapay-zeka-abdde-enflasyonu-etkiliyor-haberi-940610",
+      "title": "Fed tutanakları yetkililerin çoğunun ilave faiz artışları öngördüğünü gösterdi",
+      "excerpt": "ABD Merkez Bankasının (Fed) son toplantısına ilişkin tutanakları, Fed yetkililerinin neredeyse tamamının ek faiz artışları öngördüğünü, birkaç yetkilinin de 25 baz puandan daha büyük artışlara açık olduğunu ortaya koydu.",
+      "author": "Anadolu Ajansı (Ekonomi)",
+      "source": "Anadolu Ajansı (Ekonomi)",
+      "readTime": "2 dk okuma",
+      "url": "https://www.aa.com.tr/tr/ekonomi/fed-tutanaklari-yetkililerin-cogunun-ilave-faiz-artislari-ongordugunu-gosterdi/4176281",
       "body": [
-        "Yapay zeka teknolojilerinin ekonomik yansımaları üzerine hazırlanan analizlere bir yenisi eklendi. Goldman Sachs tarafından yayımlanan rapora göre, yapay zeka yatırımları ve veri merkezi harcamaları ABD'de çekirdek kişisel tüketim harcamaları (PCE) enflasyonunu geçici olarak yukarı yönlü baskılıyor.",
-        "Banka, bu etkinin yaklaşık 0,5 puanlık bir artışa yol açtığını hesapladı. Ancak bu durumun kalıcı olmayacağı vurgulanarak, verimlilik artışları ve maliyet düşüşleri sayesinde 2028 yılına gelindiğinde yapay zekanın enflasyon üzerindeki katkısının negatife döneceği tahmin ediliyor.",
-        "Teknoloji devlerinin CEO'larının şubat ayında ABD Kongresi'nde yapay zeka güvenliği için verecekleri ifade ve Çin'in devreye soktuğu 81 maddelik yapay zeka yasa taslağı, teknolojinin artık sadece finansal değil hukuki ve jeopolitik bir düzenleme alanına girdiğini gösteriyor."
+        "ABD Merkez Bankasının (Fed) son toplantısına ilişkin tutanakları, Fed yetkililerinin neredeyse tamamının ek faiz artışları öngördüğünü, birkaç yetkilinin de 25 baz puandan daha büyük artışlara açık olduğunu ortaya koydu.",
+        "API servisleri geçici olarak yanıt veremediğinde bu haber yedek (fallback) modda ham RSS özetiyle gösterilir."
       ],
-      "commentary": "Teknolojik devrimler önce maliyet ve enflasyon yaratır, ardından verimlilik yoluyla fiyatları düşürür; Goldman'ın analizi bu klasik döngünün yapay zeka çağındaki versiyonunu doğruluyor."
+      "commentary": "Bir sonraki otomatik veya manuel çalıştırmada yorumlu özet tekrar üretilecektir."
     },
     {
-      "id": "iran-enerji-fonlari-ve-abluka",
-      "isHero": false,
-      "isColumn": false,
-      "isEssay": false,
-      "category": "Dünya & Jeopolitik",
-      "title": "İran'dan Petrol İhracatı İçin Halk Yatırımı Hamlesi",
-      "summary": "ABD'nin deniz ablukası nedeniyle petrol gelirleri düşen İran, ham petrolü Enerji Borsası üzerinden döviz bazlı fonlara dönüştürerek vatandaşların yatırımına açıyor.",
-      "author": "Dış Haberler Servisi",
-      "source": "Bloomberg HT / Anadolu Ajansı",
-      "readTime": "3 dk okuma",
-      "url": "https://www.bloomberght.com/iran-enerji-sektorunu-fonlarla-finanse-etmeye-hazirlaniyor-3799170",
-      "body": [
-        "Uluslararası yaptırımlar ve ABD'nin deniz ablukası nedeniyle petrol ihracatında büyük darbe alan İran, enerji sektörünü finanse etmek için yeni bir model devreye sokuyor. Ulusal Kalkınma Fonu bünyesinde kurulacak döviz bazlı fonlar aracılığıyla ham petrol, küçük yatırımcıların erişimine açılacak.",
-        "Vatandaşlar 100 dolardan başlayan tutarlarla bu fonlara yatırım yapabilecek. Tahran yönetimi, bu yolla hem iç likiditeyi mobilize etmeyi hem de dış finansman kısıtlarını aşmayı hedefliyor.",
-        "Uzmanlar, söz konusu adımın ekonomik krizle mücadelede alternatif bir iç finansman yöntemi olduğunu, ancak yaptırımların getirdiği maliyetleri tamamen ortadan kaldırmasının zor olduğunu belirtiyor."
-      ],
-      "commentary": "Yaptırımlar altındaki ülkelerin finansal yaratıcılık geliştirmek zorunda kalması, yerel halkın tasarruflarını hammaddeye endeksli enstrümanlara yöneltiyor."
-    },
-    {
-      "id": "almanya-cuma-namazi-yasagi-tartismasi",
+      "id": "rss-5",
       "isHero": false,
       "isColumn": false,
       "isEssay": false,
       "category": "Türkiye & Dünya",
-      "title": "Almanya'da AfD Girişimiyle Cuma Namazı Salonuna Yasak",
-      "summary": "Almanya'nın Brandenburg eyaletindeki Velten kentinde, aşırı sağcı AfD'nin önergesiyle Müslümanların belediye binasında cuma namazı kılması yasaklandı.",
-      "author": "Avrupa Masası",
-      "source": "DW Türkçe / Anadolu Ajansı",
-      "readTime": "3 dk okuma",
-      "url": "https://www.dw.com/tr/almanya-da-afd-istedi-belediyeye-ait-binada-cuma-namazı-yasaklandı/a-80316024?maca=tur-rss-tur-all-1495-xml-mrss",
-      "body": [
-        "Almanya'da aşırı sağcı Alternatif for Deutschland (AfD) partisinin yerel düzeydeki siyasi baskıları sonuç vermeye devam ediyor. Brandenburg eyaletinin Velten kentinde, yaklaşık 40 Müslümanın cuma namazı kılmak ve dini eğitim almak için kullandığı belediyeye ait salonun bu amaçla kullanımı yasaklandı.",
-        "Karar kamuoyunda geniş yankı uyandırırken, Protestan Kilisesi'nin Müslümanlara ibadet için kendi tesislerinde yer tahsis etme teklifinde bulunması dikkat çekti.",
-        "Sivil toplum kuruluşları kararın dini özgürlükler ve toplumsal uyum açısından tehlikeli bir emsal oluşturabileceği konusunda uyarılarda bulunuyor."
-      ],
-      "commentary": "Yerel siyasette aşırı sağın baskısıyla alınan dışlayıcı kararlar, Avrupa'daki çok kültürlülük ve dini özgürlükler sınavını zora sokuyor."
-    },
-    {
-      "id": "turk-yatirim-fonu-ozbekistan-kobi-destegi",
-      "isHero": false,
-      "isColumn": false,
-      "isEssay": false,
-      "category": "Ekonomi & Merkez Bankaları",
-      "title": "Türk Yatırım Fonu'ndan Özbekistan'daki KOBİ'lere 10 Milyon Dolar",
-      "summary": "Türk devletlerinin ortaklaşa kurduğu ilk uluslararası finans kuruluşu Türk Yatırım Fonu (TYF), Özbekistan'daki KOBİ finansman paketine 10 milyon dolarla katıldı.",
-      "author": "Ekonomi Servisi",
-      "source": "Anadolu Ajansı",
-      "readTime": "3 dk okuma",
-      "url": "https://www.aa.com.tr/tr/ekonomi/turk-yatirim-fonundan-ozbekistandaki-kobilere-yonelik-10-milyon-dolarlik-finansman/4174758",
-      "body": [
-        "Türk devletleri arasındaki ekonomik entegrasyonu derinleştirmek amacıyla kurulan ilk uluslararası finans kuruluşu Türk Yatırım Fonu (TYF), bölgedeki yatırımlarını hızlandırıyor.",
-        "Fon, Özbekistan'daki küçük ve orta büyüklükteki işletmelerin (KOBİ) desteklenmesi amacıyla oluşturulan özel finansman paketine 10 milyon dolarlık kaynak sağladı.",
-        "Bu adımın, Türk dünyası arasındaki ticari iş birliğini güçlendirmesi ve KOBİ'lerin ihracat kapasitelerini artırması bekleniyor."
-      ],
-      "commentary": "Bölgesel kalkınma fonlarının ortak projeleri finanse etmesi, Türk devletleri arasındaki ekonomik bağların kurumsallaşması açısından önemli bir eşik."
-    },
-    {
-      "id": "dijital-abonelikler-zam-dalgasi",
-      "isHero": false,
-      "isColumn": false,
-      "isEssay": false,
-      "category": "Ekonomi & Merkez Bankaları",
-      "title": "Dijital Aboneliklerde Yıllık Maliyet 12 Bin Lirayı Aştı",
-      "summary": "Dijital hizmet vergisinde indirim sinyaline rağmen Netflix, Amazon, Spotify gibi platformlardaki fiyat artışları bir ailenin yıllık dijital harcamasını 12 bin TL'nin üzerine taşıdı.",
-      "author": "Yaşam & Ekonomi Servisi",
-      "source": "Ekonomim",
-      "readTime": "3 dk okuma",
-      "url": "https://www.ekonomim.com/ekonomi/dijital-aboneliklerde-zam-dalgasi-yillik-maliyet-kac-tlye-ulasti-haberi-940605",
-      "body": [
-        "2027 yılında dijital hizmet vergisinin yüzde 2,5 seviyesine indirilecek olmasına karşın, küresel ve yerli dijital platformlar abonelik ücretlerini artırmaya devam ediyor.",
-        "Netflix, Amazon Prime, Spotify ve HBO Max gibi yayın ve alışveriş hizmetlerinde yapılan üst üste zamlar, hane halkı bütçesindeki dijital harcama kalemini büyüttü. Yapılan hesaplamalara göre, ortalama bir ailenin temel dijital abonelikler için yaptığı yıllık harcama 12 bin lirayı geride bıraktı.",
-        "Enflasyonist baskılar ve içerik maliyetlerinin artması, platformların fiyat politikalarını yukarı yönlü güncellemelerinde temel etken olarak gösteriliyor."
-      ],
-      "commentary": "Modern yaşamın vazgeçilmezi haline gelen dijital abonelikler, hanehalkı bütçesinde artık geleneksel faturalar kadar önemli bir ağırlığa sahip."
-    },
-    {
-      "id": "savunma-sanayii-banglades-ihracat-basarisi",
-      "isHero": false,
-      "isColumn": false,
-      "isEssay": false,
-      "category": "Ekonomi & Merkez Bankaları",
-      "title": "Türk Savunma Sanayiinden Bangladeş'e Kritik İhracat Hamlesi",
-      "summary": "TUSAŞ'ın 6 adet T129 ATAK helikopteri tedariki ve ASELSAN'ın fırkateyn modernizasyonu sözleşmeleriyle Türkiye'nin savunma ihracatı ivme kazandı.",
-      "author": "Ekonomi Servisi",
-      "source": "Anadolu Ajansı",
-      "readTime": "3 dk okuma",
-      "url": "https://www.aa.com.tr/tr/ekonomi/atak-tan-gokbey-e-turkiye-nin-helikopter-vizyonu/4174970",
-      "body": [
-        "Türkiye'nin savunma sanayiindeki yerli ve millî ürünleri küresel pazarda ses getirmeye devam ediyor. TUSAŞ tarafından üretilen 6 adet T129 ATAK Taktik Keşif ve Taarruz Helikopterinin Bangladeş Hava Kuvvetlerine tedarikine yönelik nihai sözleşme Dakka'da imzalandı.",
-        "Ayrıca Bangladeş Deniz Kuvvetlerinin amiral gemisi BNS Khalid Bin Walid fırkateyninin ASELSAN'ın gelişmiş savaş sistemleriyle modernize edilmesi için de resmi sözleşme imzalandı.",
-        "Bu hamleler, Türkiye'nin havacılık ve denizcilik sistemlerinde sadece platform satıcısı değil, yüksek teknolojili sistem entegratörü olarak da küresel ligde yükseldiğini kanıtlıyor."
-      ],
-      "commentary": "Savunma sanayiinde katma değerli sistem ihracatı, Türkiye'nin dış ticaret dengesine ve teknolojik diplomasi kapasitesine doğrudan katkı sunuyor."
-    },
-    {
-      "id": "danistay-sahap-kavcioglu-karari",
-      "isHero": false,
-      "isColumn": false,
-      "isEssay": false,
-      "category": "Türkiye & Dünya",
-      "title": "Danıştay'dan Şahap Kavcıoğlu ve Bürokratlar İçin Soruşturma Kararı",
-      "summary": "Danıştay 1. Daire, eski BDDK Başkanı Şahap Kavcıoğlu ve dört bürokratın soruşturma iznine itirazını reddederek yargı yolunu açtı.",
-      "author": "Hukuk Servisi",
+      "title": "Almanya'da 2027'de maaş ve aile yardımlarında neler değişiyor?",
+      "excerpt": "Almanya'da 2027'de saatlik asgari ücret 14,60 euroya çıkıyor, emekli maaşlarına da yüzde 4,1 zam bekleniyor. Çocuk parası ve ebeveyn yardımında artış planlanırken emeklilik dönemi için de yeni birikim sistemi geliyor.",
+      "author": "DW Türkçe",
       "source": "DW Türkçe",
-      "readTime": "3 dk okuma",
-      "url": "https://www.dw.com/tr/danıştay-dan-şahap-kavcıoğlu-kararı/a-80314148?maca=tur-rss-tur-all-1495-xml-mrss",
+      "readTime": "2 dk okuma",
+      "url": "https://www.dw.com/tr/almanya-da-2027-de-maaş-ve-aile-yardımlarında-neler-değişiyor/a-80311744?maca=tur-rss-tur-all-1495-xml-mrss",
       "body": [
-        "Danıştay 1. Daire, eski Bankacılık Düzenleme ve Denetleme Kurumu (BDDK) Başkanı Şahap Kavcıoğlu ile dört bürokratın hakkında verilen soruşturma iznine yaptığı itirazı karara bağladı.",
-        "Mahkeme, yapılan itirazı reddederek savcılığın ilgili isimler hakkında soruşturma yürütmesinin önünü açtı.",
-        "Gelişme, kamu kurumlarındaki denetim süreçleri ve idari sorumluluklar açısından yakından takip ediliyor."
+        "Almanya'da 2027'de saatlik asgari ücret 14,60 euroya çıkıyor, emekli maaşlarına da yüzde 4,1 zam bekleniyor. Çocuk parası ve ebeveyn yardımında artış planlanırken emeklilik dönemi için de yeni birikim sistemi geliyor.",
+        "API servisleri geçici olarak yanıt veremediğinde bu haber yedek (fallback) modda ham RSS özetiyle gösterilir."
       ],
-      "commentary": "Yargı organlarının idari kararlara yönelik denetim yetkisini kullanması, hukuk devleti ve hesap verebilirlik ilkeleri açısından kritik bir rol oynamaktadır."
+      "commentary": "Bir sonraki otomatik veya manuel çalıştırmada yorumlu özet tekrar üretilecektir."
     },
     {
-      "id": "the-warsh-way-is-right-for-today",
+      "id": "rss-6",
       "isHero": false,
       "isColumn": false,
-      "isEssay": true,
-      "category": "İktisat & Makaleler",
-      "title": "The Warsh Way Is Right for Today",
-      "summary": "Desmond Lachman, Fed Başkanı Kevin Warsh'ın ileriye dönük yönlendirmeyi sonlandırma politikasını ve %2 enflasyon hedefindeki kararlılığını mevcut belirsizlik ortamında en doğru yaklaşım olarak nitelendiriyor.",
-      "author": "Desmond Lachman",
-      "source": "Project Syndicate (Görüş & İktisat)",
-      "readTime": "4 dk okuma",
-      "url": "https://www.project-syndicate.org/commentary/kevin-warsh-ending-forward-guidance-appropriate-for-heightened-uncertainty-by-desmond-lachman-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=section-economics&utm_content=en",
-      "body": [
-        "If there were ever a time for the US Federal Reserve to be humble, it is now. Modern central banking has often suffered from an overconfidence in predictive modeling, particularly during eras of profound geopolitical and structural shifts. By committing to bring inflation back to the Fed’s 2% target while also recognizing the futility of offering forward guidance, Fed Chair Kevin Warsh has adopted the right approach.",
-        "Forward guidance, once hailed as an innovative tool to manage market expectations, has frequently backfired in an environment of supply shocks, trade frictions, and volatile commodity prices. When economic visibility is near zero, promising specific policy paths ties the central bank's hands and damages credibility when projections inevitably miss the mark.",
-        "Warsh’s pragmatic pivot toward humility and strict adherence to the price-stability mandate provides a much-needed anchor. Markets crave certainty, but in a fractured global economy, pretending to offer clairvoyance is far more dangerous than acknowledging the limits of monetary forecasting."
-      ],
-      "commentary": "Merkez bankalarının kesinlik vadetmekten vazgeçip temel hedefe odaklanması, güvenilirliğin yeniden tesisi için kaçınılmaz bir zorunluluktur."
-    },
-    {
-      "id": "antonio-guterres-disappointing-legacy",
-      "isHero": false,
-      "isColumn": false,
-      "isEssay": true,
-      "category": "İktisat & Makaleler",
-      "title": "António Guterres’s Disappointing Legacy",
-      "summary": "Adekeye Adebajo, BM Genel Sekreteri António Guterres'in Kıbrıs ve Libya'daki arabuluculuk başarısızlıkları ve barış inşasından uzaklaşmasının görev süresindeki en büyük leke olduğunu savunuyor.",
-      "author": "Adekeye Adebajo",
-      "source": "Project Syndicate (Genel)",
-      "readTime": "4 dk okuma",
-      "url": "https://www.project-syndicate.org/commentary/outgoing-un-secretary-general-antonio-guterres-disappointing-legacy-by-adekeye-adebajo-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
-      "body": [
-        "After failed mediation efforts in Cyprus and Libya, outgoing UN Secretary-General António Guterres concluded that the United Nations lacked the necessary leverage and shifted his attention away from active peacemaking. For an institution founded explicitly to save succeeding generations from the scourge of war, this retreat from frontline diplomacy represents a profound institutional failure.",
-        "Promoting peace forms the absolute core of the UN’s mandate. When the Secretariat yields to great-power paralysis and bureaucratic inertia, the global system loses its primary multilateral shock absorber. Regional conflicts from the Middle East to Eastern Europe have demonstrated the severe costs of this diplomatic vacuum.",
-        "The perception that Guterres abandoned the organization's historic peacemaking role in favor of administrative management will remain the biggest stain on his record. As the world faces mounting militarism, the next UN leadership must rediscover the courage to mediate without fear or favor."
-      ],
-      "commentary": "Küresel diplomasi merkezlerinin inisiyatif almaktan kaçınması, dünyayı tek taraflı güç politikalarının insafına terk etmektedir."
-    },
-    {
-      "id": "cuba-libre-incoherent-rationale",
-      "isHero": false,
-      "isColumn": false,
-      "isEssay": true,
-      "category": "İktisat & Makaleler",
-      "title": "Cuba Libre? The Incoherent Rationale of US Intervention",
-      "summary": "Richard Haass, ABD'nin Küba'ya yönelik askeri müdahalesinin acil bir güvenlik tehdidine dayanmadığını ve stratejik tutarlılıktan yoksun olduğunu eleştiriyor.",
-      "author": "Richard Haass",
-      "source": "Project Syndicate (Genel)",
-      "readTime": "4 dk okuma",
-      "url": "https://www.project-syndicate.org/commentary/incoherent-rationale-and-goals-of-trump-attack-on-cuba-by-richard-haass-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
-      "body": [
-        "Just why Donald Trump’s administration decided to attack Cuba now is difficult to fathom from a rational strategic perspective. There is zero credible evidence that Cuban drones, missiles, or conventional forces posed a serious threat—much less an imminent one—to vital United States security interests at home or in the broader Caribbean region.",
-        "Whatever else it was intended to achieve domestically or regionally, the military action was certainly not one of necessity. Resorting to kinetic force in the absence of an existential challenge undermines international norms and alienates key traditional allies who expect adherence to multilateral frameworks.",
-        "Foreign policy driven by theatrical posturing rather than calculated national interest creates long-term instability. By reviving outdated doctrines in a modern interconnected economy, Washington risks isolating itself while destabilizing an already fragile hemisphere."
-      ],
-      "commentary": "Kuvvet kullanımının hukuki ve stratejik bir temele dayanmaması, küresel istikrarı koruma iddiasındaki büyük güçlerin meşruiyetini aşındırır."
-    },
-    {
-      "id": "ai-is-our-nuclear-moment",
-      "isHero": false,
-      "isColumn": false,
-      "isEssay": true,
-      "category": "İktisat & Makaleler",
-      "title": "AI Is Our Nuclear Moment",
-      "summary": "Stephen S. Roach, yapay zekanın barındırdığı varoluşsal risklerin 1950'lerin nükleer tehdidi gibi ele alınması gerektiğini ve ABD ile Çin'in sıfır toplamlı rekabeti bırakıp iş birliği yapması gerektiğini vurguluyor.",
-      "author": "Stephen S. Roach",
-      "source": "Project Syndicate (Genel)",
-      "readTime": "4 dk okuma",
-      "url": "https://www.project-syndicate.org/commentary/ai-risk-of-human-extinction-must-be-treated-like-nuclear-threat-1950s-by-stephen-s-roach-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
-      "body": [
-        "The human-extinction and systemic disruption risks posed by artificial intelligence, no matter how statistically small they might seem today, must be taken with absolute seriousness. This urgency stems largely from the credible reasoning behind this once-unthinkable technological endgame.",
-        "Just as the Cold War superpowers realized that unchecked nuclear proliferation threatened mutual destruction, today’s digital superpowers—the United States and China—must reframe the race for artificial general intelligence as a collaborative imperative rather than a zero-sum geopolitical competition.",
-        "National security paranoia cannot be allowed to eclipse global safety standards. Establishing verifiable international guardrails and ethical frameworks is no longer an idealistic luxury; it is the ultimate prerequisite for human survival in the intelligence age."
-      ],
-      "commentary": "Teknolojide denetimsiz rekabet, insanlığın kontrol edemeyeceği güçlerin serbest kalmasına yol açabilir; bu yüzden büyük güçler ortak akılda buluşmalıdır."
-    },
-    {
-      "id": "ilk-baski-editoryal-merkez-bankaciligi-ve-belirsizlik",
-      "isHero": false,
-      "isColumn": true,
       "isEssay": false,
-      "category": "Köşe Yazıları",
-      "title": "Sabah Kahvesi Eşliğinde: Pusulasız Denizde Rota Aramak",
-      "summary": "Genel Yayın Yönetmeni kalemiyle; 2026'nın son günlerinde küresel ekonominin sığındığı limanları, merkez bankalarının yön arayışını ve jeopolitik şokların sıradanlaşmasını değerlendiriyor.",
-      "author": "İlk Baskı Editoryal Yorumu",
-      "source": "İlk Baskı Editoryal Yorumu",
-      "readTime": "5 dk okuma",
-      "url": "",
+      "category": "Ekonomi & Merkez Bankaları",
+      "title": "EPDK yeni yıl tarifelerini duyurdu: Elektrik ve doğal gazda ücretler değişiyor",
+      "excerpt": "EPDK, 1 Ocak 2027 itibarıyla uygulanacak elektrik ve doğal gaz abonelik, bağlantı ve güvence bedellerine ilişkin yeni tarifeleri açıkladı. Düzenlemeyle birlikte doğal gaz bağlantı ücreti 10 bin TL seviyesini aşarken, sayaç değişimi ile gaz açma-kapama işlemleri başta olmak üzere çeşitli hizmetler için ödenecek yeni tutarlar da netleşti.",
+      "author": "Ekonomim",
+      "source": "Ekonomim",
+      "readTime": "2 dk okuma",
+      "url": "https://www.ekonomim.com/ekonomi/epdk-yeni-yil-tarifelerini-duyurdu-elektrik-ve-dogal-gazda-ucretler-degisiyor-haberi-940820",
       "body": [
-        "Yılın son virajına girerken dönüp arkaya baktığımızda, 2026'nın ekonomi ve siyaset sözlüğüne 'kalıcı belirsizlik' kavramını altın harflerle yazdığını görüyoruz. Eskiden krizler dönemsel birer şok olarak değerlendirilir ve ardından gelen normalleşme evreleri beklenirdi. Bugün ise anormal olanın bizzat yeni normal haline geldiği bir çağda yaşıyoruz.",
-        "Merkez bankacılığı felsefesi de bu dönüşümden nasibini alıyor. Kevin Warsh'ın Fed kürsüsünden dile getirdiği 'ileri yönlendirmenin fuzuliliği' tespiti, aslında finans dünyasının yıllardır inatla reddettiği bir gerçeğin itirafıdır. Modellerin çöktüğü, algoritmaların anlık verilerle savrulduğu bir dünyada merkez bankacısının görevi geleceği kehanet etmek değil, elindeki tek çapa olan fiyat istikrarına sımsıkı sarılmaktır.",
-        "Ancak mesele sadece para politikasından ibaret değil. Washington'un Karayipler'deki askeri hamleleri, Hürmüz Boğazı'nda tankerlere isabet eden mühimmatlar ve enerji arz güvenliğindeki kırılmalar, küreselleşmenin kurumsal mimarisini paramparça ediyor. Tedarik zincirleri artık maliyet optimizasyonuna göre değil, milli güvenlik reflekslerine göre örülüyor. Bu durum, kaçınılmaz olarak yapısal bir maliyet baskısı yaratıyor.",
-        "Yapay zeka cephesinde ise hem Goldman Sachs'ın enflasyon raporu hem de Çin'in getirdiği yasa taslakları bize harika bir ipucu veriyor: Teknoloji ne kadar soyut ve dijital görünürse, toplumsal ve ekonomik düzenlemeleri o kadar somut ve sert olmak zorundadır. İnsanlığın 'nükleer moment' olarak tanımladığı yapay zeka yarışı, sıfır toplamlı bir ulusal ego savaşından çıkarılmadığı sürece, finansal piyasaların ötesinde varoluşsal krizleri besleyecektir.",
-        "İç piyasada ise hanehalkı, bir yandan emekli maaşı zamlarını, bir yandan 12 bin lirayı aşan dijital abonelik maliyetlerini, diğer yandan ise gıda ve enerji enflasyonunun patikalarını hesaplıyor. Vatandaş için 2027'ye girerken en büyük lüks, yarın sabah ulaştığında fiyat etiketlerinin aynı kalacağına duyulan inançtır.",
-        "İlk Baskı olarak yeni yıla girerken tarafsızlığımızdan, sakinliğimizden ve rakamların arkasındaki insani gerçekliği görme ısrarımızdan ödün vermeyeceğiz. Kahvenizi yudumlarken bu sayfaların sizlere hem zihinsel bir sığınak hem de gerçeğin berrak bir aynasını sunmasını diliyoruz."
+        "EPDK, 1 Ocak 2027 itibarıyla uygulanacak elektrik ve doğal gaz abonelik, bağlantı ve güvence bedellerine ilişkin yeni tarifeleri açıkladı. Düzenlemeyle birlikte doğal gaz bağlantı ücreti 10 bin TL seviyesini aşarken, sayaç değişimi ile gaz açma-kapama işlemleri başta olmak üzere çeşitli hizmetler için ödenecek yeni tutarlar da netleşti.",
+        "API servisleri geçici olarak yanıt veremediğinde bu haber yedek (fallback) modda ham RSS özetiyle gösterilir."
       ],
-      "commentary": "Belirsizliğin norm haline geldiği bir dünyada, soğukkanlı analitiği ve kamu yararını savunan bağımsız gazetecilik her zamankinden daha kıymetlidir."
-    },
-    {
-      "id": "ilk-baski-editoryal-jeopolitik-ve-enerji",
-      "isHero": false,
-      "isColumn": true,
-      "isEssay": false,
-      "category": "Köşe Yazıları",
-      "title": "Enerjinin, Paranın ve Silahın Yeniden Dağıtıldığı Bir Dünya",
-      "summary": "Küresel enerji hatlarının sıkışması, İran'ın petrolü fonlama hamleleri ve Suudi Arabistan'daki gerilimler ışığında jeopolitik ekonominin dünü ve yarını üzerine bir deneme.",
-      "author": "İlk Baskı Editoryal Yorumu",
-      "source": "İlk Baskı Editoryal Yorumu",
-      "readTime": "5 dk okuma",
-      "url": "",
-      "body": [
-        "Tarih, bazen büyük kırılmaları sessiz ve derinden, bazen de bir füzeyle ya da ani bir askeri operasyonla gözlerimizin önüne serer. 2026'nın son günlerinde yaşananlar, tam anlamıyla ikinci kategoriye giriyor. ABD'nin Küba'ya yönelik müdahalesi, Monroe Doktrini'nin tozlu raflardan indirilip bugünün sert gerçekliğine uyarlanma çabasından başka bir şey değildir.",
-        "Fakat bu hamlelerin ekonomik bir bedeli var. Küba ekonomisi ablukalar ve çatışmalar arasında nefes almaya çalışırken, küresel enerji arterleri de benzer bir sıkışma yaşıyor. Hürmüz Boğazı'ndan gelen tanker haberleri, Suudi Arabistan tesislerine yönelik saldırılar, petrol piyasasının ne denli kırılgan bir ipe bağlı olduğunu hatırlatıyor. Garip olan şudur ki, bu kadar yoğun jeopolitik tansiyona rağmen Brent petrolün 89 doların altında seyretmesi, küresel talep tarafındaki yavaşlama korkularının arz endişelerini dengelediğini gösteriyor.",
-        "İran'ın deniz ablukasını delmek için ham petrolü Enerji Borsası üzerinden vatandaşların yatırımına açması, yaptırımlar coğrafyasının yarattığı ilginç finansal mutasyonlara kusursuz bir örnektir. Devlete olan güvenin azaldığı ama likidite arayışının dorukta olduğu ortamlarda, hanehalkı tasarruflarının doğrudan hammaddenin fona dönüştürülmesiyle finanse edilmesi, geleneksel ekonomi kitaplarında yazmaz.",
-        "Avrupa ise bir başka kimlik ve güvenlik kriziyle boğuşuyor. Almanya'nın Brandenburg kentinde aşırı sağcı AfD'nin baskısıyla bir belediye salonunda cuma namazının yasaklanması, kıtanın içsel huzurunun ne kadar pamuk ipliğine bağlı olduğunu gösteriyor. Protestan kilisesinin yer tahsis etme erdemi bir umut ışığı olsa da, siyasetteki zehirli dil toplumsal dokuyu kemirmeye devam ediyor.",
-        "Bütün bu tabloda Türkiye, bir yandan Bangladeş'e yaptığı ATAK helikopteri ve ASELSAN fırkateyn modernizasyonu ihracatlarıyla savunma sanayiinde küresel bir aktör olarak ağırlığını artırırken, diğer yandan Gümrük Birliği ve AB tedarik zincirlerini koruma mücadelesi veriyor. Bölgesel güç olmanın maliyeti yüksek, ancak ödülü de bir o kadar kalıcıdır.",
-        "Yeni yıl kapıdayken, dünyanın dört bir yanında yazılan bu senaryolar bize tek bir şey söylüyor: Artık hiçbir şey sadece 'ekonomik' ya da sadece 'siyasi' değil. Her karar, jeopolitiğin, teknolojinin ve toplumsal psikolojinin muazzam bir bileşkesidir."
-      ],
-      "commentary": "Ekonomi politikaları artık saf matematik modelleriyle değil, jeopolitik risklerin ve askeri stratejilerin analiziyle okunmak zorundadır."
-    },
-    {
-      "id": "ilk-baski-editoryal-teknoloji-ve-etik",
-      "isHero": false,
-      "isColumn": true,
-      "isEssay": false,
-      "category": "Köşe Yazıları",
-      "title": "Algoritmaların Gölgesinde Edebiyat, Hakikat ve Gözetim",
-      "summary": "Yapay zeka yazarlığı suçlamalarından Çin'in yeni yasa taslaklarına kadar dijital çağın etik ve kültürel sancıları üzerine editoryal bir gezinti.",
-      "author": "İlk Baskı Editoryal Yorumu",
-      "source": "İlk Baskı Editoryal Yorumu",
-      "readTime": "5 dk okuma",
-      "url": "",
-      "body": [
-        "Teknoloji sadece fabrikaları, borsaları ve enerji hatlarını değil, insan ruhunun en mahrem köşelerini de dönüştürüyor. Avustralyalı yazar Kailum Graves'in bir yılda kazandığı 8 edebiyat ödülünün ardından yapay zeka üretimi olmakla suçlanması, sanat dünyasında sarsıcı bir tartışmanın fitilini ateşledi. İnsan yaratıcılığının sınırlarının makineler tarafından zorlandığı bir devirde, ödül jürileri artık eserleri değil, yazarın organik kökenini sorgulamak zorunda kalıyor.",
-        "Bu durum bize dijital çağın en temel paradoksunu hatırlatıyor: Araçlar akıllandıkça, insanın özü şüphe altında kalıyor. Singapur'daki piyango şirketinden çalınan 494 bin müşterinin verisi, Avrupa Merkez Bankası'nın bülten sağlayıcısı CleverReach'e düzenlenen siber saldırı ve Polymarket'te askeri operasyon öncesi yapılan şüpheli bahisler, dijital güvenliğin artık ulusal güvenlikle eşdeğer bir hayatiyet taşıdığını kanıtlıyor.",
-        "İşte tam da bu yüzden Çin'in devreye soktuğu 81 maddelik kapsamlı yapay zeka yasa taslağı ya da şubat ayında ABD Kongresi'ne ifade vermeye çağrılan teknoloji devlerinin CEO'ları tesadüf değildir. Dijital vahşi batı dönemi kapanıyor; devletler ve düzenleyiciler, algoritmaların sokağa çıkma yasaklarını ilan etmeye başladılar.",
-        "Ancak düzenleme yaparken inovasyonu boğmamak, özgürlükleri korurken güvenlik zafiyeti yaratmamak tarihin en nazik dengesidir. Avrupa'nın İtalya ayağında AB destekli yapay zeka veri merkezi yarışından finansal ve talep gerekçesiyle çekilmesi, milyarlarca dolarlık yatırımların bile rasyonel süzgecinden geçmeye başladığının kanıtıdır.",
-        "Kültürel ve teknolojik evrilmenin bu eşiğinde, okurlarımıza tavsiyemiz, algoritmaların önerdiği akışlara teslim olmadan, kâğıdın ve derinlemesine analizin sakin limanında kalmalarıdır. İlk Baskı, tam da bu inancın eseridir."
-      ],
-      "commentary": "Teknolojinin hayatımızı ele geçirdiği bu dönemde, etik değerleri ve insan unsurunu savunmak bağımsız basının en kutsal görevdir."
-    },
-    {
-      "id": "ilk-baski-editoryal-turkiye-ekonomi-gundemi",
-      "isHero": false,
-      "isColumn": true,
-      "isEssay": false,
-      "category": "Köşe Yazıları",
-      "title": "Enflasyon Beklentileri, Emekli Maaşları ve Gerçek Hayat",
-      "summary": "AA Finans'ın aralık ayı enflasyon beklentisi, SSK ve Bağ-Kur emeklilerinin yeni maaş hesapları ve hastanelerdeki dijital başvuru döneminin Türkiye ekonomisine yansımaları.",
-      "author": "İlk Baskı Editoryal Yorumu",
-      "source": "İlk Baskı Editoryal Yorumu",
-      "readTime": "5 dk okuma",
-      "url": "",
-      "body": [
-        "Yılın son mesai günlerine yaklaşırken, Türkiye iç ekonomisinde gözler tamamen aralık ayı enflasyon verisine ve yeni yılın ilk gününde yürürlüğe girecek düzenlemelere çevrilmiş durumda. AA Finans'ın beklenti anketine katılan ekonomistlerin aralık ayı TÜFE artış tahminleri %0,75 civarında şekillenirken, yıllık kapanışın hangi eşikte gerçekleşeceği milyonlarca çalışanın ve emeklinin cebini doğrudan ilgilendiriyor.",
-        "SSK ve Bağ-Kur emeklilerinin ocak zammı için son virajdayız. Enflasyon farkının yanı sıra prim günü ve yaş kriterlerini esas alan yeni emekli maaşı düzenleme tartışmaları, sosyal güvenlik sistemimizin sürdürülebilirlik meselelerini yeniden masaya yatırıyor. Büyüyen ekonominin nimetleri ile dar gelirli hanehalkının omuzlarındaki enflasyon yükü arasındaki dengeyi kurmak, ekonomi yönetimi önündeki en hassas dosya olmaya devam ediyor.",
-        "Diğer yandan günlük hayatı kolaylaştırmaya yönelik idari adımlar da atılıyor. Sağlık Bakanlığı'nın hastanelerde telefondan başvuru imkânı getiren yeni dönemi, uzun kuyrukları ve bürokratik engelleri azaltma potansiyeli taşıyor. Benzer şekilde muhasebe asgari ücret tarifesindeki indirim detayları ve gümrük müşavirliği ücretlerindeki güncellemeler, iş dünyasının maliyet yapısını şekillendiriyor.",
-        "Ancak tüm bu teknik detayların arkasında yatan temel gerçek, vatandaşın alım gücünün korunması ve enflasyon canavarının kalıcı olarak etkisiz hale getirilmesidir. Merkez Bankası'nın kararlı duruşu ve maliye politikasının eşgüdümü, 2027'de bu zorlu coğrafyada en büyük dayanağımız olacaktır.",
-        "İlk Baskı olarak, sayılar ve tablolar arasında kaybolan insan hikayelerini unutmadan, ekonominin mutfağındaki gerçeği sizlere aktarmaya devam edeceğiz."
-      ],
-      "commentary": "Makroekonomik başarılar, ancak sokağın refahına ve vatandaşın mutfağına yansıdığı ölçüde anlam kazanır."
+      "commentary": "Bir sonraki otomatik veya manuel çalıştırmada yorumlu özet tekrar üretilecektir."
     }
   ],
-  "quotes": [
-    {
-      "author": "Donald Trump",
-      "handle": "",
-      "role": "ABD Başkanı",
-      "text": "ABD kendini savunmak için asla kimseden izin istemeyecek ve Amerikan vatandaşlarını savunmak amacıyla güç kullandığı için asla özür dilemeyecek.",
-      "date": "30 Aralık 2026, Çarşamba",
-      "url": "https://www.ekonomim.com/dunya/trump-yarim-kuremizi-dusmanlardan-arindirmak-icin-her-turlu-araci-kullanacagiz-haberi-940602"
-    },
-    {
-      "author": "Anton Siluanov",
-      "handle": "",
-      "role": "Rusya Maliye Bakanı",
-      "text": "Bu yıl petrol ve doğalgaz gelirlerimizin bütçe hedefinin 1 trilyon ruble (yaklaşık 12,1 milyar dolar) altında kalmasını bekliyoruz.",
-      "date": "30 Aralık 2026, Çarşamba",
-      "url": "https://www.bloomberght.com/rusya-nin-petrol-ve-dogalgaz-gelirleri-hedefin-gerisinde-3799179"
-    },
-    {
-      "author": "Antonio Guterres",
-      "handle": "",
-      "role": "BM Genel Sekreteri",
-      "text": "ABD'nin pazartesi günü Küba'ya yönelik gerçekleştirdiği askeri saldırı uluslararası hukuku açıkça ihlal etmiştir.",
-      "date": "30 Aralık 2026, Çarşamba",
-      "url": "https://www.bbc.com/turkce/articles/cqlyy3dnpj31o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "author": "Ömer Bolat",
-      "handle": "",
-      "role": "T.C. Ticaret Bakanı",
-      "text": "Temel önceliğimiz, Gümrük Birliği temelinde AB ile 30 yıldır birlikte inşa ettiğimiz rekabetçi üretim ve tedarik zincirlerinin korunmasıdır.",
-      "date": "30 Aralık 2026, Çarşamba",
-      "url": "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-temel-onceligimiz-ab-ile-insa-ettigimiz-rekabetci-uretim-ve-tedarik-zincirlerinin-korunmasidir/4174830"
-    }
-  ],
-  "calendar": [
-    {
-      "time": "Gün içi",
-      "region": "TR",
-      "title": "Aralık ayı enflasyon beklenti anketi sonuçları ve 2027 asgari/idari tarife hazırlıkları",
-      "importance": "Yüksek"
-    },
-    {
-      "time": "Gün içi",
-      "region": "ABD",
-      "title": "Fed aralık ayı toplantı tutanaklarının yayımlanması bekleniyor",
-      "importance": "Yüksek"
-    },
-    {
-      "time": "Gün içi",
-      "region": "GLOBAL",
-      "title": "Hürmüz Boğazı ve Karayipler'deki jeopolitik gelişmelerin emtia piyasalarına yansımaları",
-      "importance": "Yüksek"
-    }
-  ],
-  "travel_guide": {
-    "season": "Kış Rotası",
-    "title": "Kars & Ani Harabeleri: Kışın Sessiz ve Büyülü Masalı",
-    "lead": "Donmuş Çıldır Gölü'nün üzerinde atlı kızaklarla kayarken, bin yıllık Ani'nin karlar altındaki ihtişamı ruhunuzu ısıtacak.",
-    "why_now": "Kars, kış mevsiminde kar kalınlığı ve mimari dokusuyla adeta açık hava müzesine dönüşür; buz tutan göl deneyimi başka hiçbir yerde yoktur.",
-    "must_see": "Kars Kalesi, Ani Örenyeri, Çıldır Gölü ve Baltık mimarisi taş binalar.",
-    "tip": "Kars gravyerini ve kaz etini yerel esnaf lokantalarında tatmadan, Doğu Ekspresi yolculuğunuzu Kars Garı'nda sıcak bir çayla taçlandırmadan dönmeyin."
-  }
+  "quotes": [],
+  "calendar": [],
+  "travel_guide": null
 }
