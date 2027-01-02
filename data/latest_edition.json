@@ -1,381 +1,386 @@
 {
-  "date_label": "1 Ocak 2027, Cuma",
+  "date_label": "2 Ocak 2027, Cumartesi",
   "issue_note": "Sabah Baskısı",
   "three_sentence_summary": [
-    "2026 yılını geride bıraktığımız bu ilk sabah, yatırım araçları arasında yüzde 21,09 getiri sağlayan doların zirvede yer aldığı açıklandı.",
-    "ABD'de Başkan Trump'ın Kanada otomotiv tarifelerini artırması ve Çin menşeli araçları yasaklaması, küresel ticaret savaşlarını yeni bir boyuta taşıdı.",
-    "Türkiye'de ise enerji, köprü geçişleri ve vergi dilimlerindeki yeni yıl zamları ile düzenlemeler peşi sıra yürürlüğe girdi."
+    "ABD ve İsrail'in İran'a düzenlediği ortak hava saldırıları küresel piyasaları ve enerji hatlarını sarsarken, Tahran'dan gelen misilleme tehditleri tansiyonu tırmandırıyor.",
+    "Borsa İstanbul 2026'yı 11.762 puanla tamamlarken, Ticaret Bakanlığı ve ekonomi yönetimi 2027 yılı önceliklerini refah artışı ve dezenflasyon olarak belirledi.",
+    "Gümüş fiyatları yüzde 40,6 gerileyerek son 45 yılın en sert yıllık düşüşünü kaydederken, ABD ve Kanada arasındaki ticaret savaşı otomotiv sektörünü tehdit ediyor."
   ],
   "articles": [
     {
-      "id": "trump-trade-war-auto-tariffs-2027",
+      "id": "abd-israil-iran-saldiri-2027",
       "isHero": true,
       "isColumn": false,
       "isEssay": false,
       "category": "Dünya & Jeopolitik",
-      "title": "Küresel Ticarette Yeni Savaş Hattı: Trump'tan Kanada ve Çin'e Otomotiv Darbesi",
-      "excerpt": "ABD Başkanı Donald Trump'ın Kanada otomotiv tarifelerini yükseltmesi ve Çin bağlantılı araç ithalatını yasaklaması, Kuzey Amerika'nın dev otomotiv sektörünü sarsmaya başladı.",
-      "author": "BBC World News / DW Türkçe",
-      "source": "BBC World News",
+      "title": "Orta Doğu'da Yeni Yıl Şoku: ABD ve İsrail'den İran'a Kapsamlı Hava Operasyonu",
+      "excerpt": "2027 yılının ilk saatlerinde Tahran ve altı kritik kenti sarsan hava saldırıları, nükleer tesislerin hedef alınması ve lider kadroya yönelik iddialarla küresel jeopolitik dengeleri altüst etti.",
+      "author": "İlk Baskı Servisi",
+      "source": "Bloomberg HT / Ekonomim / Anadolu Ajansı",
       "readTime": "5 dk okuma",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bloomberght.com/abd-ve-israil-iran-a-saldirdi-3799430",
       "body": [
-        "Yeni yılın ilk günlerinde küresel ticaret politikaları sert bir viraj alırken, ABD Başkanı Donald Trump'ın hamleleri uluslararası piyasalarda deprem etkisi yarattı. Uzmanlar, Washington'ın Kanada'ya yönelik otomotiv tarifelerini artırmasının dünyada Çin'den sonraki en büyük ikinci otomotiv pazarı olan Kuzey Amerika tedarik zincirini derinden sarsabileceğini belirtiyor.",
-        "Öte yandan, Demokratlar ve Cumhuriyetçilerin ortaklaşa desteklediği ve Çin bağlantılı otomobillerin ABD'ye ithalatını tamamen engelleyen yasa da resmen yürürlüğe girdi. Pekin yönetiminden bu hamlelere tepki gecikmezken, otomotiv sektöründeki korumacı duvarların küresel maliyetleri yukarı çekmesi bekleniyor.",
-        "Ticaret savaşlarındaki bu tırmanış, yalnızca Kuzey Amerika ve Asya eksenli kalmayıp Avrupa'yı da endişelendiriyor. Sektör temsilcileri, artan gümrük duvarlarının ve yasakların parça tedarik sürelerini uzatacağını ve nihai tüketiciye fiyat artışı olarak yansıyacağını vurguluyor.",
-        "Jeopolitik gerilimlerin ticaret politikalarıyla harmanlandığı bu yeni dönemde, otomotiv devleri üretim üslerini gözden geçirmek zorunda kalıyor. Washington'ın korumacı reflekslerinin 2027 boyunca küresel büyüme üzerinde baskı yaratacağı şimdiden netleşmiş durumda."
+        "Yeni yılın ilk günleri, Orta Doğu'dan gelen sarsıcı savaş haberleriyle başladı. ABD ve İsrail güçlerinin İran'ın başkenti Tahran başta olmak üzere Meşhed, Kereç, İsfahan, Gazvin ve Merivan kentlerine düzenlediği şiddetli hava saldırıları, bölgedeki jeopolitik fay hatlarını yeniden kırdı. İran devlet televizyonu ve uluslararası ajanslar, patlama seslerinin sabaha kadar susmadığını, hava savunma sistemlerinin devreye girdiğini duyurdu.",
+        "Operasyonun boyutu sadece askeri tesislerle sınırlı kalmadı. ABD ordusu, Hürmüz Boğazı'ndaki trafiği kontrol altında tuttuğu öne sürülen stratejik bir adaya yaklaşık 10 tonluk GBU-43/B (MOAB) yani 'tüm bombaların anası' olarak bilinen mühimmatı attığını açıkladı. Bununla birlikte, Kum kentindeki Fordo Nükleer Tesisi'nin de doğrudan hedef alındığı İran Atom Enerjisi Kurumu tarafından doğrulandı. New York Times ve uluslararası basına yansıyan iddialarda, saldırıların İran'ın üst düzey yönetim kadrosunu, özellikle de dini lider Mücteba Hamaney'in bulunduğu değerlendirilen sığınakları ve Meclis Başkanı'nın konutunu hedef aldığı öne sürüldü.",
+        "ABD Başkanı Donald Trump, saldırıların ardından yaptığı açıklamada, operasyonda Mücteba Hamaney ve Devrim Muhafızları Ordusu Komutanı Ahmed Vahidi'nin ölmüş olabileceğini ileri sürdü. Tahran yönetiminden ise gecikmeden sert yanıt geldi. İran Ulusal Güvenlik Yüksek Konseyi ve Meclis Başkanı Muhammed Bakır Kalibaf, kardeşlerinin kanının yerde kalmayacağını ve silahlı kuvvetlerin daha önce kullanılmamış yeni kapasiteleriyle karşılık vereceğini duyurdu. İran'ın misilleme olarak İsrail genelinde sirenlerin çalmasına yol açan füze ve İHA hamleleri, çatışmanın bölgesel bir savaşa evrilme riskini en üst seviyeye çıkardı.",
+        "Krizin ekonomik yansımaları da gecikmedi. İran'ın olası yeni saldırılarının küresel bir ekonomik krize yol açabileceği uyarıları yapılırken, bölgedeki hava sahalarının kapatılması üzerine Irak ve Suriye seferini yapan Türk havayolu uçakları İstanbul'a geri döndü. Katar'daki ABD temsilcilikleri vatandaşlarına bulundukları yerlerden ayrılmama çağrısı yaparken, enerji piyasaları ve küresel tedarik zincirleri yeni yılın ilk haftasında tarihin en kritik testlerinden biriyle karşı karşıya kaldı."
       ],
-      "commentary": "Korumacı ticaret politikalarının derinleşmesi, enflasyonist baskıları tetiklerken küresel tedarik zincirlerini yeniden yazmaya zorluyor."
+      "commentary": "Bu operasyon, yalnızca bölgesel bir hesaplaşma değil; küresel enerji hatlarının, tedarik zincirlerinin ve finansal piyasaların doğrudan hedef alındığı yapısal bir kırılmadır. Petrol ve altın fiyatlarındaki olası dalgalanmalar, 2027'nin ilk çeyreğinde merkez bankalarının işini son derece zorlaştıracaktır."
     },
     {
-      "id": "2026-yatirim-araclari-dolar-zirvede",
+      "id": "bist-piyasa-ozeti-ocak-2027",
       "isHero": false,
       "isColumn": false,
       "isEssay": false,
       "category": "Ekonomi & Merkez Bankaları",
-      "title": "2026'nın Şampiyonu Dolar Oldu: Borsa ve Altın Beklentilerin Gerisinde Kaldı",
-      "excerpt": "Geçtiğimiz yıl yatırım araçları arasında en yüksek getiriyi yüzde 21,09 ile dolar sağlarken, BIST 100 endeksi yüzde 4,45 kazandırdı.",
-      "author": "Bloomberg HT / Anadolu Ajansı",
+      "title": "Borsa İstanbul 2026'yı rekorla kapattı: BIST 100 11.762 puanda",
+      "excerpt": "Borsa İstanbul, 2026 yılının son seansında yüzde 2,13 değer kazanarak yıla güçlü bir veda ederken, döviz ve altın cephesinde yukarı yönlü hareketler sürdü.",
+      "author": "Ekonomi Servisi",
       "source": "Bloomberg HT",
       "readTime": "3 dk okuma",
-      "url": "https://www.bloomberght.com/2026-nin-en-cok-kazandiran-yatirim-araci-dolar-oldu-3799396",
+      "url": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-1-ocak-2027-bist-100-de-degisimler-pkh-3799426",
       "body": [
-        "Türkiye'de 2026 yılı finansal piyasalar açısından geride kalırken, yıl sonu kapanış verileri yatırımcılara önemli ipuçları sundu. Yıl boyunca yatırım araçları arasında en yüksek getiriyi yüzde 21,09 oranında artış kaydeden dolar/TL sağladı.",
-        "Doları yüzde 9,24'lük kazançla euro izlerken, Borsa İstanbul'da BIST 100 endeksi yılı yüzde 4,45'lik sınırlı bir artışla tamamladı. Öte yandan, geleneksel güvenli liman olan Cumhuriyet altını yüzde 1,73 değer kaybederek yatırımcısını şaşırttı.",
-        "Piyasa analistleri, sıkı para politikası adımları ve kurun seyrinin 2026 performanslarında belirleyici olduğunu ifade ediyor. 2027'de yatırımcıların portföy dağılımlarında enflasyon ve faiz sarmalını dikkate alarak daha temkinli adımlar atması bekleniyor."
+        "Borsa İstanbul, 2026 yılını yatırımcıların yüzünü güldüren bir kapanışla geride bıraktı. Yılın son işlem gününde gösterge endeks BIST 100, yüzde 2,13 oranında güçlü bir değer kazanarak günü 11.762,39 puandan tamamladı.",
+        "Döviz piyasalarında ise serbest piyasada dolar 51,80 TL sınırında işlem görürken, Euro kuru 54,67 TL seviyelerini gördü. Kapalıçarşı'da gram altın, küresel ons altının 3.578 dolar seviyesindeki güçlü seyrine paralel olarak yüzde 0,21 artışla 5.963,96 TL'ye ulaştı.",
+        "Hazine ve Maliye Bakanlığı'nın önümüzdeki hafta gerçekleştireceği üç yeni tahvil ve bono ihalesi, iç piyasadaki likidite dengelerinin ve borçlanma maliyetlerinin yönünü tayin edecek en önemli veri akışı olacak."
       ],
-      "commentary": "Enflasyonla mücadele döneminde döviz bazlı getirilerin öne çıkması, tasarruf sahiplerinin risk algısını şekillendirmeye devam ediyor."
+      "commentary": "BIST 100'ün yıl kapanışındaki güçlü performansı moral verseም de, kur seviyeleri ve dış jeopolitik riskler 2027'de seçici sektörel hamleleri zorunlu kılıyor."
     },
     {
-      "id": "turkiye-2027-kopru-ve-otoyol-zamimlari",
+      "id": "gumus-rekor-dusus-2026",
       "isHero": false,
       "isColumn": false,
       "isEssay": false,
       "category": "Ekonomi & Merkez Bankaları",
-      "title": "Köprü ve Otoyol Geçişlerine Yeni Yıl Zammı: Osmangazi 1.290 TL Oldu",
-      "excerpt": "Karayolları Genel Müdürlüğü'nün yeni tarifesiyle birlikte Osmangazi, Yavuz Sultan Selim, 1915 Çanakkale ve boğaz köprülerinin geçiş ücretleri artırıldı.",
-      "author": "Ekonomim",
+      "title": "Gümüş 2026'yı son 45 yılın en sert yıllık düşüşüyle kapattı",
+      "excerpt": "Yüksek enflasyon, katı faiz politikaları ve güçlü dolar endeksi, gümüşün ons fiyatında 1981'den bu yana görülen en büyük yıllık değer kaybını tetikledi.",
+      "author": "Ekonomi Servisi",
+      "source": "Anadolu Ajansı (Ekonomi)",
+      "readTime": "3 dk okuma",
+      "url": "https://www.aa.com.tr/tr/ekonomi/gumus-2026yi-son-45-yilin-en-sert-dususuyle-kapatti/4177758",
+      "body": [
+        "Küresel emtia piyasalarında 2026 yılı, değerli metaller açısından oldukça çalkantılı geride kaldı. Gümüşün ons fiyatı, yıl boyunca baskı altında kalarak yatırımcısına hayal kırıklığı yaşattı.",
+        "Yüksek küresel enflasyon, merkez bankalarının sıkı duruşunu koruyan faiz kararları, güçlü dolar ve küresel büyüme patikasına ilişkin belirsizlikler, gümüşte tarihi bir geri çekilmeyi beraberinde getirdi.",
+        "Geçtiğimiz yıl toplamda yüzde 40,6 değer kaybeden gümüş, 1981 yılından bu yana kaydedilen en sert yıllık düşüşe imza atarak emtia yatırımcılarının risk iştahını törpüledi."
+      ],
+      "commentary": "Altının dirençli duruşuna karşın gümüşün bu kadar sert gerilemesi, sanayi talebindeki yavaşlama sinyalleri ile para politikalarındaki sıkılığın metal piyasalarındaki ayrışmasını net biçimde gösteriyor."
+    },
+    {
+      "id": "tcmb-temerrut-faizi-2027",
+      "isHero": false,
+      "isColumn": false,
+      "isEssay": false,
+      "category": "Ekonomi & Merkez Bankaları",
+      "title": "TCMB'den ticari borçlulara uyarı: 2027 temerrüt faizi yüzde 41 oldu",
+      "summary": "Merkez Bankası, mal ve hizmet tedarikinde geç ödemelere uygulanacak yıllık temerrüt faiz oranını yüzde 41 olarak belirlerken, asgari giderim tutarını da güncelledi.",
+      "author": "Ekonomi Servisi",
       "source": "Ekonomim",
       "readTime": "3 dk okuma",
-      "url": "https://www.ekonomim.com/ekonomi/osmangazi-koprusune-yeni-yil-zammi-2027-otomobil-minibus-ve-motosiklet-ucretleri-s1-haberi-941014",
+      "url": "https://www.ekonomim.com/ekonomi/tcmb-ticari-islemlere-gec-odeme-faizi-ve-giderim-tutarini-belirledi-haberi-941138",
       "body": [
-        "Yeni yılın ilk saatleriyle birlikte Türkiye genelindeki otoyol ve köprü geçiş ücretlerinde yeniden değerleme oranları ve maliyet artışları temel alınarak düzenlemeye gidildi. Karayolları Genel Müdürlüğü (KGM) tarifelerine göre sürücüleri yeni maliyetler karşıladı.",
-        "Buna göre Osmangazi Köprüsü'nde otomobillerin geçiş ücreti 1.290 TL'ye yükselirken, Yavuz Sultan Selim Köprüsü ve 1915 Çanakkale Köprüsü ile İstanbul'daki 15 Temmuz Şehitler ve FSM köprülerinde de araç sınıflarına göre yüzde 20'ye varan artışlar uygulandı.",
-        "Ulaşım maliyetlerindeki bu artışlar, lojistik sektöründen hususi araç sahiplerine kadar geniş bir kesimi etkilerken, taşımacılık kalemlerindeki fiyat baskısının da süreceği öngörülüyor."
+        "Türkiye Cumhuriyet Merkez Bankası (TCMB), ticari ilişkilerde nakit akışını disipline etmek adına 2027 yılına dair kritik bir düzenlemeyi yürürlüğe koydu. Mal ve hizmet tedarikinde alacaklıların korunması amacıyla geç ödemelere uygulanacak temerrüt faiz oranı yüzde 41 olarak ilan edildi.",
+        "Yayımlanan tebliğ kapsamında, alacaklının alacağını tahsil etmek amacıyla katlandığı idari ve hukuki masraflara karşılık borçludan talep edebileceği asgari giderim tutarı ise 2.190,00 Türk lirasına yükseltildi.",
+        "Bu adım, enflasyonla mücadele sürecinde firmalar arası ticari kredilerde ve vadeli ödemelerde maliyet disiplininin artırılmasını ve tedarik zincirindeki aksaklıkların en aza indirilmesini hedefliyor."
       ],
-      "commentary": "Ulaşım zamları, lojistik maliyetleri üzerinden tüm tüketim zincirine yansıma potansiyeli taşıyor."
+      "commentary": "Ticari temerrüt faizinin yüzde 41 olarak güncellenmesi, şirketlerin bilançolarında nakit yönetimini daha kritik hale getirecek; gecikmiş ödemelerin maliyeti artık işletmeler için katlanılması güç bir yük olacak."
     },
     {
-      "id": "elektrik-tuketim-siniri-ve-zamlar",
+      "id": "abd-kanada-otomotiv-tarifeleri",
       "isHero": false,
       "isColumn": false,
       "isEssay": false,
-      "category": "Ekonomi & Merkez Bankaları",
-      "title": "Elektrikte \"Örtülü Zam\" Dönemi: Destekli Tarife Sınırı Düşürüldü",
-      "excerpt": "Elektrikte destekli tarifeden yararlanma sınırı 2027'de yıllık 3000 kWh'ye düşerken, meslek odaları düzenlemeyi gizli zam olarak nitelendirdi.",
-      "author": "DW Türkçe",
-      "source": "DW Türkçe",
+      "category": "Otomotiv",
+      "title": "ABD ile Kanada arasında ticaret savaşı tırmanıyor: Otomotiv tarifeleri artırıldı",
+      "excerpt": "Başkan Trump'ın Kanada menşeli otomobillere yönelik gümrük vergilerini artırması, Çin'den sonra Kuzey Amerika otomotiv sektöründe de yeni bir kriz yarattı.",
+      "author": "Dış Haberler Servisi",
+      "source": "BBC World News",
       "readTime": "3 dk okuma",
-      "url": "https://www.dw.com/tr/elektriğe-gizli-zam-aynı-tüketim-daha-yüksek-fatura/a-79855767?maca=tur-rss-tur-all-1495-xml-mrss",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "body": [
-        "Enerji piyasasında 2027 yılı itibarıyla devreye giren yeni düzenlemeler, hane halkı bütçelerini doğrudan etkilemeye başladı. Elektrik tüketiminde devlet destekli tarifeden yararlanma üst sınırının yıllık 3000 kWh seviyesine çekilmesi, faturaların artmasına yol açacak.",
-        "Elektrik Mühendisleri Odası (EMO) başta olmak üzere ilgili sivil toplum kuruluşları, bu değişikliğin dar ve orta gelirli haneler üzerinde ciddi bir mali yük oluşturacağını belirterek uygulamayı 'örtülü zam' olarak eleştirdi.",
-        "Yeni dönemde vatandaşların enerji tasarrufu tedbirlerine daha fazla yönelmesi beklenirken, artan enerji maliyetlerinin enflasyon sepetine etkileri de yakından izleniyor."
+        "Küresel ticaret arenasındaki korumacı politikalar yeni yılda da hız kesmeden devam ediyor. ABD yönetimi, komşusu ve en büyük ticaret ortaklarından biri olan Kanada'ya yönelik otomobil tarifelerini yukarı yönlü revize etti.",
+        "Ekonomi uzmanları, Çin otomobillerine getirilen yasakların ardından Kuzey Amerika pazarındaki bu yeni gümrük duvarlarının, Çin'in ardından dünyanın en büyük ikinci otomotiv üretim ve tedarik üssü olan bölgeyi derinden sarsabileceği konusunda uyardı.",
+        "Otomotiv üreticileri tedarik zincirlerinde maliyet artışlarıyla karşılaşırken, Pekin yönetimi de ABD'nin hamlelerine karşı kararlı tedbirler alacağını duyurarak küresel ticaret gerilimini tırmandırdı."
       ],
-      "commentary": "Enerji sübvansiyonlarının kapsamının daraltılması, hanehalkı harcamalarında sabit giderlerin payını artırıyor."
+      "commentary": "Otomotiv sektöründe milliyetçi tarifelerin ve korumacı yasaların yaygınlaşması, tüketici fiyatlarını artırırken küresel tedarik zincirlerinin maliyet yapısını kökten değiştiriyor."
     },
     {
-      "id": "gabar-petrol-uretim-rekoru",
+      "id": "simsek-2027-ekonomi-oncelikleri",
       "isHero": false,
       "isColumn": false,
       "isEssay": false,
-      "category": "Ekonomi & Merkez Bankaları",
-      "title": "Gabar'da Üretim Rekoru: Günlük 86 Bin 600 Varile Ulaşıldı",
-      "excerpt": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar sahasında günlük petrol üretiminin yılın rekor seviyesine ulaştığını duyurdu.",
-      "author": "Anadolu Ajansı",
-      "source": "Anadolu Ajansı (Ekonomi)",
-      "readTime": "3 dk okuma",
-      "url": "https://www.aa.com.tr/tr/ekonomi/gabarda-gunluk-petrol-uretim-86-bin-600-varile-ulasti/4177315",
-      "body": [
-        "Türkiye'nin enerji bağımsızlığı hamleleri kapsamında kritik bir konuma sahip olan Gabar Dağı'ndaki petrol üretim çalışmaları hız kesmeden devam ediyor. Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, bölgedeki günlük üretim rakamının 86 bin 600 varili aştığını bildirdi.",
-        "Elde edilen bu rakam, sahadaki üretim faaliyetleri açısından yılın en yüksek seviyesi olarak kayıtlara geçti. Bakanlık, 2027 yılında madencilik ve hidrokarbon arama faaliyetlerinde yeni hedeflere odaklanılacağını vurguladı.",
-        "Yerli üretim miktarındaki artış, Türkiye'nin cari açığı üzerinde baskı yaratan enerji ithalatı faturasını hafifletme stratejisinde hayati bir rol oynamaya devam ediyor."
-      ],
-      "commentary": "Yerli enerji üretimindeki artış, dış ticaret açığının finansmanında stratejik bir yastık görevi görüyor."
-    },
-    {
-      "id": "gelir-vergisi-dilimleri-ve-2027-ucretleri",
-      "isHero": false,
-      "isColumn": false,
-      "isEssay": false,
-      "category": "Ekonomi & Merkez Bankaları",
-      "title": "2027 Yılı Vergi ve Harçlar Yeniden Değerleme Oranında Artırıldı",
-      "excerpt": "Hazine ve Maliye Bakanlığı, 2027'de uygulanacak gelir vergisi tarifesini güncelleyerek ilk dilimi 240 bin liraya yükseltti.",
-      "author": "Bloomberg HT / Anadolu Ajansı",
+      "category": "Türkiye",
+      "title": "Bakan Şimşek 2027 önceliklerini açıkladı: Refah artışı ve sosyal konut",
+      "excerpt": "Hazine ve Maliye Bakanı Mehmet Şimşek, enflasyonla mücadelenin yanında emeklilerin alım gücünü artırma ve istihdamı destekleme odaklı bir 2027 vizyonu çizdi.",
+      "author": "Ekonomi Servisi",
       "source": "Bloomberg HT",
       "readTime": "3 dk okuma",
-      "url": "https://www.bloomberght.com/2027-gelir-vergisi-dilimleri-belli-oldu-3799399",
+      "url": "https://www.bloomberght.com/bakan-simsek-2027-onceliklerini-siraladi-3799423",
       "body": [
-        "Yeni yılın başlamasıyla birlikte vergi, harç ve cezalarda yeniden değerleme oranına göre yapılan artışlar Resmi Gazete'de yayımlanarak yürürlüğe girdi. Hazine ve Maliye Bakanlığı, çalışanların vergi yükünü hafifletmek amacıyla gelir vergisi tarifesi dilimlerini yeniden belirledi.",
-        "Yapılan düzenlemeyle gelir vergisinde ilk dilim 240 bin liraya çıkarılırken, KDV iade sınırından patent başvuru ücretlerine, SPK parasal sınırlarından gayrimenkul değerleme tarifelerine kadar pek çok kalemde güncellemeye gidildi.",
-        "Maliye yetkilileri, güncellemelerin enflasyon muhasebesi ve ekonomik dengeler gözetilerek yapıldığını belirtirken, vatandaşlar ve işletmeler yeni mali yükümlülüklerle yıla başlangıç yapıyor."
+        "Hazine ve Maliye Bakanı Mehmet Şimşek, makroekonomik istikrar kazanımlarının vatandaşların cebine ve refahına daha güçlü yansıtılacağı bir döneme girildiğini belirtti.",
+        "2027 yılı için temel önceliklerini sıralayan Şimşek; emeklilerin alım gücünün iyileştirilmesi, sosyal konut projelerinin hızlandırılması, genç istihdamının artırılması ve yatırım-üretim-ihracat sarmalının desteklenmesi olduğunu vurguladı.",
+        "Ekonomi yönetiminin dezenflasyon sürecinde sağlanan ilerlemeyle birlikte toplumsal refahı dengelemeye yönelik adımları, yeni yılın iç talep ve piyasa dinamiklerini şekillendirecek."
       ],
-      "commentary": "Vergi dilimlerinin güncellenmesi çalışanların alım gücünü korumayı amaçlasa da yüksek enflasyon ortamında oranlar yakından takip ediliyor."
+      "commentary": "Programın dezenflasyon ayağı sürdürülürken sosyal kesimlerin alım gücünün desteklenmesi, 2027'nin en hassas ekonomik dengesini oluşturacak."
     },
     {
-      "id": "togg-2026-uretim-ve-satis-rakamlari",
+      "id": "enflasyon-beklentileri-ocak-2027",
       "isHero": false,
       "isColumn": false,
       "isEssay": false,
-      "category": "Ekonomi & Merkez Bankaları",
-      "title": "Togg'da 2026 Bilançosu: Yollardaki Araç Sayısı 150 Bini Aştı",
-      "excerpt": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026 yılında 61 bin 222 Togg üretildiğini ve trafikteki toplam sayının 150 bin 52'ye ulaştığını açıkladı.",
-      "author": "Anadolu Ajansı",
-      "source": "Anadolu Ajansı (Ekonomi)",
+      "category": "Türkiye",
+      "title": "Gözler TÜİK'te: Aralık enflasyonunun yüzde 30'un altına gerilemesi bekleniyor",
+      "excerpt": "TÜİK tarafından 4 Ocak'ta açıklanacak resmi aralık ayı enflasyon rakamları öncesinde piyasa beklentileri yıllık TÜFE'nin yüzde 30 sınırının altına inebileceğine işaret ediyor.",
+      "author": "Haber Merkezi",
+      "source": "BBC Türkçe",
       "readTime": "3 dk okuma",
-      "url": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-toggun-2026-uretim-verilerini-paylasti/4177481",
+      "url": "https://www.bbc.com/turkce/articles/c5pvvkmzmjedo?at_medium=RSS&at_campaign=rss",
       "body": [
-        "Türkiye'nin yerli otomobili Togg, üretim ve teslimat rakamlarında istikrarlı büyümesini sürdürüyor. Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır tarafından paylaşılan 2026 sonu verilerine göre, yıl boyunca toplam 61 bin 222 adet Togg üretildi.",
-        "Fabrikadan çıkan araçların sevkiyatıyla birlikte Türkiye genelinde aktif olarak yollara çıkan Togg sayısı 150 bin 52 rakamına ulaştı. Yerli elektrikli araç projesi, ülkenin otomotiv sanayisindeki dönüşümünde kilit bir aktör olmaya devam ediyor.",
-        "Sektör temsilcileri, elektrikli araç altyapısının yaygınlaşmasıyla birlikte yerli markanın iç pazardaki payını artırmasını ve önümüzdeki dönemde ihracat odaklı adımlar atmasını bekliyor."
+        "Türkiye ekonomisi kritik bir veri haftasına daha giriyor. Türkiye İstatistik Kurumu (TÜİK), aralık ayı ve 2026 yıl sonu enflasyon verilerini 4 Ocak Pazartesi günü kamuoyu ile paylaşacak.",
+        "İstanbul Ticaret Odası (İTO) verilerine göre aralık ayında perakende fiyat artışının yüzde 1,73 olarak gerçekleşmesi, genel trendin soğuma eğilimini sürdürdüğünü gösterdi. Ekonomistler, Tüketici Fiyat Endeksi'nin (TÜFE) yıllık bazda yüzde 30'un altına gerilemesini bekliyor.",
+        "Açıklanacak rakamlar, memur, sözleşmeli ve emekli maaş zamlarının netleşmesinde de kilit rol oynayacak."
       ],
-      "commentary": "Yerli otomobil hamlesi, Türkiye'nin teknoloji odaklı sanayi dönüşümünün en somut ve başarılı göstergelerinden biri olmayı sürdürüyor."
+      "commentary": "Enflasyonda psikolojik eşik olan yüzde 30'un altı, hem TCMB'nin para politikası manevra alanı hem de ücret artışlarının refah etkisi açısından dönüm noktasıdır."
     },
     {
-      "id": "rusya-ukrayna-esir-takasi-baris-cabasi",
+      "id": "almanya-2027-zamlar-ve-kurallar",
       "isHero": false,
       "isColumn": false,
       "isEssay": false,
       "category": "Dünya & Jeopolitik",
-      "title": "Washington'dan Ukrayna Diplomasisi: Witkoff Esir Takasreleases Üzerinden Barış Arayacak",
-      "excerpt": "ABD Başkanı Trump'ın Özel Temsilcisi Steve Witkoff, Rusya-Ukrayna savaşını bitirmek için en büyük esir takasını temel alacaklarını açıkladı.",
-      "author": "Anadolu Ajansı",
-      "source": "Anadolu Ajansı (Dünya)",
+      "title": "Almanya'da 2027 zamlarla başladı: Benzin, sigara ve nakit sınırlaması",
+      "excerpt": "Yeni yılla birlikte Almanya genelinde akaryakıt, toplu taşıma ve tütün ürünlerine zam gelirken, nakit ödemelerde 10 bin euro sınırı yürürlüğe girdi.",
+      "author": "Dış Haberler Servisi",
+      "source": "DW Türkçe",
       "readTime": "3 dk okuma",
-      "url": "https://www.aa.com.tr/tr/dunya/trumpin-ozel-temsilcisi-witkoff-rusya-ukrayna-esir-takasi-uzerinden-savasin-bitirilmesi-icin-calisacaklarini-acikladi/4177624",
+      "url": "https://www.dw.com/tr/almanya-da-2027-benzin-toplu-taşıma-ve-sigaraya-zam/a-80311849?maca=tur-rss-tur-all-1495-xml-mrss",
       "body": [
-        "Rusya ile Ukrayna arasındaki savaş dördüncü yılına doğru ilerlerken, uluslararası diplomasi cephesinde yeni bir hareketlilik yaşanıyor. ABD Başkanı Donald Trump'ın Özel Temsilcisi Steve Witkoff, taraflar arasındaki en büyük esir takasının başarıyla tamamlanmasını kalıcı barış için bir milat olarak gördüklerini belirtti.",
-        "Washington yönetimi, bu insani gelişmeyi diplomatik bir sıçrama tahtası olarak kullanarak tarafları müzakere masasına oturtmayı hedefliyor. Öte yandan ABD, ülkedeki Ukraynalılar için Geçici Koruma Statüsü'nü (TPS) 19 Nisan 2027'ye kadar uzattığını duyurdu.",
-        "Ukrayna Devlet Başkanı Volodimir Zelenskiy ise 2026 yılı boyunca ülkesinde 1200 kilometrekarelik alanda yeniden kontrol sağladıklarını ifade ederken, diplomatik girişimlerin sahadaki dengeleri nasıl etkileyeceği merakla bekleniyor."
+        "Almanya'da 2027 yılı ekonomik ve yasal düzenlemelerle başladı. Vatandaşları ve ülkede yaşayan Türk topluluğunu doğrudan ilgilendiren pek çok kalemde fiyat artışları ve kısıtlamalar devreye sokuldu.",
+        "Benzin, toplu taşıma tarifeleri ve sigara fiyatları yukarı yönlü güncellenirken, nakit alışverişlerde 10 bin euro üst sınır getirilmesi finansal şeffaflık önlemleri arasında yer aldı.",
+        "Öte yandan, havayolu yolcularının haklarını güçlendiren yeni düzenlemeler de seyahat edenler için yürürlüğe giren yenilikler arasında bulunuyor."
       ],
-      "commentary": "İnsani adımların diplomatik müzakerelere zemin hazırlaması, uzun süredir tıkalı olan barış süreçleri için zayıf da olsa bir umut ışığı yakıyor."
+      "commentary": "Avrupa'nın motoru olan Almanya'da maliyetlerin artması, Euro bölgesindeki genel mali sıkılaşma eğiliminin hanehalkı bütçelerine yansımasını hızlandırıyor."
     },
     {
-      "id": "italya-bankacilik-siber-guvenlik-onlemi",
+      "id": "yunanistan-cocuklara-sosyal-medya-yasagi",
       "isHero": false,
       "isColumn": false,
       "isEssay": false,
-      "category": "Ekonomi & Merkez Bankaları",
-      "title": "İtalya'da Siber Saldırı Alarmı: Bankalar Çevrim İçi Hizmetleri Durdurdu",
-      "excerpt": "Artan siber saldırı riskine karşı İtalya'daki bankalara altyapı sağlayan CSE, çevrim içi hizmetlerini 4 Ocak'a kadar askıya aldı.",
-      "author": "Bloomberg HT / Anadolu Ajansı",
-      "source": "Bloomberg HT",
+      "category": "Dünya & Jeopolitik",
+      "title": "Yunanistan'da radikal karar: 15 yaş altı çocuklara sosyal medya yasaklandı",
+      "excerpt": "Yeni yılın ilk günü itibarıyla Yunanistan, 15 yaş altındaki çocukların sosyal medya kullanımını yasaklayan ilk Avrupa Birliği ülkesi oldu.",
+      "author": "Dış Haberler Servisi",
+      "source": "DW Türkçe",
       "readTime": "3 dk okuma",
-      "url": "https://www.bloomberght.com/italya-da-bankacilik-hizmetlerine-siber-saldiri-onlemi-3799408",
+      "url": "https://www.dw.com/tr/yunanistan-da-çocuklara-sosyal-medya-yaşagı-yürürlüğe-girdi/a-80329881?maca=tur-rss-tur-all-1495-xml-mrss",
       "body": [
-        "Avrupa finans sektörü yeni yıla siber güvenlik endişeleriyle girdi. İtalya'da pek çok bankaya dijital altyapı hizmeti sunan CSE şirketi, son dönemde artan siber saldırı tehditlerine karşı olağanüstü güvenlik tedbirleri devreye soktu.",
-        "Alınan karar doğrultusunda, yılbaşı tatili süresince bankaların çevrim içi hizmetleri 4 Ocak tarihine kadar durduruldu. Yetkililer, bu kesintinin rutin bir bakım çalışmasından ziyade olası büyük çaplı dijital saldırılara karşı önleyici bir kalkan niteliği taşıdığını belirtti.",
-        "Finansal kuruluşların dijital altyapılarının güvenliği, küresel çapta bankacılık otoritelerinin öncelikli gündem maddesi olmaya devam ediyor."
+        "Avrupa'da dijital bağımlılık ve çocukların korunması amacıyla atılan en sert adımlardan biri Yunanistan'da hayata geçirildi. 1 Ocak 2027 itibarıyla yürürlüğe giren yasa, 15 yaşın altındaki çocukların sosyal medya platformlarına erişimini tamamen yasaklıyor.",
+        "Avrupa Birliği üyesi ülkeler arasında bu alanda bir ilk olan uygulama, dijital platformların çocukların ruh sağlığı üzerindeki olumsuz etkileriyle mücadele etmeyi hedefliyor.",
+        "Ebeveynler ve eğitim çevreleri düzenlemeyi olumlu karşılarken, teknoloji devlerinin yaş doğrulama mekanizmalarında nasıl bir uyum süreci izleyeceği merakla bekleniyor."
       ],
-      "commentary": "Dijital bankacılığın yaygınlaşması, siber güvenlik yatırımlarının finansal istikrar açısından ne denli kritik olduğunu her geçen gün daha net gösteriyor."
+      "commentary": "Çocukların dijital dünyadan korunmasına yönelik bu tür yasal kısıtlamaların diğer AB ülkelerine de örnek teşkil etmesi bekleniyor."
     },
     {
-      "id": "tmo-ocak-ayi-hububat-satis-plani",
+      "id": "ingiltere-omur-boyu-sigara-yasagi",
       "isHero": false,
       "isColumn": false,
       "isEssay": false,
-      "category": "Ekonomi & Merkez Bankaları",
-      "title": "TMO'dan Piyasa İstikrarı Hamlesi: Ocak Ayında 3,5 Milyon Ton Hububat Satışa Açılıyor",
-      "excerpt": "Toprak Mahsulleri Ofisi, arz güvenliğini korumak ve fiyat istikrarını sağlamak amacıyla Ocak ayında 3,5 milyon ton hububatı mevcut fiyatlarla sunacak.",
-      "author": "Bloomberg HT",
-      "source": "Bloomberg HT",
+      "category": "Dünya & Jeopolitik",
+      "title": "İngiltere'de nesilsel dönüşüm: 18 yaş altı için ömür boyu sigara yasağı başladı",
+      "excerpt": "Cuma günü itibarıyla İngiltere'de 18 yaşına giren hiç kimseye yasal olarak tütün satılmayacak; hükümet sigara içmeyen bir nesil yaratmayı hedefliyor.",
+      "author": "Dış Haberler Servisi",
+      "source": "BBC Türkçe",
       "readTime": "3 dk okuma",
-      "url": "https://www.bloomberght.com/tmo-ocak-ta-3-5-milyon-ton-hububati-satisa-acacak-3799395",
+      "url": "https://www.bbc.com/turkce/articles/c6233m8l4mpxo?at_medium=RSS&at_campaign=rss",
       "body": [
-        "Gıda enflasyonuyla mücadele ve piyasalarda arz güvenliğinin tesisi adına kamu kurumları müdahalelerini sürdürüyor. Toprak Mahsulleri Ofisi (TMO), Ocak ayı boyunca yaklaşık 3,5 milyon ton hububatın mevcut fiyatlar üzerinden piyasaya arz edileceğini duyurdu.",
-        "Söz konusu adımın, un, yem ve bakliyat gibi temel gıda sektörlerinde hammadde maliyetlerini dengeleyerek nihai tüketiciye yansıyan fiyat artışlarını frenlemesi amaçlanıyor.",
-        "Tarım ekonomistleri, kamunun stok yönetimi ve piyasa düzenleyici rolünün 2027'de gıda fiyatlarının seyri açısından belirleyici olacağını ifade ediyor."
+        "İngiltere'de halk sağlığı alanında tarihe geçecek radikal bir yasak Cuma günü itibarıyla resmen yürürlüğe girdi. Yeni düzenlemeye göre, bugünden itibaren 18 yaşına giren hiçbir vatandaşa yasal olarak sigara veya tütün ürünü satılamayacak.",
+        "Hükümetin temel hedefi, tütün ürünleri tüketimini kökünden kurutarak tamamen sigara içmeyen sağlıklı bir nesil inşa etmek.",
+        "Uygulama, tütün endüstrisi üzerinde büyük bir baskı oluştururken, diğer gelişmiş ülkelerdeki benzer kamusal sağlık politikalarına da ilham kaynağı oluyor."
       ],
-      "commentary": "Kamunun piyasaya doğrudan hammadde arz etmesi, gıda enflasyonunun kontrol altına alınmasında etkili bir tampon mekanizma işlevi görüyor."
+      "commentary": "Kamusal sağlığı koruma adına bireysel alışkanlıklara getirilen bu köklü yasaklar, devletlerin gelecekteki sağlık harcamalarını düşürme stratejisinin bir parçasıdır."
     },
     {
       "id": "prediction-markets-economic-policymaking",
       "isHero": false,
-      "isColumn": true,
+      "isColumn": false,
       "isEssay": true,
       "category": "İktisat & Makaleler",
-      "title": "Tahmin Piyasaları İktisadi Politikaları Nasıl Şekillendirebilir?",
-      "excerpt": "Yazuto Watanabe, Project Syndicate için kaleme aldığı makalede, öngörü piyasalarının ekonomik tahminleri iyileştirmedeki potansiyelini inceliyor.",
+      "title": "Tahmin Piyasaları Ekonomik Politikaları Nasıl Bilgilendirebilir?",
+      "excerpt": "İktisadi karar alıcılar belirsizliği asla tamamen ortadan kaldıramazlar ancak hatalarından sistematik olarak ders çıkarabilirler.",
       "author": "Yasuto Watanabe",
       "source": "Project Syndicate (Görüş & İktisat)",
       "readTime": "4 dk okuma",
       "url": "https://www.project-syndicate.org/commentary/prediction-markets-in-economic-policymaking-by-yasuto-watanabe-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=section-economics&utm_content=en",
       "body": [
-        "Ekonomi politikası yapıcıları belirsizliği hiçbir zaman tamamen ortadan kaldıramayacaklar, ancak hatalarından daha sistematik bir şekilde ders çıkarabilirler. Geleneksel ekonomik modellemeler çoğu zaman karmaşık makroekonomik şokları öngörmekte yetersiz kalırken, kolektif akıldan yararlanan mekanizmalar yeni bir alternatif sunmaktadır.",
-        "İyi yönetilen tahmin piyasaları, piyasa katılımcılarının risk iştahını ve beklentilerini anlık olarak fiyatlayarak tahmin performansını artırabilir. Eğer politika yapıcılar bu verileri kararlarını şekillendirmek için sistematik olarak kullanırsa, bu durum modern ekonomi yönetiminin en değerli kazanımlarından biri haline gelebilir.",
-        "Tabii ki bu tür piyasaların regülasyonu ve manipülasyona karşı korunması kritik önem taşımaktadır. Şeffaf ve kural bazlı tahmin mekanizmaları, merkez bankaları ve maliye bakanlıklarının karar alma süreçlerine ampirik bir derinlik katma potansiyeline sahiptir."
+        "Ekonomik polikapanlar ve merkez bankaları her zaman belirsizlikle maluldür. Gelecekteki enflasyon patikası, büyüme oranları veya jeopolitik şoklar modellerin öngörü sınırlarını sıklıkla zorlar. Ancak iktisadi karar alıcılar, tahmin hatalarından öğrenme mekanizmalarını kurumsallaştırmak zorundadır.",
+        "Dikkatli ve regüle edilmiş tahmin piyasaları (prediction markets), geleneksel anketlerden ve kapalı kapılar ardındaki bürokratik öngörülerden çok daha dinamik bir sinyal seti sunabilir. Piyasaların kolektif akklı, riskleri fiyatlamada bürokrasiden daha hızlı reaksiyon gösterir.",
+        "Eğer bu piyasalar doğru yönetsel çerçeveyle desteklenirse, merkez bankaları ve maliye bakanlıkları için erken uyarı sistemleri işlevi görebilir. Tahmin performansını artıran bu mekanizmalar, karar alıcıların daha dayanıklı politikalar üretmesine zemin hazırlayabilir.",
+        "Sonuç olarak, veriye dayalı modern iktisat politikalarında piyasa tabanlı tahmin araçlarının entegrasyonu, sadece bir lüks değil, karmaşıklaşan küresel risklerle baş etmenin zorunlu bir unsuru haline gelmektedir."
       ],
-      "commentary": "Piyasa tabanlı öngörü araçları, bürokratik öngörülerin ötesine geçerek ekonomik kararlara kolektif bir akıl filtresi ekleyebilir."
+      "commentary": "Piyasa tabanlı tahmin mekanizmaları, geleneksel ekonomik modellerin kör noktalarını aydınlatmak için güçlü birer alternatiftir."
     },
     {
-      "id": "europes-fateful-year-2027-joschka-fischer",
+      "id": "the-most-important-event-of-2026",
       "isHero": false,
-      "isColumn": true,
+      "isColumn": false,
       "isEssay": true,
       "category": "İktisat & Makaleler",
-      "title": "Avrupa'nın Kader Yılı: 2027'de Kıtayı Bekleyen Kusursuz Fırtına",
-      "excerpt": "Joschka Fischer, Project Syndicate makalesinde Ukrayna savaşı, iç siyasi krizler ve Fransa'nın borç çıkmazının Avrupa'yı sarsacağını yazıyor.",
-      "author": "Joschka Fischer",
-      "source": "Project Syndicate (Genel)",
-      "readTime": "4 dk okuma",
-      "url": "https://www.project-syndicate.org/commentary/2027-europe-fateful-year-russian-aggression-french-election-debt-crisis-by-joschka-fischer-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
-      "body": [
-        "Önümüzdeki yıl, Avrupa için adeta bir kusursuz fırtınanın habercisi niteliğindedir. Ukrayna'daki savaşın muhtemel tırmanışı, Avrupa Birliği'nin içeriden maruz kaldığı popülist saldırılar ve kolayca çözülemeyecek bir Fransa egemen borç krizi, kıta genelinde daha geniş bir yapısal kırılmanın izlerini gözler önüne sermektedir.",
-        "Avrupa'nın ekonomik motoru olan Almanya ve Fransa'daki siyasi istikrarsızlıklar, Brüksel'in küresel krizler karşısında hızlı ve kararlı refleksler geliştirmesini engellemektedir. Birlik, hem jeopolitik güvenlik hem de mali disiplin sınavını aynı anda vermek zorundadır.",
-        "Eğer Avrupa liderliği bu çok katlı krizler sarmalına karşı ortak bir strateji geliştiremezse, küresel rekabetteki ağırlığını hızla kaybedebilir. 2027, Avrupa entegrasyon projesinin dayanıklılık testinin yapılacağı en kritik yıl olacaktır."
-      ],
-      "commentary": "Avrupa'nın iç politik çıkmazları ve mali riskleri, küresel ekonomik istikrar açısından en hassas kırılma noktalarından birini oluşturuyor."
-    },
-    {
-      "id": "poland-economic-success-model-sierakowski",
-      "isHero": false,
-      "isColumn": true,
-      "isEssay": true,
-      "category": "İktisat & Makaleler",
-      "title": "Polonya Ekonomisinin Sırrı: Kötü Siyaset, Başarılı Kalkınma Modelini Engelleyemez mi?",
-      "excerpt": "Slawomir Sierakowski, Polonya'nın kurumsal eksikliklere ve çalkantılı siyasete rağmen Avrupa'nın en yüksek büyüme oranlarından birini yakalamasını inceliyor.",
-      "author": "Slawomir Sierakowski",
-      "source": "Project Syndicate (Görüş & İktisat)",
-      "readTime": "4 dk okuma",
-      "url": "https://www.project-syndicate.org/commentary/poland-roadway-buildout-emblematic-of-successful-development-model-by-slawomir-sierakowski-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=section-economics&utm_content=en",
-      "body": [
-        "Büyük kurumsal devlere, bol doğal kaynaklara veya son derece avantajlı bir jeopolitik konuma sahip olmamasına rağmen Polonya, Avrupa'nın en yüksek ekonomik büyüme oranlarından birine sahiptir. Bu başarı, pek çok vatandaşın adını bile duymadığı sağlam kurumsal temellere dayanmaktadır.",
-        "Ülke adeta yazılı olmayan bir kurala göre hareket etmektedir: 'Siyaset ne kadar aptalca olursa, ekonomik kalkınma o kadar akıllıca olabilir.' Siyasi polarizasyon ve populist tartışmalar günlük hayatı meşgul ederken, ekonomik altyapı ve girişimcilik kültürü kendi dinamizmiyle büyümeyi desteklemektedir.",
-        "Polonya modeli, sağlam bir iç pazar ve AB entegrasyonunun getirdiği imkanların siyasi çalkantılardan nasıl korenebileceğine dair ilginç bir vaka çalışması sunmaktadır."
-      ],
-      "commentary": "Siyasi gürültü ile ekonomik performansın birbirinden kopabildiği Polonya örneği, gelişen piyasalar için sıra dışı dersler barındırıyor."
-    },
-    {
-      "id": "giving-savers-voice-corporate-accountability",
-      "isHero": false,
-      "isColumn": true,
-      "isEssay": true,
-      "category": "İktisat & Makaleler",
-      "title": "Çalışanların Emeklilik Fonları Kurumsal Denetimde Güç Odaklı Olabilir mi?",
-      "excerpt": "Catherine Howarth, emeklilik fonu yönetiminde çalışanların söz sahibi olmasının kurumsal hesap verebilirliği artırabileceğini savunuyor.",
-      "author": "Catherine Howarth",
-      "source": "Project Syndicate (Görüş & İktisat)",
-      "readTime": "4 dk okuma",
-      "url": "https://www.project-syndicate.org/commentary/making-pension-funds-more-democratic-could-strengthen-corporate-oversight-by-catherine-howarth-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=section-economics&utm_content=en",
-      "body": [
-        "Günümüz çok taraflı sistemi, kurumsal gücün etkin bir şekilde denetlenmesinde zorlanmakta; özel kuruluşların sınır ötesi ekonomik yaşamı istedikleri gibi şekillendirmesine zemin hazırlamaktadır. Ancak çalışanların emeklilik tasarrufları, bu güce karşı etkili bir denge unsuru olabilir.",
-        "Tasarruf sahipleri fon yönetiminde daha fazla söz sahibi olduğu sürece, şirketlerin çevre, sosyal ve yönetişim (ÇSY) kriterlerine uyumu da kökten değişecektir. Emeklilik fonlarının demokratikleştirilmesi, küresel kapitalizmin sosyal meşruiyetini yeniden tesis edebilir.",
-        "Sermayenin gerçek sahipleri olan çalışanların karar mekanizmalarına dahil edilmesi, kısa vadeli kâr hırsının ötesinde uzun vadeli sürdürülebilir büyüme modellerinin önünü açacaktır."
-      ],
-      "commentary": "Emeklilik fonlarının demokratikleştirilmesi, küresel şirketler üzerinde halk tabanlı bir denetim gücü oluşturma potansiyeli taşıyor."
-    },
-    {
-      "id": "us-midterm-elections-2026-jeffrey-frankel",
-      "isHero": false,
-      "isColumn": true,
-      "isEssay": true,
-      "category": "İktisat & Makaleler",
-      "title": "2026'nın En Önemli Olayı: ABD Ara Seçimleri ve Hukukun Üstünlüğü",
-      "excerpt": "Jeffrey Frankel, 2026 ara seçimlerinin milyarderlerin siyasete etkisini ve başkanlık yetkilerinin sınırlarını nasıl çizdiğini değerlendiriyor.",
+      "title": "2026'nın En Önemli Olayı ve Küresel Demokrasi Sınavı",
+      "excerpt": "ABD ara seçimleri, seçmenlerin siyasi yolsuzluklara ve milyarderlerin siyaseti satın alma kapasitesine koyduğu net sınırı gösterdi.",
       "author": "Jeffrey Frankel",
       "source": "Project Syndicate (Genel)",
       "readTime": "4 dk okuma",
       "url": "https://www.project-syndicate.org/commentary/us-midterm-elections-were-the-most-important-event-of-2026-by-jeffrey-frankel-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
       "body": [
-        "ABD ara seçimleri, Amerikan seçmeninin bir başkanın sergileyebileceği keyfilik ve yolsuzluk miktarına, ayrıca milyarderlerin siyasetçileri satın alma kapasitesine bir sınır olduğunu açıkça kanıtladı. Bu sonuçların etkisi, Amerika sınırlarının çok ötesinde hissedilecektir.",
-        "Küresel çapta artan otoriter eğilimler ve hukukun üstünlüğünün aşınması karşısında, demokratik kurumların kendi kendini düzeltme mekanizmalarının hâlâ işliyor olması umut vericidir. Akıl ve hukukun üstünlüğü, önümüzdeki dönemin en kritik küresel meydan okumalarını göğüslemek için vazgeçilmezdir.",
-        "Seçim sonuçları, popülist dalgaların sınırsız olmadığını ve seçmen tabanının kurumsal denge arayışını sürdürdüğünü göstermesi açısından önemli bir dönüm noktasıdır."
+        "2026 yılı geride kalırken, küresel siyaset ve iktisat literatürünü en çok etkileyen olaylardan biri ABD ara seçimleri oldu. Seçim sonuçları, Amerikan seçmeninin popülist kaprislere ve kurumsal çürümeye karşı tahammül sınırının artık net bir duvara çarptığını kanıtladı.",
+        "Seçim dinamikleri, sermaye sahiplerinin ve milyarderlerin siyasi mekanizmaları doğrudan satın alma kapasitelerinin de demokratik kurumlar tarafından dengelenebileceğini gösterdi. Hukukun üstünlüğü ve akıl, küresel krizlerle mücadelede en kritik dayanak noktaları olmaya devam ediyor.",
+        "ABD iç politikasında yaşanan bu denge arayışı, sadece yerel bir iktidar mücadelesi değil; tüm dünyadaki demokratik rejimlerin kurumsal sağlığına tesir eden küresel bir sinyal niteliği taşıyor.",
+        "Kurumların gücü ve denetim mekanizmaları işlemeye devam ettiği sürece, ekonomik ve politik istikrarın sürdürülebilirliği de güvence altına alınmış demektir."
       ],
-      "commentary": "Demokratik denge ve denetleme mekanizmalarının direnci, küresel siyasi istikrarın ana güvencesi olmaya devam ediyor."
+      "commentary": "Demokratik kurumların direnci, küresel piyasalardaki öngörülebilirliğin de temel teminatıdır."
     },
     {
-      "id": "ilk-baski-editoryal-2027ye-giris",
+      "id": "kuresel-enerji-ve-siber-guvenlik-2027",
+      "isHero": false,
+      "isColumn": false,
+      "isEssay": true,
+      "category": "İktisat & Makaleler",
+      "title": "Enerji Sektöründe Dijitalleşme ve Artan Siber Güvenlik İhtiyacı",
+      "excerpt": "Üretimden tüketime kadar tüm enerji altyapısının dijitalleşmesi, siber tehditlere karşı küresel ölçekte tahkimat yapılmasını zorunlu kılıyor.",
+      "author": "İlk Baskı Analiz Masası",
+      "source": "Anadolu Ajansı (Ekonomi)",
+      "readTime": "3 dk okuma",
+      "url": "https://www.aa.com.tr/tr/ekonomi/enerji-sektorunde-dijitallesmenin-yayginlasmasiyla-siber-guvenlik-ihtiyaci-artiyor/4177730",
+      "body": [
+        "Küresel enerji endüstrisi, geleneksel iletim hatlarından akıllı şebekelere geçiş sürecinde devrim niteliğinde bir dijitalleşme dalgası yaşıyor. Ancak bu dönüşüm, beraberinde benzeri görülmemiş siber riskleri getiriyor.",
+        "Üretim, iletim, dağıtım ve tüketim halkalarının tamamının yazılımlar ve bulut sistemleri üzerinden yönetilmesi, kritik altyapıları devlet destekli siber saldırıların hedefi haline sokuyor.",
+        "Enerji arz güvenliği artık sadece fiziksel boru hatlarının korunmasıyla değil, veri merkezlerinin ve şebeke yazılımlarının güvenliğiyle de doğrudan ölçülmektedir.",
+        "Hükümetler ve enerji şirketleri, siber savunma bütçelerini artırarak geleceğin enerji savaşlarına karşı şimdiden tahkimat kurmak zorundadır."
+      ],
+      "commentary": "Dijitalleşen enerji altyapısı, jeopolitik risklerin siber cepheye taşındığı yeni bir dönemi başlatmıştır."
+    },
+    {
+      "id": "ing-turkiye-tl-likidite-norallesme",
+      "isHero": false,
+      "isColumn": false,
+      "isEssay": true,
+      "category": "İktisat & Makaleler",
+      "title": "2027'de Dezenflasyon Süreci ve Türk Lirası Likiditesinde Normalleşme",
+      "excerpt": "ING Türkiye Genel Müdürü Alper Gökgöz, enflasyondaki düşüş eğilimine paralel olarak TL likidite koşullarında kademeli normalleşme bekliyor.",
+      "author": "Alper Gökgöz Raporu",
+      "source": "Anadolu Ajansı (Ekonomi)",
+      "readTime": "3 dk okuma",
+      "url": "https://www.aa.com.tr/tr/ekonomi/ing-turkiye-genel-muduru-gokgoz-tl-likidite-kosullarinda-kademeli-normallesme-ongoruyor/4177773",
+      "body": [
+        "Türk bankacılık sektörünün önde gelen isimlerinden ING Türkiye Genel Müdürü Alper Gökgöz, 2027 yılına ilişkin makroekonomik öngörülerini paylaştı. Gökgöz, dezenflasyon sürecinde kat edilecek mesafenin finansal piyasalara doğrudan yansıyacağını belirtti.",
+        "Enflasyondaki kalıcı gerilemeyle birlikte, Türk lirası likidite koşullarında ve fonlama maliyetlerinde kademeli bir normalleşme sürecinin yaşanmasının öngörüldüğü ifade edildi.",
+        "Bankacılık sektörü açısından 2027, bilanço disiplininin korunduğu ancak kredi kanallarının seçici biçimde üretime ve yatırıma açıldığı dengeli bir yıl olmayı vaat ediyor.",
+        "Bu normalleşme, reel sektörün finansman maliyetlerini optimize ederken, iç talepteki dengeli seyrin sürdürülmesine de katkı sağlayacaktır."
+      ],
+      "commentary": "Finansman maliyetlerindeki olası kademeli rahatlama, reel sektörün 2027 yatırımları için en kritik katalizör olacaktır."
+    },
+    {
+      "id": "turkiye-avro-dis-ticaret-hacmi",
+      "isHero": false,
+      "isColumn": false,
+      "isEssay": true,
+      "category": "İktisat & Makaleler",
+      "title": "Türkiye'nin Avro ile Dış Ticareti 5 Yılda 1 Trilyon Avroyu Aştı",
+      "excerpt": "Son beş yıllık dönemde avro cinsi ihracat 560 milyar avroyu aşarken, toplam dış ticaret hacmi tarihi bir eşiği geride bıraktı.",
+      "author": "Ticaret Analiz Servisi",
+      "source": "Anadolu Ajansı (Ekonomi)",
+      "readTime": "3 dk okuma",
+      "url": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-avroyla-dis-ticareti-yaklasik-5-yilda-1-trilyon-avroyu-asti/4177737",
+      "body": [
+        "Türkiye'nin dış ticaretinde para birimi dağılımı incelendiğinde, Avrupa Birliği pazarının ağırlığı bir kez daha tescillendi. Son beş yıllık kümülatif verilere göre, Türkiye'nin avro ile gerçekleştirdiği dış ticaret hacmi 1 trilyon avro eşiğini aşarak tarihi bir rekora imza attı.",
+        "Söz konusu dönemde avro cinsinden toplam ihracat 560,1 milyar avro olarak gerçekleşirken, ithalat 461,2 milyar avro seviyesinde kaydedildi.",
+        "Bu veri, Türkiye'nin ana ihracat pazarı olan Avrupa ile olan bağlarının kur dalgalanmalarına ve küresel daralma trendlerine rağmen ne denli güçlü ve yapısal olduğunu kanıtlamaktadır.",
+        "Avro bölgesindeki ekonomik yavaşlama risklerine karşın Türk ihracatçısının esneklik kabiliyeti, bu ticaret hacminin sürdürülebilirliğindeki en büyük etken olmaya devam ediyor."
+      ],
+      "commentary": "Avro bazındaki ticaret hacminin 1 trilyon barajını aşması, Türkiye ekonomisinin dış ticaret ekseninin Avrupa ile olan entegrasyon derinliğini göstermektedir."
+    },
+    {
+      "id": "ilk-baski-editoryal-orta-dogu-firtinasi",
       "isHero": false,
       "isColumn": true,
       "isEssay": false,
       "category": "Köşe Yazıları",
-      "title": "Yeni Bir Yılın Eşiğinde: Belirsizlikler, Tarifeler ve Hayatta Kalma Sanatı",
-      "excerpt": "İlk Baskı Editoryal Masası, 2027'nin ilk sabahında küresel ticaret savaşlarından yerel ekonomik dengelere kadar yeni dönemin şifrelerini masaya yatırıyor.",
+      "title": "Sabahın Soğuk Ayazında Orta Doğu'da Kopan Fırtına ve 2027'nin Gerçekleri",
+      "excerpt": "2027'nin ilk sabahında Tahran'dan yükselen dumanlar ve Washington-Tel Aviv eksenli operasyonlar, yeni yılın ezberlerimizi baştan yazacağımızın açık bir ilanıdır.",
       "author": "İlk Baskı Editoryal Yorumu",
       "source": "İlk Baskı Editoryal Yorumu",
-      "readTime": "5 dk okuma",
+      "readTime": "4 dk okuma",
       "url": "",
       "body": [
-        "Takvimler 1 Ocak 2027'yi gösterdiğinde, dünya kapılarını yepyeni bir belirsizlikler silsilesine açıyor. Geride bıraktığımız 2026 yılı, enflasyonla mücadele, faiz sarmalları ve jeopolitik kırılmaların gölgesinde geçerken; yatırım araçlarında doların yüzde 21'i aşan getirisiyle zirveye çıkması, piyasaların geleneksel ezberlerini bir kez daha bozdu.",
-        "Bugün sabah kahvelerimizi yudumlarken okuduğumuz haberler, korumacı ticaret duvarlarının ve jeopolitik gerilimlerin yeni yılda da hız kesmeyeceğini açıkça gösteriyor. Washington'ın otomotiv sektöründe Kanada ve Çin'e karşı başlattığı yeni tarifeler ve yasaklar, küresel tedarik zincirlerinin ne kadar kırılgan olduğunu bir kez daha kanıtlıyor.",
-        "Türkiye cephesinde ise yeni yıl, köprü geçiş zamları, enerji tarifelerindeki üst sınır düzenlemeleri ve güncellenen vergi dilimleriyle karşılandı. Bir yandan Gabar'daki petrol üretiminde ulaşılan 86 bin 600 varillik rekor enerji bağımsızlığı adına umut verirken, diğer yandan hanehalkı bütçesindeki sabit gider artışları vatandaşın omuzundaki yükü ağırlaştırıyor.",
-        "İşte tam da bu noktada, 'İlk Baskı' olarak bizim görevimiz, gürültünün arasından sıyrılarak gerçeğin özünü sizlere sunmaktır. 2027 yılı kolay olmayacak; ancak doğru bilgi, soğukkanlı analiz ve eleştirel düşünce bu fırtınalı denizde yönümüzü bulmamızı sağlayacak en güvenilir pusuladır.",
-        "Yeni yılın tüm okurlarımıza sağlık, huzur ve akıl dolu kararlar getirmesini dileriz. İlk Baskı her sabah olduğu gibi bugün de bağımsız ve tarafsız duruşuyla masanızda yerini alıyor. İyi okumalar."
+        "Takvimler 2 Ocak 2027'yi gösterdiğinde, yeni yıl kutlamalarının neşesi daha hanehalklarının üzerindeki taze mahmurluğu atamadan, Orta Doğu'dan gelen siren sesleriyle paramparça oldu. ABD ve İsrail'in İran'a yönelik düzenlediği devasa hava operasyonları, yalnızca bir askeri hamle değil; küresel düzenin, enerji koridorlarının ve finansal piyasaların üzerine düşen kara bir gölgedir. Tahran'dan Meşhed'e, Fordo nükleer tesisinden Hürmüz Boğazı'na kadar uzanan bu hat, 2027'nin ilk haftasında dünyayı yine en eski ve en tehlikeli girdabının içine çekmiştir.",
+        "Gazete manşetlerine bakıyoruz; bir yanda gümüşün son 45 yılın en sert düşüşünü kaydettiğini okuyor, diğer yanda Borsa İstanbul'un 11.762 puanla yılı kapattığını görüyoruz. İçeride Hazine ve Maliye Bakanı Mehmet Şimşek'in emeklilerin alım gücünü artırma ve dezenflasyonu kalıcı kılma hedeflerini konuşuyoruz. Fakat dışarıda fırtına koparken içerideki ekonomik dengelerin ne kadar kırılgan bir zemin üzerinde durduğunu unutmamak zorundayız. Enerji maliyetlerinin tırmanma riski, enflasyonla mücadele eden merkez bankalarının en büyük kabusu olmaya adaydır.",
+        "Trump'ın kararnameleri, Çin otomobillerine getirilen yasaklar, Kanada ile tırmanan ticaret savaşları ve nihayetinde İran'a atılan 10 tonluk bombalar... Dünya, korumacılığın ve askeri müdahaleciliğin altın çağını yaşıyor. Küreselleşmenin kuralları tek tek çökerken, her ülke kendi kalesinin kapılarını kilitliyor. Türkiye gibi gelişmekte olan ekonomiler için bu tablo, hem enerji güvenliği hem de dış ticaret dengeleri açısından azami dikkat gerektiren bir mayın tarlasıdır.",
+        "Sabah kahvenizi yudumlarken bu satırları okurken unutmamanız gereken temel gerçek şudur: 2027 yılı, ne eski ezberlerin ne de optimizasyon modellerinin geçerli olduğu bir 'şoklar yılı' olarak başlamıştır. Siyasetçilerin vaatleri ile sahadaki jeopolitik gerçeklik arasındaki makas ne kadar açılırsa, piyasaların ve hazine bonolarının dalga boyu da o kadar sert olacaktır.",
+        "İlk Baskı olarak bizler, tarafsızlığımızdan ve soğukkanlılığımızdan ödün vermeden bu fırtınayı izlemeye ve okurlarımıza aktarmaya devam edeceğiz. Piyasalar belki yeşil kapanışlarla teselli buluyor olabilir, ancak tarla iz tutmaz, borç ödenmez hale geldiğinde asıl bilanço o zaman ortaya çıkacaktır. Gözümüz kulağımız Ankara'da, Tahran'da ve Washington'da; kalemimiz ise her zamanki gibi sadece gerçeğin hizmetindedir."
       ],
-      "commentary": "Yılın ilk gününde yayımlanan bu editoryal değerlendirme, 2027'nin ekonomik ve jeopolitik rotasına dair kapsamlı bir yol haritası sunuyor."
+      "commentary": "Jeopolitik şokların ekonomik dengeleri altüst ettiği bir dönemde, soğukkanlı ve derinlemesine analiz yapmak her zamankinden daha kıymetlidir."
     },
     {
-      "id": "ilk-baski-editoryal-kuresel-ticaret",
+      "id": "ilk-baski-editoryal-enflasyon-ve-refah",
       "isHero": false,
       "isColumn": true,
       "isEssay": false,
       "category": "Köşe Yazıları",
-      "title": "Küreselleşmenin Sonu mu, Yoksa Yeni Bir Duvarlar Çağı mı?",
-      "excerpt": "Gümrük tarifeleri ve ticaret savaşlarının gidişatını incelediğimiz bu köşe yazısında, serbest piyasa ekonomisinin geleceğini sorguluyoruz.",
+      "title": "Rakamların Ötesinde Hayat: Dezenflasyonla Yaşamak ve Emeklinin Çilesi",
+      "excerpt": "Enflasyon oranları yüzde 30 sınırına gerilerken, sokaktaki vatandaşın ve emeklinin mutfağındaki gerçeğin rakamlara ne kadar yansıdığını sorgulama vaktidir.",
       "author": "İlk Baskı Editoryal Yorumu",
       "source": "İlk Baskı Editoryal Yorumu",
-      "readTime": "5 dk okuma",
+      "readTime": "4 dk okuma",
       "url": "",
       "body": [
-        "Yirminci yüzyılın son çeyreğine damgasını vuran küreselleşme rüzgarı, yirmibirinci yüzyılın çeyreğini geride bırakırken yerini sert sınır duvarlarına ve korumacı gümrük politikalarına bırakmış durumda. Trump yönetiminin son hamleleriyle birlikte otomotivden teknolojiye kadar pek çok stratejik sektörde ulusal sınırlar yeniden en kalın çizgilerle çiziliyor.",
-        "Serbest ticaretin verimlilik vaadi, ulusal güvenlik ve tedarik zinciri güvenliği argümanları altında adeta eziliyor. Ancak iktisat tarihi bize göstermektedir ki, gümrük duvarlarının yükseldiği dönemler maliyetlerin artmasına, enflasyonun kalıcılaşmasına ve nihayetinde refah kaybına yol açmıştır.",
-        "Gelişmiş ekonomilerin korumacı refleksleri, gelişen piyasalar ve tedarikçi ülkeler üzerinde baskı yaratırken, küresel ticaret akışlarının yönünü tamamen değiştirmektedir. Şirketler artık en ucuz maliyetli üretimi değil, en güvenli ve politik olarak en az riskli coğrafyayı tercih etmek zorundadır.",
-        "Bu yeni paradigma, 'just-in-time' (tam zamanında üretim) modelini tarihe gömerken, yerine 'just-in-case' (ne olur ne olmaz üretimi) modelini getirmektedir. Maliyeti yüksek olan bu dönüşümün faturasını ise kaçınılmaz olarak küresel tüketici ödemektedir.",
-        "Önümüzdeki dönemde rasyonel iktisat politikaları ile popülist korumacılık arasındaki mücadelenin küresel ekonominin kaderini tayin edeceğini söylemek yanlış olmayacaktır."
+        "Önümüzdeki Pazartesi günü TÜİK, aralık ayı enflasyon rakamlarını açıklayacak. Piyasalar kilitlenmiş durumda; beklentiler yıllık TÜFE'nin yüzde 30'un altına ineceğini söylüyor. Bu oran, ekonomi yönetimi için aylardır verilen zorlu mücadelenin psikolojik bir zaferi olarak sunulacak. Tabii ki enflasyonun düşmesi, fiyat artış hızının kesilmesi elbette olumlu bir gelişmedir; kimse bunu küçümseyemez.",
+        "Ancak mesele şu ki, enflasyonun düşmesi fiyatların ucuzladığı anlamına gelmiyor. Fiyatlar artmaya devam ediyor, sadece artış hızı yavaşlıyor. Çarşıya, pazara, market raflarına çıktığınızda o yüzde 30'luk teorik gerilemenin hanehalkı bütçesinde nasıl bir ferahlama yarattığını görmek neredeyse imkansız. Emeklinin, asgari ücretlinin, sabit gelirli dar kesimin omuzlarındaki yük hafiflemiş değil. Uzmanların yaptığı hesaplamalar, prim gün sayısına göre emekli aylıklarının 30-34 bin TL bandına çıksa bile, kentsel yaşam maliyetleri karşısında eridiğini gösteriyor.",
+        "Bakan Mehmet Şimşek'in 2027 öncelikleri arasında emeklilerin alım gücünü iyileştirmek ve sosyal konut projelerini hızlandırmak ilk sırada yer alıyor. Bu tespitlerin yerinde olduğunu teslim etmek gerekir. Çünkü makro istikrar programları, toplumsal tabanın ezici çoğunluğunu yoksullaştırarak sürdürülebilir kılınamaz. Eğer dezenflasyon süreci sosyal bir maliyet patlamasına yol açarsa, o programın siyasi ve toplumsal meşruiyeti sorgulanmaya başlar.",
+        "Ticari işlemlerde gecikme faizlerinin yüzde 41'e çıkarılması, şirketler arası nakit disiplinini artırırken küçük esnafın finansman maliyetini katlıyor. Öte yandan motorlu bisikletlere bile zorunlu trafik sigortası getirilmesi, hayatın her alanındaki maliyet halkalarının daraldığını gösteriyor. Kısacası, sistem her yerden vatandaşı sıkıştırmaya devam ediyor.",
+        "İlk Baskı olarak çağrımız şudur: Rakamların sihirli dünyasında kaybolmadan, sokağın gerçek sıcaklığını görmek zorundayız. Enflasyon düşebilir, borsalar rekor kırabilir; ancak halkın tenceresi kaynamıyorsa, o istikrar tablosu eksiktir. Yeni yılın ilk gününde umudumuz, refahın sadece kâğıt üzerinde değil, gerçeğin kendisinde de hissedilmesidir."
       ],
-      "commentary": "Korumacılığın yükselişi, küresel ekonomik büyüme potansiyelini kısıtlayan en büyük yapısal risklerden biridir."
+      "commentary": "Makro istikrar programlarının toplumsal maliyeti adil paylaşılmadığı sürece, enflasyonla mücadele kalıcı bir toplumsal uzlaşıya dönüşemez."
     },
     {
-      "id": "ilk-baski-editoryal-enerji-ve-gelecek",
+      "id": "ilk-baski-editoryal-dijital-gozetim-cagi",
       "isHero": false,
       "isColumn": true,
       "isEssay": false,
       "category": "Köşe Yazıları",
-      "title": "Enerjide Denge Arayışı: Yerli Üretim ve Sübvansiyonların Geleceği",
-      "excerpt": "Türkiye'nin enerji hamleleri ve hanehalkı faturalarındaki yeni düzenlemeler ışığında, enerji politikasının ekonomik maliyetlerini masaya yatırıyoruz.",
+      "title": "Dijital Duvarlar ve Çocukların Ruh Sağlığı: Yeni Dünyanın Sınırları",
+      "excerpt": "Yunanistan'ın sosyal medya yasağı ve İngiltere'nin ömür boyu sigara hamlesi, devletlerin bireysel özgürlüklere müdahale sınırını yeniden tanımlıyor.",
       "author": "İlk Baskı Editoryal Yorumu",
       "source": "İlk Baskı Editoryal Yorumu",
-      "readTime": "5 dk okuma",
+      "readTime": "4 dk okuma",
       "url": "",
       "body": [
-        "Modern ekonomilerin kalbi olan enerji, günümüzde hem jeopolitik mücadelelerin ana ekseni hem de hanehalkı bütçelerinin en büyük yükü haline gelmiştir. Gabar'da günlük petrol üretiminin 86 bin 600 varili aşması, Türkiye'nin dışa bağımlılığını azaltma yolunda attığı somut ve sevindirici adımlardan biridir.",
-        "Öte yandan, elektrik tüketiminde destekli tarife sınırının yıllık 3000 kWh'ye düşürülmesi ve köprü geçiş ücretlerindeki artışlar, maliyetlerin tabana yayılma sürecini hızlandırmaktadır. Enerji piyasalarındaki bu ikili tablo, bir yandan makro düzeyde arz güvenliğini sağlarken, diğer yandan mikro düzeyde tasarruf baskısını artırmaktadır.",
-        "Küresel piyasalarda emtia fiyatlarının dalgalı seyri, enerji ithalatçısı ülkeler için mali disiplini elden bırakmama zorunluluğunu beraberinde getirmektedir. Sübvansiyonların hedefli hale getirilmesi ve enerji verimliliğinin artırılması, atılacak en rasyonel adımlardır.",
-        "Vatandaşın sırtındaki enerji yükünü hafifletmenin yolu, yerli kaynakların katma değerli yatırımlarla desteklenmesinden ve yenilenebilir enerji altyapısının hızla tamamlanmasından geçmektedir.",
-        "2027 yılı, enerji politikalarında maliyet ile sosyal dengeyi gözeten hassas bir dengenin kurulmasını zorunlu kılan bir yıl olacaktır."
+        "Yeni yılın ilk günleriyle birlikte Avrupa'dan gelen haberler, devletlerin bireylerin yaşamlarına müdahale etme iştahının hangi boyutlara ulaştığını çok net gösteriyor. Yunanistan, 15 yaş altı çocuklar için sosyal medya kullanımını yasaklayan ilk AB ülkesi oldu. İngiltere ise 18 yaş altındakiler için ömür boyu tütün satışını yasaklayan nesilsel yasağı yürürlüğe koydu. Almanya'da nakit ödemelere 10 bin euro sınırı getirildi.",
+        "Bir yanda kamu sağlığını koruma ve çocukların zihinsel enkazını engelleme gayesi, diğer yanda ise bireysel özgürlüklerin sınırlarının daraltılması tartışması. Sosyal medyanın algoritmik bataklığında kaybolan yeni nesillerin ruh sağlığı elbette kriz boyutunda. Ancak bu krizi yasaklarla, duvarlarla ve dijital denetim mekanizmalarıyla çözmek ne kadar mümkün?",
+        "Teknoloji şirketlerinin lobileri ve algoritmik imparatorlukları karşısında çaresiz kalan devletler, kaleyi korumak için en sert yöntemi seçiyor. Çocukları korumak adına atılan her adım mukaddestir, fakat bu denetim mekanizmalarının zamanla genel gözetim devletine dönüşme riski de göz ardı edilemez.",
+        "Aynı şekilde İngiltere'nin sigara yasağı da 'devlet babanın' bireye neyi içip içemeyeceğini ömür boyu dikte ettiği paternalist bir dönemin kapısını aralıyor. Özgürlük ile güvenlik arasındaki bu sarkaç, her geçen gün güvenlik ve yasaklar lehine ağırlık kazanıyor.",
+        "İlk Baskı olarak sorduğumuz soru basittir: Çocuklarımızı algoritmik canavarlardan koruyalım derken, onların özgür bireyler olarak karar alma yetilerini de bu yasaklarla budamış olmuyor muyuz? Geleceğin dünyası, dijital duvarların arkasında güvenli ama tutsak nesiller mi yaratacak, yoksa bilinçli bireyler mi? Bu soruların cevabını önümüzdeki yıllarda arayacağız."
       ],
-      "commentary": "Enerji arz güvenliği ile bütçe disiplini arasındaki denge, ekonomik istikrarın sürdürülebilirliği açısından hayati önem taşımaktadır."
+      "commentary": "Kamu güvenliği ve çocukların korunması adına getirilen yasaklar, bireysel özgürlükler ile devlet otoritesi arasındaki dengeyi yeniden tartışmaya açıyor."
     },
     {
-      "id": "ilk-baski-editoryal-turkiye-siyaset-2027",
+      "id": "ilk-baski-editoryal-otomotiv-ve-korumacilik",
       "isHero": false,
       "isColumn": true,
       "isEssay": false,
       "category": "Köşe Yazıları",
-      "title": "2027'nin Siyasi Matrisi: Seçim Tartışmaları ve Ekonomik Gündemin Kesişimi",
-      "excerpt": "Türkiye'de siyasette erken seçim, adaylık formülleri ve anayasa tartışmalarının ekonomiyle olan girift ilişkisini analiz ediyoruz.",
+      "title": "Otomobil Savaşları ve Korumacılığın Küresel Ekonomiye Faturası",
+      "excerpt": "ABD'nin Çin otomobillerine getirdiği yasaklar ve Kanada tarifeleri, küresel serbest ticaretin ölüm ilanını ve yeni bloklaşma dönemini simgeliyor.",
       "author": "İlk Baskı Editoryal Yorumu",
       "source": "İlk Baskı Editoryal Yorumu",
-      "readTime": "5 dk okuma",
+      "readTime": "4 dk okuma",
       "url": "",
       "body": [
-        "Yeni yılla birlikte Türkiye'nin siyaset kulisleri de hareketli bir döneme giriyor. İktidar kanadının Cumhurbaşkanı Recep Tayyip Erdoğan'ın yeniden adaylığının önünü açacak anayasa ve seçim formülleri arayışı, 2027'nin en sıcak tartışma başlıklarından biri olmaya adaydır.",
-        "Seçimlerin 2027'nin sonunda mı yoksa 2028'in bahar aylarında mı yapılacağı sorusu, sadece siyasi partilerin stratejilerini değil, aynı zamanda ekonomi yönetiminin orta vadeli programlarını da doğrudan etkilemektedir. Siyasetin ağırlık merkezinin seçim hazırlıklarına kayması, reform takvimleri üzerinde baskı yaratma riski taşımaktadır.",
-        "Toplumun geniş kesimleri ise bir yandan emekli maaşları ve asgari geçim koşullarıyla ilgili TBMM'ye sunulacak yeni düzenlemeleri beklerken, diğer yandan enflasyonun hayat pahalılığı üzerindeki baskısını hissetmeye devam etmektedir.",
-        "Siyasi istikrar ile ekonomik rasyonalitenin uyum içinde yürütülmesi, önümüzdeki dönemin en kritik eşiğidir. Seçim tartışmalarının ekonomik reformların önüne geçmesi, uzun vadeli kazanımları riske atabilir.",
-        "İlk Baskı olarak bizler, siyasi çalkantıların ötesinde gerçek ekonomik verilerin ve vatandaşın refahının sesini duyurmaya devam edeceğiz."
+        "Küresel ticaretin omurgası olan otomotiv sektörü, tarihinin en keskin korumacılık dalgasıyla karşı karşıya. ABD'nin Çin menşeli araçlara uzun vadeli yasaklar getirmesinin ardından, şimdi de Kanada ile olan otomobil ticaretinde tarifeleri artırması, serbest piyasa ekonomisinin mezar taşını dikmektedir.",
+        "Çinli üreticilerin devasa ihracat rekorları kırması ve BYD gibi markaların dünya genelinde 1,8 milyon adedi aşan sevkiyatlar yapması, Batı ekonomilerini alarma geçirdi. Ucuz ve teknolojik araçların kendi pazarlarını boğmasını istemeyen Washington ve Brüksel, gümrük duvarlarını yükseltiyor, yasaklar dizisi örüyor. Peki bunun faturasını kim ödüyor?",
+        "Cevap basittir: Son tüketici. Korumacı tarifeler, otomobil fiyatlarını yapay olarak yüksek tutarken, teknolojik inovasyonun hızını da kesiyor. Küresel tedarik zincirleri parçalanıyor, her bölge kendi korunaklı havuzunda pahalı üretim yapmaya zorlanıyor. Bu durum, enflasyonist baskıları besleyen temel yapısal etkenlerden biridir.",
+        "Türkiye gibi otomotiv yan sanayinde güçlü olan ve küresel zincirlere entegre ülkeler için bu bloklaşma dönemi hem riskler hem de fırsatlar barındırıyor. Ancak genel resim, serbest ticaretin rüyasının bittiğini ve yerini 'ekonomik milliyetçiliğe' bıraktığını gösteriyor.",
+        "İlk Baskı'nın not defterine yazalım: Duvarları örmek kısa vadede içerideki üreticiyi koruyabilir, ancak uzun vadede sizi küresel rekabetin dışında bırakır. Otomobil savaşları, önümüzdeki yıllarda sadece ticaretin değil, jeopolitikanın da ana ekseni olmaya devam edecektir."
       ],
-      "commentary": "Siyasi takvim ile ekonomik programların uyumu, 2027 yılı boyunca Türkiye'nin ana gündem maddesini oluşturacaktır."
+      "commentary": "Korumacı gümrük tarifeleri ve teknoloji yasakları, küresel serbest ticaret döneminin kapanarak ekonomik bloklaşma çağının başladığını tescilliyor."
     }
   ],
   "quotes": [
@@ -383,52 +388,61 @@
       "author": "Alparslan Bayraktar",
       "handle": "",
       "role": "Enerji ve Tabii Kaynaklar Bakanı",
-      "text": "Gabar'da günlük petrol üretimimiz 86 bin 600 varili aşarak yılın rekor seviyesine ulaştı.",
-      "date": "1 Ocak 2027, Cuma",
-      "url": "https://www.aa.com.tr/tr/ekonomi/gabarda-gunluk-petrol-uretimi-86-bin-600-varile-ulasti/4177315"
+      "text": "Karadeniz'den netice aldık, başka coğrafyalarda da alacağız. Türkiye petrol ve doğal gaz arama faaliyetlerini yurt içinde ve yurt dışında kararlılıkla sürdürecektir.",
+      "date": "2 Ocak 2027, Cumartesi",
+      "url": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-turkiyenin-petrol-ve-dogal-gaz-aramalarinda-kararlilik-mesaji-verdi/4177859"
     },
     {
-      "author": "Steve Witkoff",
+      "author": "Mehmet Şimşek",
       "handle": "",
-      "role": "ABD Başkanı Trump'ın Özel Temsilcisi",
-      "text": "Rusya-Ukrayna Savaşı'ndaki en büyük esir takasının tamamlanması üzerinden savaşın sona erdirilmesi için çalışacağız.",
-      "date": "1 Ocak 2027, Cuma",
-      "url": "https://www.aa.com.tr/tr/dunya/trumpin-ozel-temsilcisi-witkoff-rusya-ukrayna-esir-takasi-uzerinden-savasin-bitirilmesi-icin-calisacaklarini-acikladi/4177624"
+      "role": "Hazine ve Maliye Bakanı",
+      "text": "2027 yılında önceliklerimiz emeklilerimizin alım gücünü iyileştirmek, sosyal konut projelerini hızlandırmak, gençlerimizin istihdamını artırmaktır.",
+      "date": "2 Ocak 2027, Cumartesi",
+      "url": "https://www.bloomberght.com/bakan-simsek-2027-onceliklerini-siraladi-3799423"
     },
     {
-      "author": "Volodimir Zelenskiy",
+      "author": "Muhsin Rızai",
       "handle": "",
-      "role": "Ukrayna Devlet Başkanı",
-      "text": "2026 yılında ülkemizde 1200 kilometrekarelik alanda yeniden kontrolü sağladık.",
-      "date": "1 Ocak 2027, Cuma",
-      "url": "https://www.aa.com.tr/tr/dunya/zelenskiy-ukraynanin-2026da-1200-kilometrekarelik-alanda-yeniden-kontrolu-sagladigini-belirtti/4177599"
+      "role": "İran Ulusal Güvenlik Yüksek Konseyi Sekreteri",
+      "text": "Ülkemize yönelik olası yeni bir saldırı durumunda silahlı kuvvetlerimiz daha önce kullanılmamış yeni kapasitesiyle karşılık verecektir; bu durum küresel bir ekonomik krize yol açabilir.",
+      "date": "2 Ocak 2027, Cumartesi",
+      "url": "https://www.ekonomim.com/dunya/irandan-yanit-geldi-abdnin-olasi-yeni-saldirilarina-karsilik-veririz-haberi-941143"
+    },
+    {
+      "author": "Alper Gökgöz",
+      "handle": "",
+      "role": "ING Türkiye Genel Müdürü",
+      "text": "2027'de dezenflasyon sürecinde sağlanacak ilerlemeye bağlı olarak TL likidite koşullarında kademeli normalleşme ve finansman maliyetlerinde gerileme görülebilir.",
+      "date": "2 Ocak 2027, Cumartesi",
+      "url": "https://www.aa.com.tr/tr/ekonomi/ing-turkiye-genel-muduru-gokgoz-tl-likidite-kosullarinda-kademeli-normallesme-ongoruyor/4177773"
     }
   ],
   "calendar": [
     {
-      "time": "Gün içi",
+      "time": "4 Ocak Pazartesi",
       "region": "TR",
-      "title": "TMO Ocak ayı 3,5 milyon ton hububat satışının başlaması",
+      "title": "TÜİK Aralık 2026 Enflasyon Verileri ve Yıl Sonu Tüketici Fiyat Endeksi",
+      "importance": "Çok Yüksek"
+    },
+    {
+      "time": "Gelecek Hafta",
+      "region": "TR",
+      "title": "Hazine ve Maliye Bakanlığı 2 Devlet Tahvili ve 1 Hazine Bonosu İhracı",
       "importance": "Yüksek"
     },
     {
-      "time": "Hafta içi",
+      "time": "Ocak Ayı Boyunca",
       "region": "TR",
-      "title": "Emekli maaşlarına ilişkin kanun teklifinin TBMM'ye sunulması beklentisi",
+      "title": "Memur, Sözleşmeli ve Emekli Ocak Ayı Maaş Zam Oranlarının Netleşmesi",
       "importance": "Yüksek"
-    },
-    {
-      "time": "4 Ocak",
-      "region": "IT",
-      "title": "İtalya'da siber güvenlik önlemi nedeniyle durdurulan bankacılık hizmetlerinin yeniden açılması",
-      "importance": "Orta"
-    },
-    {
-      "time": "Nisan 2027",
-      "region": "US",
-      "title": "ABD'deki Ukraynalılar için Geçici Koruma Statüsü'nün (TPS) son süresi",
-      "importance": "Orta"
     }
   ],
-  "travel_guide": null
+  "travel_guide": {
+    "season": "Kış Rotası",
+    "title": "Kars & Ani Harabeleri: Beyaz Örtünün Altında Bin yıllık Tarih Sükûneti",
+    "lead": "Donmuş Çıldır Gölü'nün üzerinde kızakla kayarken, Doğu Ekspresinin buharı eşliğinde Baltık mimarisinin karlı sokaklarında zamansız bir yolculuk.",
+    "why_now": "Kars, kış mevsiminde kar kalınlığı,(-20 derecelere varan) buz tutmuş gölleri ve el değmemiş taş yapılarıyla başka hiçbir şehirde bulamayacağınız epik bir kış atmosferi sunar.",
+    "must_see": "Kars Kalesi, UNESCO Dünya Mirası Listesi'ndeki Ani Harabeleri ve buzla kaplı yüzeyinde atlı kızak yapılan Çıldır Gölü.",
+    "tip": "Termal içliklerinizi ve en kalın eldivenlerinizi unutmayın; akşamları yerel bir restoranda geleneksel aşık atışması eşliğinde sıcak kaz eti yemeden dönmeyin."
+  }
 }
